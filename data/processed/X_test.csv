@@ -1,0 +1,2001 @@
+manufacturer,model,vehicle_type,fuel_type,model_year,owner_type,registration_state,puc_status,fitness_status,previous_violations,vehicle_age,has_previous_violations
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,TN,Expired,Valid,0,11,0
+Hyundai,Creta,SUV,Petrol,2008,Individual,AP,Expired,Not Required,1,18,1
+Tata,Nexon,SUV,Petrol,2016,Individual,KL,Valid,Not Required,0,10,0
+Hyundai,i20,Car,Petrol,2021,Individual,TS,Valid,Not Required,0,5,0
+Hyundai,Venue,SUV,Petrol,2022,Individual,TS,Valid,Not Required,0,4,0
+Toyota,Fortuner,SUV,Diesel,2015,Company,TN,Valid,Not Required,0,11,0
+Maruti Suzuki,Swift,Car,Petrol,2009,Individual,TN,Expired,Not Required,3,17,1
+Hyundai,Venue,SUV,Petrol,2013,Individual,KL,Valid,Not Required,1,13,1
+Hyundai,i20,Car,Petrol,2021,Individual,KL,Valid,Not Required,0,5,0
+Kia,Sonet,SUV,Diesel,2006,Company,KL,Valid,Not Required,1,20,1
+Kia,Sonet,SUV,Petrol,2015,Company,KA,Expired,Not Required,1,11,1
+Toyota,Fortuner,SUV,Petrol,2019,Individual,TS,Valid,Not Required,0,7,0
+Toyota,Innova Crysta,Van,Petrol,2017,Company,TS,Expired,Not Required,2,9,1
+Ashok Leyland,Boss,Truck,Diesel,2013,Individual,TN,Valid,Valid,1,13,1
+Hyundai,Venue,SUV,Petrol,2021,Company,AP,Valid,Not Required,2,5,1
+Ashok Leyland,Lynx,Bus,Diesel,2006,Company,AP,Expired,Valid,0,20,0
+Mahindra,Bolero,SUV,Diesel,2019,Company,AP,Valid,Not Required,0,7,0
+Tata,Nexon,SUV,Petrol,2025,Company,KA,Expired,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2024,Individual,TN,Valid,Valid,0,2,0
+Kia,Sonet,SUV,Petrol,2008,Company,TN,Expired,Not Required,0,18,0
+Hyundai,Venue,SUV,Diesel,2020,Individual,KA,Valid,Not Required,1,6,1
+Maruti Suzuki,Swift,Car,CNG,2015,Individual,TN,Valid,Not Required,2,11,1
+Kia,Sonet,SUV,Diesel,2005,Company,KA,Expired,Not Required,0,21,0
+Tata,Punch,SUV,Electric,2010,Company,KL,Valid,Not Required,0,16,0
+BharatBenz,2823R,Truck,Diesel,2010,Company,KL,Expired,Valid,2,16,1
+Tata,Punch,SUV,CNG,2020,Company,TN,Valid,Not Required,2,6,1
+Hyundai,Venue,SUV,Diesel,2009,Company,TS,Expired,Not Required,3,17,1
+Maruti Suzuki,Brezza,SUV,Petrol,2016,Company,KL,Valid,Not Required,4,10,1
+Hyundai,i20,Car,Petrol,2023,Individual,AP,Valid,Not Required,3,3,1
+Toyota,Innova Crysta,Van,Petrol,2005,Company,KL,Valid,Not Required,1,21,1
+Kia,Seltos,SUV,Petrol,2012,Company,TN,Expired,Not Required,0,14,0
+BharatBenz,2823R,Truck,Diesel,2006,Individual,AP,Valid,Valid,0,20,0
+Hyundai,i20,Car,Petrol,2010,Individual,KL,Expired,Not Required,0,16,0
+Tata,Punch,SUV,Electric,2020,Individual,AP,Valid,Not Required,0,6,0
+Hyundai,i20,Car,Petrol,2021,Company,TS,Valid,Not Required,0,5,0
+Tata,Punch,SUV,Petrol,2011,Individual,KL,Expired,Not Required,2,15,1
+Mahindra,Bolero,SUV,Diesel,2012,Company,KA,Expired,Not Required,0,14,0
+Tata,Punch,SUV,Electric,2016,Company,TN,Valid,Not Required,0,10,0
+Hyundai,Venue,SUV,Diesel,2015,Individual,KL,Valid,Not Required,0,11,0
+Kia,Seltos,SUV,Diesel,2015,Individual,TN,Valid,Not Required,0,11,0
+Eicher,Pro 2049,LCV,Diesel,2008,Individual,TN,Valid,Valid,1,18,1
+Toyota,Fortuner,SUV,Petrol,2024,Company,TS,Valid,Not Required,0,2,0
+Toyota,Innova Crysta,Van,Petrol,2015,Company,KL,Valid,Not Required,0,11,0
+Hyundai,Venue,SUV,Diesel,2020,Individual,KL,Valid,Not Required,4,6,1
+Hyundai,Creta,SUV,Diesel,2022,Company,AP,Valid,Not Required,0,4,0
+Maruti Suzuki,Ertiga,Van,Petrol,2017,Individual,KA,Expired,Not Required,0,9,0
+Toyota,Innova Crysta,Van,Petrol,2020,Company,TS,Valid,Not Required,1,6,1
+Kia,Seltos,SUV,Diesel,2017,Company,AP,Valid,Not Required,2,9,1
+Maruti Suzuki,Ertiga,Van,CNG,2007,Individual,AP,Expired,Not Required,0,19,0
+Eicher,Pro 2049,LCV,Diesel,2012,Individual,TN,Expired,Valid,0,14,0
+Hyundai,Venue,SUV,Petrol,2017,Company,KL,Valid,Not Required,1,9,1
+Maruti Suzuki,Brezza,SUV,CNG,2012,Individual,TS,Valid,Not Required,2,14,1
+Hyundai,Venue,SUV,Diesel,2008,Individual,AP,Expired,Not Required,0,18,0
+Toyota,Innova Crysta,Van,Petrol,2010,Individual,KL,Expired,Not Required,0,16,0
+BharatBenz,2823R,Truck,Diesel,2010,Individual,TS,Expired,Valid,0,16,0
+BharatBenz,2823R,Truck,Diesel,2007,Company,KA,Valid,Valid,0,19,0
+Ashok Leyland,Boss,Truck,Diesel,2017,Company,TN,Expired,Valid,2,9,1
+BharatBenz,2823R,Truck,Diesel,2016,Individual,KL,Expired,Expired,1,10,1
+Hyundai,Venue,SUV,Diesel,2023,Individual,KA,Valid,Not Required,1,3,1
+BharatBenz,2823R,Truck,Diesel,2021,Company,TS,Valid,Valid,0,5,0
+Maruti Suzuki,Brezza,SUV,CNG,2020,Company,AP,Valid,Not Required,3,6,1
+Ashok Leyland,Lynx,Bus,Diesel,2010,Company,TN,Expired,Valid,5,16,1
+Kia,Sonet,SUV,Petrol,2022,Individual,KL,Valid,Not Required,0,4,0
+Tata,Punch,SUV,Electric,2009,Company,AP,Valid,Not Required,0,17,0
+Mahindra,Bolero,SUV,Diesel,2006,Individual,KL,Expired,Not Required,0,20,0
+Ashok Leyland,Lynx,Bus,Diesel,2008,Individual,KL,Expired,Valid,0,18,0
+Tata,Tiago,Car,Petrol,2015,Individual,TS,Expired,Not Required,3,11,1
+Maruti Suzuki,Swift,Car,CNG,2014,Company,KL,Valid,Not Required,2,12,1
+Eicher,Pro 2049,LCV,Diesel,2017,Company,TN,Valid,Valid,0,9,0
+Mahindra,Bolero,SUV,Diesel,2010,Company,TN,Valid,Not Required,0,16,0
+Toyota,Innova Crysta,Van,Petrol,2015,Individual,KL,Expired,Not Required,0,11,0
+Tata,Nexon,SUV,Petrol,2016,Individual,KL,Expired,Not Required,5,10,1
+Hyundai,i20,Car,Petrol,2025,Company,KA,Valid,Not Required,3,1,1
+Hyundai,i20,Car,Petrol,2013,Company,AP,Expired,Not Required,0,13,0
+Maruti Suzuki,Brezza,SUV,CNG,2009,Company,KA,Valid,Not Required,0,17,0
+Hyundai,Venue,SUV,Diesel,2008,Individual,TS,Expired,Not Required,1,18,1
+Maruti Suzuki,Ertiga,Van,CNG,2009,Company,KA,Expired,Not Required,0,17,0
+Tata,Nexon,SUV,Diesel,2013,Company,AP,Valid,Not Required,1,13,1
+Eicher,Pro 2049,LCV,Diesel,2008,Company,KL,Expired,Valid,0,18,0
+Tata,Punch,SUV,Electric,2012,Company,AP,Valid,Not Required,0,14,0
+Hyundai,Creta,SUV,Diesel,2010,Company,TS,Expired,Not Required,1,16,1
+Toyota,Innova Crysta,Van,Diesel,2007,Individual,TS,Expired,Not Required,0,19,0
+Eicher,Pro 2049,LCV,Diesel,2019,Company,AP,Valid,Valid,2,7,1
+Kia,Sonet,SUV,Petrol,2021,Company,TS,Valid,Not Required,0,5,0
+Tata,Harrier,SUV,Diesel,2022,Individual,KL,Valid,Not Required,3,4,1
+Tata,Harrier,SUV,Diesel,2011,Company,AP,Expired,Not Required,2,15,1
+Toyota,Innova Crysta,Van,Diesel,2024,Individual,KL,Expired,Not Required,1,2,1
+Hyundai,Creta,SUV,Petrol,2011,Individual,KA,Valid,Not Required,0,15,0
+Mahindra,Bolero,SUV,Diesel,2010,Company,TS,Expired,Not Required,0,16,0
+Maruti Suzuki,Baleno,Car,Petrol,2018,Company,TS,Valid,Not Required,2,8,1
+Kia,Sonet,SUV,Petrol,2020,Individual,TN,Valid,Not Required,2,6,1
+Eicher,Pro 2049,LCV,Diesel,2020,Company,KA,Expired,Valid,5,6,1
+Toyota,Innova Crysta,Van,Petrol,2011,Company,KL,Valid,Not Required,1,15,1
+Eicher,Pro 2049,LCV,Diesel,2010,Individual,KA,Expired,Valid,1,16,1
+Hyundai,Creta,SUV,Petrol,2012,Company,KL,Expired,Not Required,0,14,0
+Ashok Leyland,Lynx,Bus,Diesel,2010,Individual,TS,Expired,Valid,0,16,0
+BharatBenz,2823R,Truck,Diesel,2005,Company,KA,Expired,Valid,1,21,1
+Toyota,Innova Crysta,Van,Petrol,2010,Individual,KL,Expired,Not Required,1,16,1
+Toyota,Fortuner,SUV,Petrol,2023,Individual,TS,Valid,Not Required,0,3,0
+Tata,Tiago,Car,CNG,2013,Company,TN,Valid,Not Required,0,13,0
+BharatBenz,2823R,Truck,Diesel,2011,Company,KA,Expired,Valid,0,15,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,TN,Valid,Valid,0,4,0
+Maruti Suzuki,Swift,Car,Petrol,2023,Individual,KL,Valid,Not Required,1,3,1
+Mahindra,XUV700,SUV,Diesel,2010,Company,KL,Expired,Not Required,1,16,1
+Eicher,Pro 2049,LCV,Diesel,2005,Company,KA,Expired,Valid,2,21,1
+Kia,Sonet,SUV,Petrol,2021,Company,TS,Valid,Not Required,0,5,0
+Maruti Suzuki,Brezza,SUV,CNG,2021,Individual,AP,Expired,Not Required,0,5,0
+Kia,Seltos,SUV,Petrol,2016,Individual,AP,Valid,Not Required,0,10,0
+Tata,Harrier,SUV,Diesel,2025,Individual,TS,Valid,Not Required,0,1,0
+Toyota,Innova Crysta,Van,Petrol,2022,Company,KA,Valid,Not Required,2,4,1
+Toyota,Fortuner,SUV,Diesel,2024,Individual,KL,Valid,Not Required,0,2,0
+Kia,Seltos,SUV,Petrol,2013,Individual,AP,Valid,Not Required,1,13,1
+Mahindra,Scorpio N,SUV,Petrol,2025,Company,AP,Valid,Not Required,1,1,1
+Toyota,Innova Crysta,Van,Petrol,2018,Company,TS,Expired,Not Required,0,8,0
+BharatBenz,2823R,Truck,Diesel,2020,Individual,TN,Valid,Valid,0,6,0
+Kia,Sonet,SUV,Petrol,2022,Company,KA,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Petrol,2017,Individual,TS,Expired,Not Required,0,9,0
+Tata,Nexon,SUV,Petrol,2016,Individual,TN,Expired,Not Required,0,10,0
+Toyota,Fortuner,SUV,Petrol,2024,Individual,TN,Expired,Not Required,1,2,1
+Tata,Nexon,SUV,Diesel,2014,Individual,AP,Expired,Not Required,0,12,0
+Mahindra,Scorpio N,SUV,Petrol,2025,Individual,TS,Valid,Not Required,0,1,0
+Toyota,Fortuner,SUV,Petrol,2010,Individual,KL,Valid,Not Required,0,16,0
+Ashok Leyland,Lynx,Bus,Diesel,2019,Company,KL,Expired,Valid,0,7,0
+Maruti Suzuki,Baleno,Car,Petrol,2021,Individual,KL,Valid,Not Required,0,5,0
+Maruti Suzuki,Ertiga,Van,Petrol,2016,Individual,KA,Expired,Not Required,2,10,1
+Eicher,Pro 2049,LCV,Diesel,2014,Individual,KA,Expired,Valid,1,12,1
+Ashok Leyland,Lynx,Bus,Diesel,2014,Individual,TN,Valid,Valid,4,12,1
+Ashok Leyland,Boss,Truck,Diesel,2007,Company,AP,Expired,Valid,0,19,0
+Tata,Punch,SUV,Petrol,2015,Individual,KA,Valid,Not Required,5,11,1
+Hyundai,i20,Car,Petrol,2022,Company,TN,Expired,Not Required,0,4,0
+Toyota,Innova Crysta,Van,Diesel,2016,Company,TS,Expired,Not Required,0,10,0
+Toyota,Fortuner,SUV,Petrol,2025,Individual,KL,Valid,Not Required,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2019,Individual,TS,Valid,Expired,4,7,1
+Ashok Leyland,Boss,Truck,Diesel,2019,Individual,KA,Valid,Valid,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2024,Individual,KL,Valid,Valid,0,2,0
+Ashok Leyland,Boss,Truck,Diesel,2008,Company,AP,Expired,Valid,0,18,0
+Toyota,Fortuner,SUV,Diesel,2007,Individual,TS,Valid,Not Required,0,19,0
+Kia,Sonet,SUV,Petrol,2010,Individual,KA,Expired,Not Required,1,16,1
+Maruti Suzuki,Baleno,Car,Petrol,2020,Company,KA,Valid,Not Required,0,6,0
+Maruti Suzuki,Baleno,Car,Petrol,2006,Individual,KL,Valid,Not Required,0,20,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,TS,Expired,Valid,0,19,0
+Mahindra,Bolero,SUV,Diesel,2016,Company,KL,Valid,Not Required,5,10,1
+Maruti Suzuki,Swift,Car,CNG,2016,Individual,KL,Valid,Not Required,3,10,1
+Mahindra,Bolero,SUV,Diesel,2018,Individual,TN,Expired,Not Required,4,8,1
+Ashok Leyland,Lynx,Bus,Diesel,2021,Company,AP,Valid,Expired,0,5,0
+BharatBenz,2823R,Truck,Diesel,2005,Individual,KA,Expired,Expired,0,21,0
+Toyota,Innova Crysta,Van,Diesel,2009,Individual,TN,Valid,Not Required,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2015,Company,TS,Valid,Expired,1,11,1
+Tata,Nexon,SUV,Electric,2025,Company,TN,Valid,Not Required,0,1,0
+Ashok Leyland,Boss,Truck,Diesel,2025,Individual,KL,Valid,Valid,5,1,1
+Toyota,Fortuner,SUV,Diesel,2007,Company,AP,Expired,Not Required,0,19,0
+Toyota,Fortuner,SUV,Diesel,2025,Individual,AP,Valid,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2006,Company,KL,Expired,Valid,1,20,1
+Tata,Harrier,SUV,Diesel,2009,Company,AP,Expired,Not Required,0,17,0
+Tata,Harrier,SUV,Diesel,2015,Individual,KL,Valid,Not Required,3,11,1
+Eicher,Pro 2049,LCV,Diesel,2010,Company,TS,Valid,Expired,4,16,1
+Toyota,Fortuner,SUV,Diesel,2020,Individual,TN,Valid,Not Required,1,6,1
+Tata,Nexon,SUV,Electric,2022,Company,KA,Valid,Not Required,0,4,0
+BharatBenz,2823R,Truck,Diesel,2021,Individual,TS,Valid,Valid,2,5,1
+Eicher,Pro 2049,LCV,Diesel,2016,Individual,TS,Expired,Expired,1,10,1
+Maruti Suzuki,Swift,Car,CNG,2016,Individual,KA,Valid,Not Required,1,10,1
+Hyundai,i20,Car,Petrol,2012,Individual,TN,Expired,Not Required,0,14,0
+Eicher,Pro 2049,LCV,Diesel,2007,Company,TS,Expired,Valid,0,19,0
+Tata,Harrier,SUV,Diesel,2022,Company,TS,Valid,Not Required,0,4,0
+Hyundai,Creta,SUV,Petrol,2012,Company,TS,Valid,Not Required,1,14,1
+Toyota,Fortuner,SUV,Petrol,2005,Company,AP,Expired,Not Required,0,21,0
+Mahindra,Bolero,SUV,Diesel,2010,Individual,AP,Valid,Not Required,1,16,1
+Kia,Seltos,SUV,Diesel,2023,Company,TS,Valid,Not Required,0,3,0
+Kia,Seltos,SUV,Diesel,2014,Company,TS,Valid,Not Required,1,12,1
+Eicher,Pro 2049,LCV,Diesel,2018,Company,KL,Expired,Valid,2,8,1
+Hyundai,Creta,SUV,Petrol,2005,Company,KL,Expired,Not Required,1,21,1
+Hyundai,i20,Car,Petrol,2024,Individual,TS,Valid,Not Required,0,2,0
+Hyundai,Venue,SUV,Diesel,2006,Individual,KL,Expired,Not Required,0,20,0
+Ashok Leyland,Boss,Truck,Diesel,2024,Individual,KA,Valid,Expired,2,2,1
+Tata,Harrier,SUV,Diesel,2013,Individual,TS,Valid,Not Required,0,13,0
+Maruti Suzuki,Baleno,Car,Petrol,2008,Individual,KL,Valid,Not Required,0,18,0
+Eicher,Pro 2049,LCV,Diesel,2013,Company,KL,Valid,Valid,4,13,1
+Mahindra,XUV700,SUV,Diesel,2009,Individual,TN,Expired,Not Required,3,17,1
+Maruti Suzuki,Baleno,Car,Petrol,2014,Company,KL,Valid,Not Required,0,12,0
+Maruti Suzuki,Swift,Car,CNG,2021,Company,KL,Valid,Not Required,3,5,1
+BharatBenz,2823R,Truck,Diesel,2011,Individual,KA,Expired,Valid,5,15,1
+Toyota,Fortuner,SUV,Diesel,2020,Individual,TN,Valid,Not Required,0,6,0
+Hyundai,i20,Car,Petrol,2011,Company,KA,Expired,Not Required,3,15,1
+Eicher,Pro 2049,LCV,Diesel,2011,Company,AP,Expired,Valid,0,15,0
+Kia,Sonet,SUV,Diesel,2016,Individual,AP,Expired,Not Required,2,10,1
+BharatBenz,2823R,Truck,Diesel,2018,Company,KL,Expired,Valid,1,8,1
+Toyota,Fortuner,SUV,Petrol,2010,Individual,KL,Expired,Not Required,2,16,1
+Maruti Suzuki,Brezza,SUV,CNG,2006,Company,TN,Valid,Not Required,0,20,0
+Ashok Leyland,Boss,Truck,Diesel,2006,Individual,TN,Expired,Valid,3,20,1
+Kia,Seltos,SUV,Petrol,2005,Company,AP,Expired,Not Required,1,21,1
+Mahindra,Bolero,SUV,Diesel,2022,Individual,TN,Valid,Not Required,0,4,0
+Hyundai,Creta,SUV,Petrol,2011,Individual,AP,Expired,Not Required,2,15,1
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,AP,Valid,Valid,5,6,1
+Kia,Sonet,SUV,Petrol,2010,Individual,TN,Expired,Not Required,2,16,1
+Toyota,Fortuner,SUV,Diesel,2009,Individual,AP,Expired,Not Required,0,17,0
+Toyota,Fortuner,SUV,Petrol,2010,Company,AP,Valid,Not Required,0,16,0
+Maruti Suzuki,Brezza,SUV,CNG,2007,Company,TN,Valid,Not Required,2,19,1
+Eicher,Pro 2049,LCV,Diesel,2006,Individual,KA,Expired,Valid,0,20,0
+Ashok Leyland,Boss,Truck,Diesel,2017,Company,TN,Valid,Valid,5,9,1
+Toyota,Fortuner,SUV,Diesel,2008,Individual,TS,Valid,Not Required,1,18,1
+Eicher,Pro 2049,LCV,Diesel,2012,Individual,AP,Expired,Valid,0,14,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,KA,Valid,Valid,2,5,1
+Mahindra,Scorpio N,SUV,Petrol,2005,Individual,TS,Valid,Not Required,2,21,1
+Toyota,Innova Crysta,Van,Diesel,2013,Company,TS,Expired,Not Required,0,13,0
+Hyundai,i20,Car,Petrol,2009,Company,AP,Expired,Not Required,1,17,1
+Eicher,Pro 2049,LCV,Diesel,2025,Company,KA,Valid,Valid,0,1,0
+Maruti Suzuki,Ertiga,Van,CNG,2007,Company,TN,Expired,Not Required,0,19,0
+Mahindra,Scorpio N,SUV,Petrol,2020,Individual,KL,Valid,Not Required,3,6,1
+Toyota,Innova Crysta,Van,Petrol,2021,Individual,TN,Valid,Not Required,0,5,0
+Tata,Punch,SUV,Electric,2020,Company,KL,Valid,Not Required,0,6,0
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,TN,Valid,Valid,0,3,0
+Kia,Seltos,SUV,Diesel,2018,Company,KA,Valid,Not Required,0,8,0
+Ashok Leyland,Lynx,Bus,Diesel,2025,Company,TS,Valid,Expired,0,1,0
+Kia,Sonet,SUV,Petrol,2017,Company,KL,Expired,Not Required,3,9,1
+Maruti Suzuki,Swift,Car,Petrol,2017,Company,TS,Valid,Not Required,2,9,1
+Kia,Seltos,SUV,Diesel,2017,Individual,TN,Valid,Not Required,0,9,0
+Ashok Leyland,Lynx,Bus,Diesel,2020,Individual,KL,Valid,Valid,0,6,0
+Kia,Sonet,SUV,Petrol,2018,Individual,KA,Expired,Not Required,1,8,1
+Ashok Leyland,Lynx,Bus,Diesel,2024,Individual,KL,Valid,Expired,0,2,0
+Maruti Suzuki,Swift,Car,CNG,2023,Company,TS,Valid,Not Required,0,3,0
+Hyundai,Venue,SUV,Diesel,2023,Company,KA,Valid,Not Required,2,3,1
+Tata,Nexon,SUV,Diesel,2014,Individual,TS,Expired,Not Required,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2017,Company,KA,Expired,Valid,0,9,0
+Ashok Leyland,Boss,Truck,Diesel,2006,Company,TS,Valid,Valid,4,20,1
+Mahindra,Scorpio N,SUV,Petrol,2016,Company,TN,Valid,Not Required,1,10,1
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,AP,Expired,Valid,3,15,1
+Kia,Sonet,SUV,Petrol,2019,Company,TN,Valid,Not Required,1,7,1
+Hyundai,Venue,SUV,Petrol,2018,Company,TN,Valid,Not Required,2,8,1
+Ashok Leyland,Boss,Truck,Diesel,2020,Company,TN,Valid,Valid,3,6,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,TS,Valid,Expired,4,12,1
+Toyota,Innova Crysta,Van,Petrol,2020,Company,AP,Expired,Not Required,0,6,0
+Maruti Suzuki,Ertiga,Van,CNG,2018,Individual,TS,Expired,Not Required,1,8,1
+Ashok Leyland,Boss,Truck,Diesel,2009,Individual,TN,Valid,Valid,1,17,1
+Maruti Suzuki,Swift,Car,CNG,2008,Company,KL,Valid,Not Required,0,18,0
+Mahindra,XUV700,SUV,Petrol,2012,Company,KA,Valid,Not Required,3,14,1
+BharatBenz,2823R,Truck,Diesel,2020,Individual,TS,Valid,Valid,0,6,0
+Hyundai,i20,Car,Petrol,2015,Individual,TN,Expired,Not Required,0,11,0
+Eicher,Pro 2049,LCV,Diesel,2014,Individual,AP,Valid,Valid,2,12,1
+BharatBenz,2823R,Truck,Diesel,2020,Individual,AP,Valid,Valid,2,6,1
+Eicher,Pro 2049,LCV,Diesel,2017,Individual,KA,Expired,Expired,0,9,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,KL,Valid,Valid,0,8,0
+Toyota,Fortuner,SUV,Petrol,2025,Company,TS,Valid,Not Required,2,1,1
+Hyundai,Venue,SUV,Diesel,2011,Company,KA,Expired,Not Required,2,15,1
+Eicher,Pro 2049,LCV,Diesel,2013,Individual,TN,Valid,Valid,0,13,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,TS,Valid,Valid,2,8,1
+Ashok Leyland,Boss,Truck,Diesel,2010,Individual,TS,Expired,Expired,1,16,1
+Maruti Suzuki,Ertiga,Van,Petrol,2022,Company,TN,Valid,Not Required,1,4,1
+Kia,Seltos,SUV,Petrol,2020,Company,TS,Valid,Not Required,0,6,0
+Ashok Leyland,Lynx,Bus,Diesel,2012,Individual,AP,Valid,Expired,0,14,0
+Toyota,Fortuner,SUV,Petrol,2013,Individual,KA,Valid,Not Required,0,13,0
+Mahindra,XUV700,SUV,Diesel,2005,Individual,TS,Valid,Not Required,2,21,1
+Toyota,Fortuner,SUV,Petrol,2022,Individual,AP,Valid,Not Required,4,4,1
+Ashok Leyland,Boss,Truck,Diesel,2017,Individual,TN,Expired,Expired,1,9,1
+Tata,Punch,SUV,Electric,2019,Individual,AP,Valid,Not Required,0,7,0
+Kia,Sonet,SUV,Diesel,2017,Individual,KL,Valid,Not Required,1,9,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,TS,Valid,Expired,0,12,0
+Hyundai,i20,Car,Petrol,2006,Company,KA,Expired,Not Required,0,20,0
+Ashok Leyland,Boss,Truck,Diesel,2008,Company,KA,Expired,Expired,1,18,1
+BharatBenz,2823R,Truck,Diesel,2021,Company,KA,Valid,Valid,4,5,1
+Maruti Suzuki,Brezza,SUV,CNG,2012,Individual,TS,Valid,Not Required,0,14,0
+Tata,Nexon,SUV,Electric,2005,Individual,AP,Expired,Not Required,0,21,0
+BharatBenz,2823R,Truck,Diesel,2023,Individual,KA,Valid,Valid,5,3,1
+Eicher,Pro 2049,LCV,Diesel,2016,Individual,TS,Expired,Valid,2,10,1
+Mahindra,Bolero,SUV,Diesel,2023,Individual,AP,Valid,Not Required,0,3,0
+BharatBenz,2823R,Truck,Diesel,2005,Individual,KA,Valid,Valid,1,21,1
+Eicher,Pro 2049,LCV,Diesel,2013,Company,AP,Expired,Valid,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2007,Company,KL,Valid,Valid,0,19,0
+Tata,Tiago,Car,Electric,2009,Company,TN,Valid,Not Required,0,17,0
+Toyota,Fortuner,SUV,Diesel,2007,Individual,KA,Valid,Not Required,0,19,0
+Ashok Leyland,Lynx,Bus,Diesel,2010,Company,KL,Expired,Valid,0,16,0
+Maruti Suzuki,Swift,Car,CNG,2019,Individual,KL,Valid,Not Required,0,7,0
+BharatBenz,2823R,Truck,Diesel,2008,Company,TS,Valid,Valid,1,18,1
+Kia,Sonet,SUV,Diesel,2008,Company,KL,Valid,Not Required,0,18,0
+Kia,Seltos,SUV,Diesel,2019,Individual,KL,Valid,Not Required,2,7,1
+Tata,Nexon,SUV,Petrol,2020,Company,KA,Valid,Not Required,3,6,1
+Toyota,Innova Crysta,Van,Petrol,2009,Company,KA,Valid,Not Required,0,17,0
+Toyota,Innova Crysta,Van,Petrol,2025,Individual,KA,Valid,Not Required,0,1,0
+Hyundai,Creta,SUV,Petrol,2015,Individual,TS,Valid,Not Required,3,11,1
+Maruti Suzuki,Swift,Car,CNG,2014,Individual,AP,Expired,Not Required,0,12,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,KL,Expired,Valid,2,5,1
+Ashok Leyland,Boss,Truck,Diesel,2013,Individual,AP,Valid,Expired,1,13,1
+Ashok Leyland,Boss,Truck,Diesel,2023,Individual,KA,Valid,Valid,2,3,1
+Ashok Leyland,Lynx,Bus,Diesel,2013,Individual,KL,Valid,Valid,1,13,1
+Hyundai,Venue,SUV,Diesel,2024,Individual,AP,Valid,Not Required,1,2,1
+Tata,Harrier,SUV,Diesel,2016,Individual,TN,Valid,Not Required,2,10,1
+Hyundai,Venue,SUV,Petrol,2013,Individual,TS,Expired,Not Required,2,13,1
+BharatBenz,2823R,Truck,Diesel,2022,Individual,TN,Valid,Valid,0,4,0
+Tata,Punch,SUV,Petrol,2017,Individual,AP,Expired,Not Required,1,9,1
+Tata,Punch,SUV,Electric,2012,Individual,AP,Valid,Not Required,0,14,0
+Kia,Sonet,SUV,Petrol,2022,Company,KA,Valid,Not Required,3,4,1
+Ashok Leyland,Boss,Truck,Diesel,2019,Company,KA,Valid,Valid,3,7,1
+Maruti Suzuki,Swift,Car,CNG,2005,Individual,TN,Expired,Not Required,2,21,1
+Hyundai,Venue,SUV,Diesel,2024,Company,TS,Valid,Not Required,3,2,1
+Mahindra,Scorpio N,SUV,Diesel,2010,Individual,TN,Expired,Not Required,0,16,0
+Hyundai,Venue,SUV,Petrol,2006,Individual,AP,Expired,Not Required,4,20,1
+Hyundai,Venue,SUV,Petrol,2015,Company,KL,Valid,Not Required,0,11,0
+Ashok Leyland,Boss,Truck,Diesel,2013,Individual,KA,Valid,Valid,0,13,0
+Mahindra,XUV700,SUV,Diesel,2014,Individual,AP,Valid,Not Required,3,12,1
+BharatBenz,2823R,Truck,Diesel,2024,Company,KA,Valid,Expired,0,2,0
+Ashok Leyland,Boss,Truck,Diesel,2009,Company,KA,Expired,Expired,3,17,1
+Maruti Suzuki,Baleno,Car,Petrol,2015,Company,AP,Valid,Not Required,0,11,0
+Maruti Suzuki,Brezza,SUV,CNG,2022,Individual,AP,Valid,Not Required,0,4,0
+Eicher,Pro 2049,LCV,Diesel,2018,Individual,KA,Valid,Expired,0,8,0
+BharatBenz,2823R,Truck,Diesel,2020,Individual,KL,Valid,Expired,0,6,0
+Hyundai,Venue,SUV,Petrol,2007,Individual,KA,Valid,Not Required,0,19,0
+Maruti Suzuki,Baleno,Car,CNG,2006,Company,TS,Expired,Not Required,0,20,0
+Mahindra,Bolero,SUV,Diesel,2008,Individual,KL,Expired,Not Required,0,18,0
+Mahindra,Scorpio N,SUV,Petrol,2015,Individual,TS,Expired,Not Required,1,11,1
+Mahindra,Bolero,SUV,Diesel,2009,Individual,KA,Expired,Not Required,0,17,0
+Ashok Leyland,Lynx,Bus,Diesel,2009,Individual,KA,Expired,Valid,2,17,1
+Mahindra,Bolero,SUV,Diesel,2014,Individual,KL,Valid,Not Required,4,12,1
+Tata,Harrier,SUV,Diesel,2005,Individual,KL,Expired,Not Required,2,21,1
+Ashok Leyland,Boss,Truck,Diesel,2007,Individual,TS,Expired,Valid,4,19,1
+Ashok Leyland,Lynx,Bus,Diesel,2009,Individual,AP,Expired,Valid,3,17,1
+Kia,Sonet,SUV,Petrol,2012,Individual,KA,Expired,Not Required,2,14,1
+Eicher,Pro 2049,LCV,Diesel,2016,Individual,KL,Expired,Valid,0,10,0
+Mahindra,Bolero,SUV,Diesel,2024,Individual,AP,Expired,Not Required,0,2,0
+Kia,Seltos,SUV,Diesel,2017,Individual,AP,Expired,Not Required,1,9,1
+Hyundai,i20,Car,Petrol,2010,Company,KA,Valid,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,KA,Valid,Expired,0,4,0
+Tata,Nexon,SUV,Petrol,2011,Individual,KL,Valid,Not Required,5,15,1
+Ashok Leyland,Lynx,Bus,Diesel,2016,Company,KL,Expired,Valid,1,10,1
+Hyundai,Venue,SUV,Petrol,2019,Individual,KA,Valid,Not Required,0,7,0
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,AP,Valid,Valid,3,12,1
+Kia,Seltos,SUV,Petrol,2009,Company,KL,Valid,Not Required,2,17,1
+Toyota,Fortuner,SUV,Diesel,2007,Individual,KA,Expired,Not Required,2,19,1
+BharatBenz,2823R,Truck,Diesel,2017,Individual,KL,Expired,Expired,0,9,0
+Ashok Leyland,Boss,Truck,Diesel,2008,Company,TS,Valid,Valid,2,18,1
+Maruti Suzuki,Swift,Car,Petrol,2005,Company,AP,Expired,Not Required,0,21,0
+Toyota,Innova Crysta,Van,Diesel,2015,Company,AP,Valid,Not Required,0,11,0
+Toyota,Fortuner,SUV,Diesel,2019,Company,KL,Valid,Not Required,3,7,1
+Toyota,Fortuner,SUV,Diesel,2009,Individual,TS,Valid,Not Required,1,17,1
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,AP,Valid,Valid,0,3,0
+Maruti Suzuki,Ertiga,Van,Petrol,2020,Company,AP,Valid,Not Required,0,6,0
+Maruti Suzuki,Baleno,Car,CNG,2022,Individual,KA,Valid,Not Required,0,4,0
+BharatBenz,2823R,Truck,Diesel,2010,Individual,AP,Expired,Valid,0,16,0
+BharatBenz,2823R,Truck,Diesel,2023,Individual,KA,Valid,Valid,1,3,1
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,KA,Expired,Valid,3,15,1
+Maruti Suzuki,Swift,Car,CNG,2005,Company,TN,Expired,Not Required,0,21,0
+Toyota,Innova Crysta,Van,Petrol,2007,Company,KA,Valid,Not Required,0,19,0
+Eicher,Pro 2049,LCV,Diesel,2022,Individual,AP,Expired,Expired,3,4,1
+Maruti Suzuki,Ertiga,Van,CNG,2014,Company,AP,Expired,Not Required,2,12,1
+Toyota,Fortuner,SUV,Petrol,2008,Individual,KL,Expired,Not Required,0,18,0
+Maruti Suzuki,Baleno,Car,CNG,2007,Company,TS,Expired,Not Required,0,19,0
+Mahindra,Scorpio N,SUV,Petrol,2010,Company,TS,Expired,Not Required,3,16,1
+BharatBenz,2823R,Truck,Diesel,2021,Company,TS,Valid,Valid,0,5,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,KL,Valid,Expired,3,5,1
+Maruti Suzuki,Swift,Car,Petrol,2020,Individual,KA,Valid,Not Required,0,6,0
+Toyota,Fortuner,SUV,Petrol,2020,Company,KL,Expired,Not Required,0,6,0
+BharatBenz,2823R,Truck,Diesel,2022,Individual,KA,Valid,Valid,2,4,1
+Toyota,Fortuner,SUV,Petrol,2024,Individual,TN,Expired,Not Required,3,2,1
+Ashok Leyland,Boss,Truck,Diesel,2016,Individual,KL,Expired,Valid,0,10,0
+Tata,Nexon,SUV,Electric,2018,Company,KA,Expired,Not Required,0,8,0
+Mahindra,Scorpio N,SUV,Diesel,2008,Individual,TS,Expired,Not Required,5,18,1
+Hyundai,Venue,SUV,Diesel,2023,Company,TN,Expired,Not Required,0,3,0
+Tata,Harrier,SUV,Diesel,2022,Company,KA,Valid,Not Required,4,4,1
+Ashok Leyland,Boss,Truck,Diesel,2012,Individual,TN,Expired,Valid,0,14,0
+Toyota,Innova Crysta,Van,Diesel,2022,Individual,AP,Valid,Not Required,1,4,1
+Maruti Suzuki,Brezza,SUV,Petrol,2010,Company,KL,Expired,Not Required,2,16,1
+Eicher,Pro 2049,LCV,Diesel,2005,Individual,TN,Valid,Valid,1,21,1
+Tata,Tiago,Car,CNG,2010,Individual,KL,Expired,Not Required,5,16,1
+Hyundai,i20,Car,Petrol,2010,Individual,TS,Expired,Not Required,1,16,1
+BharatBenz,2823R,Truck,Diesel,2006,Individual,TN,Expired,Valid,3,20,1
+BharatBenz,2823R,Truck,Diesel,2011,Company,KA,Valid,Valid,1,15,1
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,AP,Valid,Valid,2,6,1
+Toyota,Fortuner,SUV,Diesel,2017,Individual,KL,Valid,Not Required,0,9,0
+Tata,Harrier,SUV,Diesel,2019,Company,KL,Valid,Not Required,0,7,0
+Hyundai,i20,Car,Petrol,2013,Company,TN,Valid,Not Required,0,13,0
+Toyota,Fortuner,SUV,Diesel,2016,Company,AP,Valid,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2024,Company,TN,Valid,Expired,0,2,0
+Hyundai,Creta,SUV,Diesel,2015,Individual,TS,Valid,Not Required,0,11,0
+Ashok Leyland,Lynx,Bus,Diesel,2016,Individual,TS,Valid,Valid,5,10,1
+Mahindra,XUV700,SUV,Diesel,2011,Company,TN,Expired,Not Required,0,15,0
+Hyundai,i20,Car,Petrol,2014,Company,TS,Valid,Not Required,2,12,1
+Tata,Nexon,SUV,Diesel,2022,Company,TS,Valid,Not Required,0,4,0
+Kia,Seltos,SUV,Diesel,2013,Company,TS,Expired,Not Required,2,13,1
+Mahindra,XUV700,SUV,Diesel,2009,Individual,TN,Valid,Not Required,1,17,1
+Hyundai,Venue,SUV,Diesel,2009,Individual,TS,Expired,Not Required,0,17,0
+Maruti Suzuki,Baleno,Car,CNG,2011,Individual,AP,Expired,Not Required,0,15,0
+Kia,Seltos,SUV,Diesel,2010,Individual,KL,Expired,Not Required,0,16,0
+Ashok Leyland,Boss,Truck,Diesel,2024,Company,KL,Expired,Valid,1,2,1
+Tata,Harrier,SUV,Diesel,2008,Company,AP,Expired,Not Required,0,18,0
+Maruti Suzuki,Swift,Car,CNG,2019,Individual,KL,Valid,Not Required,0,7,0
+BharatBenz,2823R,Truck,Diesel,2016,Company,TN,Valid,Valid,0,10,0
+Mahindra,Bolero,SUV,Diesel,2016,Company,TS,Valid,Not Required,0,10,0
+Hyundai,Creta,SUV,Diesel,2014,Individual,TN,Expired,Not Required,0,12,0
+BharatBenz,2823R,Truck,Diesel,2012,Individual,AP,Expired,Valid,0,14,0
+Mahindra,Bolero,SUV,Diesel,2010,Company,TN,Valid,Not Required,0,16,0
+Maruti Suzuki,Brezza,SUV,CNG,2019,Company,AP,Valid,Not Required,0,7,0
+Mahindra,Bolero,SUV,Diesel,2021,Individual,KA,Valid,Not Required,0,5,0
+Eicher,Pro 2049,LCV,Diesel,2005,Company,AP,Expired,Valid,3,21,1
+Eicher,Pro 2049,LCV,Diesel,2021,Company,TS,Valid,Expired,2,5,1
+Hyundai,i20,Car,Petrol,2016,Individual,KL,Valid,Not Required,3,10,1
+Hyundai,Venue,SUV,Diesel,2018,Company,KA,Expired,Not Required,0,8,0
+Mahindra,Scorpio N,SUV,Petrol,2020,Individual,TN,Valid,Not Required,0,6,0
+Mahindra,XUV700,SUV,Petrol,2014,Company,TN,Valid,Not Required,2,12,1
+Tata,Tiago,Car,Electric,2025,Individual,TN,Valid,Not Required,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,AP,Valid,Valid,0,3,0
+Kia,Seltos,SUV,Petrol,2011,Individual,AP,Expired,Not Required,0,15,0
+Tata,Tiago,Car,Petrol,2014,Individual,TN,Valid,Not Required,0,12,0
+BharatBenz,2823R,Truck,Diesel,2009,Company,TN,Expired,Valid,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2013,Company,KL,Valid,Expired,1,13,1
+Tata,Punch,SUV,Electric,2005,Individual,KA,Expired,Not Required,0,21,0
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,TN,Expired,Valid,2,12,1
+Tata,Punch,SUV,Petrol,2021,Individual,TN,Valid,Not Required,3,5,1
+Mahindra,XUV700,SUV,Petrol,2020,Individual,KL,Valid,Not Required,1,6,1
+Tata,Harrier,SUV,Diesel,2012,Individual,AP,Valid,Not Required,1,14,1
+Ashok Leyland,Lynx,Bus,Diesel,2007,Company,KL,Expired,Expired,0,19,0
+BharatBenz,2823R,Truck,Diesel,2017,Company,KA,Expired,Valid,3,9,1
+Toyota,Fortuner,SUV,Diesel,2012,Company,KL,Expired,Not Required,3,14,1
+Toyota,Innova Crysta,Van,Diesel,2025,Company,KL,Valid,Not Required,0,1,0
+Mahindra,Scorpio N,SUV,Petrol,2022,Company,KA,Valid,Not Required,0,4,0
+Toyota,Innova Crysta,Van,Diesel,2011,Individual,AP,Expired,Not Required,0,15,0
+Tata,Tiago,Car,Electric,2019,Individual,TS,Valid,Not Required,3,7,1
+Mahindra,Bolero,SUV,Diesel,2009,Individual,AP,Valid,Not Required,1,17,1
+Eicher,Pro 2049,LCV,Diesel,2021,Company,TN,Valid,Valid,2,5,1
+Eicher,Pro 2049,LCV,Diesel,2012,Individual,AP,Expired,Valid,1,14,1
+Toyota,Innova Crysta,Van,Petrol,2018,Individual,AP,Expired,Not Required,1,8,1
+Ashok Leyland,Lynx,Bus,Diesel,2006,Company,TN,Expired,Valid,1,20,1
+Hyundai,Creta,SUV,Petrol,2019,Individual,KL,Valid,Not Required,3,7,1
+Maruti Suzuki,Brezza,SUV,Petrol,2010,Company,TS,Expired,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2010,Company,KL,Valid,Valid,0,16,0
+Tata,Punch,SUV,CNG,2006,Individual,AP,Expired,Not Required,0,20,0
+Tata,Punch,SUV,Electric,2009,Individual,AP,Expired,Not Required,3,17,1
+Tata,Harrier,SUV,Diesel,2024,Individual,KA,Valid,Not Required,0,2,0
+Ashok Leyland,Boss,Truck,Diesel,2006,Individual,KL,Valid,Valid,0,20,0
+Mahindra,Scorpio N,SUV,Diesel,2017,Company,KA,Valid,Not Required,0,9,0
+BharatBenz,2823R,Truck,Diesel,2023,Company,TN,Valid,Valid,0,3,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,KL,Valid,Valid,2,19,1
+Maruti Suzuki,Ertiga,Van,CNG,2014,Individual,TS,Expired,Not Required,0,12,0
+Maruti Suzuki,Swift,Car,Petrol,2015,Individual,KL,Expired,Not Required,2,11,1
+Ashok Leyland,Lynx,Bus,Diesel,2025,Individual,AP,Valid,Valid,0,1,0
+Kia,Seltos,SUV,Diesel,2013,Individual,KL,Valid,Not Required,0,13,0
+Mahindra,XUV700,SUV,Diesel,2015,Company,TN,Expired,Not Required,0,11,0
+Maruti Suzuki,Swift,Car,CNG,2015,Company,AP,Valid,Not Required,0,11,0
+Maruti Suzuki,Swift,Car,CNG,2021,Individual,TS,Valid,Not Required,2,5,1
+Hyundai,Venue,SUV,Petrol,2014,Individual,KA,Valid,Not Required,2,12,1
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,AP,Valid,Valid,1,3,1
+Mahindra,Bolero,SUV,Diesel,2006,Individual,AP,Valid,Not Required,2,20,1
+Maruti Suzuki,Baleno,Car,Petrol,2013,Individual,AP,Expired,Not Required,3,13,1
+Kia,Sonet,SUV,Petrol,2020,Individual,KA,Valid,Not Required,2,6,1
+Hyundai,Venue,SUV,Petrol,2010,Individual,KL,Valid,Not Required,1,16,1
+BharatBenz,2823R,Truck,Diesel,2025,Individual,KA,Valid,Expired,3,1,1
+Maruti Suzuki,Ertiga,Van,CNG,2010,Company,KA,Expired,Not Required,2,16,1
+Toyota,Innova Crysta,Van,Petrol,2018,Individual,TS,Valid,Not Required,0,8,0
+Toyota,Innova Crysta,Van,Petrol,2021,Individual,KL,Valid,Not Required,0,5,0
+BharatBenz,2823R,Truck,Diesel,2009,Individual,TS,Expired,Valid,0,17,0
+Mahindra,Bolero,SUV,Diesel,2017,Company,TS,Expired,Not Required,1,9,1
+Mahindra,XUV700,SUV,Petrol,2019,Company,TS,Valid,Not Required,0,7,0
+Kia,Sonet,SUV,Diesel,2010,Company,TN,Expired,Not Required,0,16,0
+Maruti Suzuki,Brezza,SUV,Petrol,2016,Individual,AP,Expired,Not Required,0,10,0
+Ashok Leyland,Boss,Truck,Diesel,2018,Company,TN,Expired,Valid,0,8,0
+Tata,Nexon,SUV,Diesel,2011,Company,AP,Valid,Not Required,0,15,0
+BharatBenz,2823R,Truck,Diesel,2006,Company,AP,Expired,Valid,0,20,0
+Toyota,Innova Crysta,Van,Diesel,2005,Company,KA,Expired,Not Required,0,21,0
+Hyundai,Venue,SUV,Diesel,2016,Company,TN,Valid,Not Required,0,10,0
+Toyota,Fortuner,SUV,Diesel,2024,Company,TN,Valid,Not Required,3,2,1
+Eicher,Pro 2049,LCV,Diesel,2022,Individual,AP,Valid,Valid,0,4,0
+BharatBenz,2823R,Truck,Diesel,2017,Company,TN,Expired,Valid,0,9,0
+Mahindra,Scorpio N,SUV,Diesel,2020,Company,KL,Valid,Not Required,0,6,0
+Mahindra,Scorpio N,SUV,Diesel,2005,Individual,TS,Expired,Not Required,0,21,0
+Hyundai,Venue,SUV,Petrol,2019,Individual,AP,Valid,Not Required,1,7,1
+Kia,Sonet,SUV,Diesel,2010,Company,KL,Valid,Not Required,0,16,0
+Tata,Harrier,SUV,Diesel,2021,Individual,KA,Valid,Not Required,3,5,1
+Ashok Leyland,Lynx,Bus,Diesel,2018,Individual,KA,Valid,Expired,0,8,0
+Maruti Suzuki,Brezza,SUV,Petrol,2011,Company,KL,Expired,Not Required,0,15,0
+Maruti Suzuki,Baleno,Car,Petrol,2009,Individual,KL,Expired,Not Required,1,17,1
+Ashok Leyland,Lynx,Bus,Diesel,2014,Individual,TS,Expired,Valid,2,12,1
+Ashok Leyland,Lynx,Bus,Diesel,2023,Individual,KA,Expired,Valid,0,3,0
+Mahindra,XUV700,SUV,Diesel,2007,Individual,KA,Valid,Not Required,1,19,1
+Maruti Suzuki,Brezza,SUV,Petrol,2014,Company,TS,Valid,Not Required,0,12,0
+Hyundai,Creta,SUV,Petrol,2020,Company,AP,Valid,Not Required,1,6,1
+Tata,Harrier,SUV,Diesel,2025,Individual,TN,Valid,Not Required,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,KA,Valid,Valid,1,4,1
+Ashok Leyland,Lynx,Bus,Diesel,2013,Company,KL,Valid,Valid,2,13,1
+BharatBenz,2823R,Truck,Diesel,2005,Company,AP,Expired,Expired,0,21,0
+Ashok Leyland,Lynx,Bus,Diesel,2017,Individual,TS,Valid,Valid,0,9,0
+BharatBenz,2823R,Truck,Diesel,2015,Individual,KL,Expired,Valid,0,11,0
+Tata,Punch,SUV,Petrol,2022,Individual,KL,Valid,Not Required,1,4,1
+Tata,Tiago,Car,Petrol,2023,Individual,TN,Valid,Not Required,0,3,0
+Maruti Suzuki,Swift,Car,CNG,2023,Company,TS,Valid,Not Required,2,3,1
+BharatBenz,2823R,Truck,Diesel,2020,Individual,KL,Valid,Valid,2,6,1
+Maruti Suzuki,Swift,Car,CNG,2018,Individual,TN,Valid,Not Required,0,8,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Company,TN,Valid,Valid,0,5,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,TN,Expired,Expired,4,8,1
+Mahindra,XUV700,SUV,Petrol,2015,Individual,KL,Expired,Not Required,0,11,0
+Kia,Seltos,SUV,Diesel,2008,Company,AP,Valid,Not Required,1,18,1
+Tata,Tiago,Car,Electric,2021,Company,KL,Valid,Not Required,3,5,1
+Ashok Leyland,Boss,Truck,Diesel,2013,Company,KL,Valid,Valid,3,13,1
+Toyota,Innova Crysta,Van,Diesel,2022,Individual,KA,Valid,Not Required,0,4,0
+Tata,Nexon,SUV,Electric,2008,Company,KL,Expired,Not Required,2,18,1
+Mahindra,Bolero,SUV,Diesel,2007,Company,TN,Expired,Not Required,0,19,0
+Kia,Seltos,SUV,Diesel,2024,Individual,TN,Valid,Not Required,0,2,0
+Toyota,Innova Crysta,Van,Petrol,2008,Company,TN,Expired,Not Required,0,18,0
+Mahindra,XUV700,SUV,Petrol,2018,Individual,KL,Expired,Not Required,0,8,0
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,TS,Expired,Valid,1,11,1
+BharatBenz,2823R,Truck,Diesel,2005,Company,TS,Expired,Valid,1,21,1
+Hyundai,Creta,SUV,Diesel,2022,Company,TN,Valid,Not Required,2,4,1
+BharatBenz,2823R,Truck,Diesel,2015,Individual,TN,Valid,Expired,1,11,1
+Ashok Leyland,Boss,Truck,Diesel,2018,Company,TS,Valid,Expired,0,8,0
+Ashok Leyland,Boss,Truck,Diesel,2024,Individual,AP,Expired,Expired,0,2,0
+Tata,Harrier,SUV,Diesel,2025,Company,KA,Valid,Not Required,0,1,0
+Tata,Harrier,SUV,Diesel,2018,Company,KA,Valid,Not Required,0,8,0
+Toyota,Innova Crysta,Van,Petrol,2005,Individual,KA,Valid,Not Required,0,21,0
+Toyota,Innova Crysta,Van,Petrol,2018,Individual,TN,Valid,Not Required,1,8,1
+BharatBenz,2823R,Truck,Diesel,2015,Individual,KL,Expired,Valid,0,11,0
+Kia,Seltos,SUV,Diesel,2019,Individual,TS,Valid,Not Required,1,7,1
+Toyota,Fortuner,SUV,Diesel,2019,Company,KA,Valid,Not Required,0,7,0
+Kia,Sonet,SUV,Petrol,2012,Company,KA,Valid,Not Required,2,14,1
+Mahindra,XUV700,SUV,Diesel,2010,Company,KL,Valid,Not Required,0,16,0
+Ashok Leyland,Lynx,Bus,Diesel,2020,Individual,KA,Valid,Expired,0,6,0
+Tata,Tiago,Car,CNG,2025,Individual,KL,Valid,Not Required,0,1,0
+Maruti Suzuki,Ertiga,Van,Petrol,2009,Company,TN,Expired,Not Required,0,17,0
+Maruti Suzuki,Baleno,Car,CNG,2018,Individual,TN,Valid,Not Required,3,8,1
+Eicher,Pro 2049,LCV,Diesel,2016,Company,KA,Valid,Valid,0,10,0
+Maruti Suzuki,Ertiga,Van,CNG,2013,Company,KL,Expired,Not Required,4,13,1
+Kia,Seltos,SUV,Petrol,2025,Individual,KL,Valid,Not Required,0,1,0
+Kia,Seltos,SUV,Petrol,2008,Individual,TN,Expired,Not Required,1,18,1
+Eicher,Pro 2049,LCV,Diesel,2018,Company,TN,Expired,Expired,1,8,1
+Kia,Seltos,SUV,Petrol,2005,Individual,AP,Expired,Not Required,3,21,1
+Ashok Leyland,Lynx,Bus,Diesel,2023,Company,TS,Valid,Valid,4,3,1
+Mahindra,Bolero,SUV,Diesel,2024,Individual,KA,Valid,Not Required,0,2,0
+Toyota,Fortuner,SUV,Petrol,2022,Company,TN,Valid,Not Required,0,4,0
+Maruti Suzuki,Brezza,SUV,Petrol,2013,Individual,TN,Valid,Not Required,1,13,1
+Hyundai,Venue,SUV,Diesel,2008,Company,TS,Expired,Not Required,3,18,1
+BharatBenz,2823R,Truck,Diesel,2019,Individual,KA,Valid,Valid,1,7,1
+Ashok Leyland,Lynx,Bus,Diesel,2009,Individual,TS,Expired,Expired,0,17,0
+BharatBenz,2823R,Truck,Diesel,2021,Individual,TN,Valid,Valid,0,5,0
+Toyota,Innova Crysta,Van,Diesel,2015,Company,TS,Expired,Not Required,0,11,0
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,TS,Valid,Valid,0,3,0
+BharatBenz,2823R,Truck,Diesel,2020,Individual,KL,Valid,Valid,2,6,1
+Hyundai,i20,Car,Petrol,2019,Individual,AP,Expired,Not Required,3,7,1
+Hyundai,Creta,SUV,Petrol,2015,Company,TS,Expired,Not Required,4,11,1
+Mahindra,Scorpio N,SUV,Petrol,2007,Company,KA,Expired,Not Required,0,19,0
+Hyundai,Creta,SUV,Petrol,2009,Company,AP,Valid,Not Required,1,17,1
+Kia,Seltos,SUV,Diesel,2020,Company,TS,Valid,Not Required,0,6,0
+Toyota,Innova Crysta,Van,Diesel,2008,Individual,AP,Expired,Not Required,3,18,1
+Eicher,Pro 2049,LCV,Diesel,2015,Company,KA,Expired,Valid,0,11,0
+Mahindra,Scorpio N,SUV,Petrol,2015,Individual,TN,Expired,Not Required,1,11,1
+Maruti Suzuki,Swift,Car,Petrol,2012,Company,KA,Expired,Not Required,4,14,1
+Mahindra,Bolero,SUV,Diesel,2018,Company,TS,Valid,Not Required,0,8,0
+Maruti Suzuki,Swift,Car,Petrol,2015,Individual,KL,Valid,Not Required,4,11,1
+Ashok Leyland,Lynx,Bus,Diesel,2024,Company,TS,Valid,Expired,0,2,0
+BharatBenz,2823R,Truck,Diesel,2019,Company,TS,Valid,Expired,0,7,0
+Kia,Seltos,SUV,Diesel,2005,Individual,KA,Expired,Not Required,2,21,1
+Mahindra,Scorpio N,SUV,Diesel,2020,Individual,TN,Valid,Not Required,0,6,0
+Hyundai,Venue,SUV,Diesel,2005,Individual,AP,Expired,Not Required,0,21,0
+Mahindra,XUV700,SUV,Diesel,2005,Company,KA,Expired,Not Required,0,21,0
+Kia,Seltos,SUV,Diesel,2011,Individual,KL,Expired,Not Required,0,15,0
+Toyota,Innova Crysta,Van,Diesel,2005,Individual,KL,Expired,Not Required,0,21,0
+Maruti Suzuki,Swift,Car,Petrol,2012,Individual,TN,Valid,Not Required,2,14,1
+Eicher,Pro 2049,LCV,Diesel,2009,Company,AP,Expired,Expired,0,17,0
+Tata,Tiago,Car,CNG,2015,Individual,TS,Expired,Not Required,1,11,1
+Ashok Leyland,Boss,Truck,Diesel,2025,Company,AP,Valid,Valid,0,1,0
+Maruti Suzuki,Baleno,Car,CNG,2009,Individual,KL,Expired,Not Required,0,17,0
+Hyundai,Venue,SUV,Diesel,2008,Individual,TN,Expired,Not Required,2,18,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,KA,Valid,Valid,0,12,0
+Tata,Tiago,Car,Petrol,2022,Company,TS,Valid,Not Required,4,4,1
+Tata,Harrier,SUV,Diesel,2012,Company,KA,Expired,Not Required,0,14,0
+BharatBenz,2823R,Truck,Diesel,2022,Company,KA,Valid,Valid,5,4,1
+Eicher,Pro 2049,LCV,Diesel,2014,Individual,TS,Expired,Valid,2,12,1
+Toyota,Innova Crysta,Van,Petrol,2015,Individual,TS,Valid,Not Required,1,11,1
+BharatBenz,2823R,Truck,Diesel,2022,Individual,AP,Valid,Valid,0,4,0
+Ashok Leyland,Boss,Truck,Diesel,2008,Company,TS,Expired,Expired,1,18,1
+Toyota,Innova Crysta,Van,Diesel,2016,Individual,AP,Valid,Not Required,1,10,1
+Eicher,Pro 2049,LCV,Diesel,2007,Individual,KL,Expired,Valid,1,19,1
+Tata,Nexon,SUV,Diesel,2014,Individual,KA,Expired,Not Required,1,12,1
+Maruti Suzuki,Baleno,Car,Petrol,2019,Company,TN,Valid,Not Required,1,7,1
+BharatBenz,2823R,Truck,Diesel,2014,Individual,TS,Expired,Valid,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,KA,Valid,Valid,0,11,0
+Tata,Tiago,Car,Petrol,2022,Company,AP,Valid,Not Required,0,4,0
+Ashok Leyland,Boss,Truck,Diesel,2024,Company,TN,Valid,Valid,0,2,0
+Kia,Sonet,SUV,Petrol,2008,Individual,TN,Expired,Not Required,2,18,1
+Maruti Suzuki,Brezza,SUV,Petrol,2009,Company,AP,Valid,Not Required,2,17,1
+Mahindra,XUV700,SUV,Diesel,2009,Company,TS,Expired,Not Required,0,17,0
+BharatBenz,2823R,Truck,Diesel,2014,Company,AP,Expired,Valid,0,12,0
+Mahindra,XUV700,SUV,Diesel,2011,Company,KA,Valid,Not Required,5,15,1
+Eicher,Pro 2049,LCV,Diesel,2024,Individual,KL,Valid,Expired,0,2,0
+Mahindra,Bolero,SUV,Diesel,2005,Individual,TN,Expired,Not Required,1,21,1
+Kia,Sonet,SUV,Petrol,2011,Company,TS,Expired,Not Required,0,15,0
+Mahindra,Bolero,SUV,Diesel,2018,Individual,KA,Valid,Not Required,0,8,0
+Ashok Leyland,Boss,Truck,Diesel,2012,Company,KA,Valid,Valid,3,14,1
+Eicher,Pro 2049,LCV,Diesel,2007,Individual,KA,Expired,Valid,0,19,0
+Hyundai,Venue,SUV,Petrol,2021,Company,TS,Valid,Not Required,0,5,0
+Mahindra,Bolero,SUV,Diesel,2008,Individual,TN,Valid,Not Required,1,18,1
+Kia,Seltos,SUV,Diesel,2023,Company,KA,Valid,Not Required,3,3,1
+Kia,Seltos,SUV,Diesel,2012,Individual,TS,Valid,Not Required,4,14,1
+Ashok Leyland,Boss,Truck,Diesel,2005,Company,KA,Expired,Valid,0,21,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,TS,Expired,Valid,0,8,0
+Maruti Suzuki,Swift,Car,CNG,2023,Individual,KL,Valid,Not Required,2,3,1
+Hyundai,i20,Car,Petrol,2018,Individual,KA,Expired,Not Required,0,8,0
+Toyota,Fortuner,SUV,Diesel,2014,Company,AP,Valid,Not Required,1,12,1
+Mahindra,Bolero,SUV,Diesel,2023,Individual,KL,Valid,Not Required,2,3,1
+Kia,Seltos,SUV,Diesel,2010,Individual,KL,Expired,Not Required,1,16,1
+Mahindra,Bolero,SUV,Diesel,2007,Company,KA,Expired,Not Required,1,19,1
+Mahindra,Scorpio N,SUV,Petrol,2014,Individual,TS,Valid,Not Required,1,12,1
+Kia,Seltos,SUV,Diesel,2013,Individual,KA,Expired,Not Required,0,13,0
+Toyota,Fortuner,SUV,Petrol,2022,Company,AP,Valid,Not Required,0,4,0
+Tata,Punch,SUV,Petrol,2024,Company,TS,Valid,Not Required,1,2,1
+Maruti Suzuki,Swift,Car,CNG,2011,Company,KL,Valid,Not Required,0,15,0
+Tata,Nexon,SUV,Electric,2017,Individual,KL,Valid,Not Required,2,9,1
+Toyota,Fortuner,SUV,Petrol,2008,Company,AP,Valid,Not Required,0,18,0
+Mahindra,Bolero,SUV,Diesel,2012,Individual,TS,Valid,Not Required,1,14,1
+Mahindra,Bolero,SUV,Diesel,2025,Individual,AP,Valid,Not Required,1,1,1
+Kia,Seltos,SUV,Diesel,2022,Individual,AP,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Diesel,2014,Individual,KA,Expired,Not Required,0,12,0
+Kia,Sonet,SUV,Petrol,2011,Company,AP,Valid,Not Required,0,15,0
+Tata,Tiago,Car,Electric,2013,Company,TS,Valid,Not Required,1,13,1
+Tata,Punch,SUV,Petrol,2006,Company,TN,Expired,Not Required,4,20,1
+Tata,Tiago,Car,Electric,2010,Individual,KL,Expired,Not Required,0,16,0
+Mahindra,Scorpio N,SUV,Petrol,2008,Individual,TN,Expired,Not Required,1,18,1
+Eicher,Pro 2049,LCV,Diesel,2017,Individual,TN,Expired,Valid,4,9,1
+Toyota,Innova Crysta,Van,Petrol,2008,Company,TS,Expired,Not Required,0,18,0
+Hyundai,Creta,SUV,Diesel,2019,Company,AP,Valid,Not Required,2,7,1
+Mahindra,Scorpio N,SUV,Petrol,2012,Individual,AP,Valid,Not Required,0,14,0
+Kia,Sonet,SUV,Diesel,2019,Individual,KA,Expired,Not Required,0,7,0
+Maruti Suzuki,Baleno,Car,Petrol,2019,Company,AP,Valid,Not Required,1,7,1
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,KA,Valid,Valid,0,5,0
+Mahindra,XUV700,SUV,Petrol,2021,Company,TN,Valid,Not Required,2,5,1
+Ashok Leyland,Boss,Truck,Diesel,2006,Company,AP,Expired,Expired,2,20,1
+Ashok Leyland,Lynx,Bus,Diesel,2018,Company,KL,Expired,Valid,4,8,1
+Mahindra,Scorpio N,SUV,Petrol,2017,Individual,AP,Valid,Not Required,0,9,0
+Tata,Tiago,Car,Electric,2022,Individual,KL,Valid,Not Required,0,4,0
+Toyota,Fortuner,SUV,Petrol,2007,Company,TN,Valid,Not Required,0,19,0
+Hyundai,Venue,SUV,Petrol,2024,Company,TN,Valid,Not Required,4,2,1
+Tata,Harrier,SUV,Diesel,2025,Company,KL,Expired,Not Required,3,1,1
+Hyundai,Venue,SUV,Petrol,2007,Individual,TN,Expired,Not Required,2,19,1
+Mahindra,XUV700,SUV,Petrol,2011,Individual,TS,Expired,Not Required,0,15,0
+BharatBenz,2823R,Truck,Diesel,2016,Individual,KL,Valid,Valid,3,10,1
+Tata,Harrier,SUV,Diesel,2010,Company,KA,Expired,Not Required,0,16,0
+Tata,Harrier,SUV,Diesel,2020,Individual,TS,Valid,Not Required,3,6,1
+Maruti Suzuki,Baleno,Car,Petrol,2021,Company,AP,Valid,Not Required,0,5,0
+Maruti Suzuki,Brezza,SUV,CNG,2018,Individual,TN,Valid,Not Required,2,8,1
+Maruti Suzuki,Brezza,SUV,CNG,2013,Company,TN,Expired,Not Required,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2019,Company,KL,Valid,Valid,3,7,1
+Tata,Harrier,SUV,Diesel,2011,Individual,KA,Valid,Not Required,5,15,1
+Ashok Leyland,Lynx,Bus,Diesel,2014,Company,KA,Expired,Expired,1,12,1
+Maruti Suzuki,Swift,Car,Petrol,2008,Individual,AP,Expired,Not Required,0,18,0
+Mahindra,XUV700,SUV,Petrol,2016,Individual,TS,Valid,Not Required,4,10,1
+Tata,Nexon,SUV,Petrol,2006,Company,KL,Expired,Not Required,0,20,0
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,KA,Valid,Valid,4,6,1
+Ashok Leyland,Boss,Truck,Diesel,2015,Individual,KA,Valid,Valid,2,11,1
+Tata,Tiago,Car,CNG,2022,Company,TN,Valid,Not Required,1,4,1
+Maruti Suzuki,Ertiga,Van,Petrol,2016,Individual,KL,Expired,Not Required,0,10,0
+Ashok Leyland,Boss,Truck,Diesel,2008,Company,TS,Expired,Valid,0,18,0
+Mahindra,XUV700,SUV,Petrol,2007,Individual,KL,Valid,Not Required,0,19,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,TS,Valid,Expired,0,1,0
+Ashok Leyland,Lynx,Bus,Diesel,2019,Company,KL,Valid,Valid,0,7,0
+BharatBenz,2823R,Truck,Diesel,2012,Company,AP,Expired,Valid,2,14,1
+Hyundai,Creta,SUV,Diesel,2017,Individual,KL,Valid,Not Required,4,9,1
+Tata,Nexon,SUV,Petrol,2016,Company,TS,Valid,Not Required,1,10,1
+Maruti Suzuki,Ertiga,Van,CNG,2005,Individual,TN,Valid,Not Required,2,21,1
+Ashok Leyland,Lynx,Bus,Diesel,2024,Company,TN,Valid,Expired,2,2,1
+Mahindra,XUV700,SUV,Petrol,2010,Company,AP,Expired,Not Required,0,16,0
+Kia,Seltos,SUV,Diesel,2018,Company,AP,Expired,Not Required,0,8,0
+Kia,Seltos,SUV,Diesel,2018,Individual,KA,Valid,Not Required,2,8,1
+Maruti Suzuki,Ertiga,Van,CNG,2021,Individual,TN,Valid,Not Required,4,5,1
+Kia,Seltos,SUV,Petrol,2016,Individual,AP,Expired,Not Required,3,10,1
+Hyundai,Venue,SUV,Petrol,2025,Company,KL,Valid,Not Required,0,1,0
+Kia,Sonet,SUV,Petrol,2007,Company,KL,Valid,Not Required,0,19,0
+Kia,Seltos,SUV,Petrol,2025,Individual,TN,Valid,Not Required,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2007,Individual,KL,Expired,Valid,1,19,1
+Maruti Suzuki,Baleno,Car,CNG,2019,Company,KA,Valid,Not Required,0,7,0
+Ashok Leyland,Lynx,Bus,Diesel,2019,Individual,AP,Valid,Valid,1,7,1
+Tata,Tiago,Car,CNG,2017,Individual,TN,Valid,Not Required,0,9,0
+Kia,Seltos,SUV,Petrol,2022,Company,AP,Valid,Not Required,0,4,0
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,TS,Expired,Valid,4,11,1
+Eicher,Pro 2049,LCV,Diesel,2005,Company,AP,Expired,Valid,0,21,0
+Ashok Leyland,Lynx,Bus,Diesel,2023,Individual,TS,Valid,Valid,0,3,0
+Ashok Leyland,Boss,Truck,Diesel,2005,Individual,AP,Expired,Valid,0,21,0
+Hyundai,i20,Car,Petrol,2022,Individual,KA,Valid,Not Required,0,4,0
+Hyundai,i20,Car,Petrol,2016,Individual,AP,Expired,Not Required,4,10,1
+Hyundai,Creta,SUV,Petrol,2025,Company,AP,Valid,Not Required,2,1,1
+Eicher,Pro 2049,LCV,Diesel,2018,Company,TS,Valid,Expired,0,8,0
+Toyota,Innova Crysta,Van,Petrol,2016,Company,TN,Valid,Not Required,0,10,0
+Hyundai,i20,Car,Petrol,2025,Company,TS,Valid,Not Required,0,1,0
+Tata,Nexon,SUV,Electric,2015,Individual,TN,Valid,Not Required,0,11,0
+Mahindra,XUV700,SUV,Diesel,2016,Individual,AP,Expired,Not Required,0,10,0
+Maruti Suzuki,Swift,Car,Petrol,2010,Individual,AP,Expired,Not Required,1,16,1
+BharatBenz,2823R,Truck,Diesel,2010,Individual,KL,Expired,Expired,5,16,1
+Mahindra,XUV700,SUV,Diesel,2022,Individual,TN,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Diesel,2006,Company,KA,Expired,Not Required,1,20,1
+Kia,Seltos,SUV,Petrol,2016,Company,TS,Valid,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2006,Individual,TS,Expired,Expired,0,20,0
+Tata,Harrier,SUV,Diesel,2019,Company,AP,Valid,Not Required,1,7,1
+BharatBenz,2823R,Truck,Diesel,2009,Company,TN,Expired,Valid,3,17,1
+Tata,Harrier,SUV,Diesel,2009,Individual,KA,Valid,Not Required,0,17,0
+Ashok Leyland,Lynx,Bus,Diesel,2022,Individual,KL,Valid,Valid,3,4,1
+Ashok Leyland,Lynx,Bus,Diesel,2014,Company,KL,Valid,Expired,5,12,1
+Tata,Punch,SUV,Petrol,2022,Individual,KA,Expired,Not Required,1,4,1
+Toyota,Fortuner,SUV,Diesel,2018,Individual,TN,Valid,Not Required,1,8,1
+Toyota,Fortuner,SUV,Diesel,2006,Individual,TS,Valid,Not Required,0,20,0
+Toyota,Fortuner,SUV,Petrol,2007,Company,TN,Expired,Not Required,0,19,0
+Toyota,Fortuner,SUV,Diesel,2005,Company,KA,Expired,Not Required,1,21,1
+BharatBenz,2823R,Truck,Diesel,2007,Individual,KA,Expired,Valid,0,19,0
+Ashok Leyland,Lynx,Bus,Diesel,2007,Individual,KL,Expired,Valid,0,19,0
+Hyundai,i20,Car,Petrol,2009,Company,TN,Expired,Not Required,4,17,1
+Eicher,Pro 2049,LCV,Diesel,2012,Company,KL,Valid,Valid,0,14,0
+BharatBenz,2823R,Truck,Diesel,2022,Individual,TS,Expired,Valid,0,4,0
+BharatBenz,2823R,Truck,Diesel,2011,Company,TN,Expired,Expired,0,15,0
+BharatBenz,2823R,Truck,Diesel,2017,Company,KL,Valid,Valid,0,9,0
+Ashok Leyland,Boss,Truck,Diesel,2022,Individual,TS,Valid,Expired,0,4,0
+Kia,Seltos,SUV,Diesel,2010,Company,AP,Expired,Not Required,0,16,0
+Toyota,Innova Crysta,Van,Diesel,2009,Company,KA,Expired,Not Required,4,17,1
+Kia,Sonet,SUV,Petrol,2020,Company,KL,Valid,Not Required,0,6,0
+Eicher,Pro 2049,LCV,Diesel,2025,Individual,AP,Valid,Valid,1,1,1
+Kia,Sonet,SUV,Petrol,2012,Individual,TN,Valid,Not Required,0,14,0
+Ashok Leyland,Boss,Truck,Diesel,2010,Individual,TN,Expired,Valid,0,16,0
+Ashok Leyland,Boss,Truck,Diesel,2022,Individual,TN,Valid,Valid,0,4,0
+Tata,Tiago,Car,Petrol,2025,Individual,TS,Valid,Not Required,2,1,1
+Toyota,Innova Crysta,Van,Petrol,2010,Individual,TS,Expired,Not Required,0,16,0
+Kia,Sonet,SUV,Diesel,2020,Company,TN,Valid,Not Required,2,6,1
+BharatBenz,2823R,Truck,Diesel,2013,Individual,KL,Expired,Expired,1,13,1
+BharatBenz,2823R,Truck,Diesel,2006,Individual,AP,Valid,Valid,1,20,1
+Tata,Nexon,SUV,Electric,2018,Individual,TN,Expired,Not Required,3,8,1
+Ashok Leyland,Boss,Truck,Diesel,2017,Company,TS,Expired,Valid,0,9,0
+Tata,Punch,SUV,CNG,2012,Individual,TS,Expired,Not Required,1,14,1
+Maruti Suzuki,Brezza,SUV,CNG,2020,Company,KA,Valid,Not Required,0,6,0
+BharatBenz,2823R,Truck,Diesel,2022,Company,TN,Valid,Expired,1,4,1
+Hyundai,i20,Car,Petrol,2021,Company,TN,Valid,Not Required,1,5,1
+BharatBenz,2823R,Truck,Diesel,2008,Company,TN,Valid,Valid,0,18,0
+Hyundai,Venue,SUV,Diesel,2020,Individual,KL,Valid,Not Required,0,6,0
+Hyundai,Creta,SUV,Diesel,2024,Individual,TS,Valid,Not Required,1,2,1
+Mahindra,XUV700,SUV,Petrol,2021,Individual,TN,Valid,Not Required,3,5,1
+Tata,Harrier,SUV,Diesel,2011,Individual,AP,Expired,Not Required,2,15,1
+BharatBenz,2823R,Truck,Diesel,2019,Individual,KA,Valid,Valid,1,7,1
+Eicher,Pro 2049,LCV,Diesel,2021,Individual,TS,Valid,Valid,3,5,1
+Tata,Harrier,SUV,Diesel,2019,Company,KA,Valid,Not Required,0,7,0
+Kia,Sonet,SUV,Petrol,2009,Individual,AP,Expired,Not Required,0,17,0
+Toyota,Fortuner,SUV,Diesel,2016,Individual,TS,Valid,Not Required,0,10,0
+Hyundai,Venue,SUV,Petrol,2006,Individual,TS,Expired,Not Required,0,20,0
+Ashok Leyland,Lynx,Bus,Diesel,2019,Company,TN,Valid,Valid,0,7,0
+Tata,Tiago,Car,Electric,2021,Individual,KL,Valid,Not Required,1,5,1
+Hyundai,Venue,SUV,Petrol,2009,Company,TN,Expired,Not Required,4,17,1
+Tata,Harrier,SUV,Diesel,2008,Company,TS,Valid,Not Required,4,18,1
+Mahindra,Bolero,SUV,Diesel,2019,Individual,TN,Valid,Not Required,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,KL,Valid,Valid,0,6,0
+BharatBenz,2823R,Truck,Diesel,2008,Company,KA,Expired,Valid,1,18,1
+Toyota,Fortuner,SUV,Petrol,2007,Individual,AP,Valid,Not Required,0,19,0
+Maruti Suzuki,Swift,Car,CNG,2015,Individual,TN,Expired,Not Required,1,11,1
+Ashok Leyland,Lynx,Bus,Diesel,2019,Company,KL,Valid,Valid,1,7,1
+Kia,Seltos,SUV,Diesel,2023,Company,AP,Expired,Not Required,1,3,1
+Hyundai,Venue,SUV,Petrol,2007,Company,AP,Expired,Not Required,0,19,0
+Maruti Suzuki,Swift,Car,CNG,2025,Company,KL,Valid,Not Required,0,1,0
+Kia,Seltos,SUV,Petrol,2022,Individual,KL,Expired,Not Required,2,4,1
+Kia,Sonet,SUV,Diesel,2019,Individual,KA,Valid,Not Required,1,7,1
+Tata,Harrier,SUV,Diesel,2023,Company,KL,Valid,Not Required,2,3,1
+Mahindra,XUV700,SUV,Diesel,2020,Company,TS,Valid,Not Required,2,6,1
+Toyota,Innova Crysta,Van,Petrol,2013,Company,KA,Expired,Not Required,2,13,1
+Hyundai,Creta,SUV,Diesel,2005,Company,AP,Expired,Not Required,3,21,1
+Mahindra,Bolero,SUV,Diesel,2019,Company,TS,Valid,Not Required,0,7,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,KL,Valid,Valid,0,1,0
+Toyota,Fortuner,SUV,Diesel,2008,Company,AP,Valid,Not Required,1,18,1
+Tata,Punch,SUV,Petrol,2008,Individual,KL,Expired,Not Required,5,18,1
+Kia,Seltos,SUV,Diesel,2017,Individual,TS,Valid,Not Required,5,9,1
+Hyundai,Venue,SUV,Petrol,2008,Company,KA,Expired,Not Required,0,18,0
+Toyota,Fortuner,SUV,Petrol,2016,Company,TN,Valid,Not Required,0,10,0
+Maruti Suzuki,Brezza,SUV,Petrol,2019,Individual,KA,Valid,Not Required,2,7,1
+Kia,Seltos,SUV,Petrol,2013,Individual,AP,Expired,Not Required,3,13,1
+Tata,Punch,SUV,Electric,2013,Company,KL,Valid,Not Required,0,13,0
+Tata,Punch,SUV,Electric,2016,Company,TN,Expired,Not Required,0,10,0
+Ashok Leyland,Lynx,Bus,Diesel,2007,Company,TS,Expired,Valid,2,19,1
+Ashok Leyland,Boss,Truck,Diesel,2006,Individual,TS,Valid,Valid,0,20,0
+Mahindra,XUV700,SUV,Diesel,2022,Individual,AP,Valid,Not Required,0,4,0
+Tata,Nexon,SUV,Diesel,2025,Individual,KL,Valid,Not Required,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2018,Individual,KL,Valid,Expired,2,8,1
+Kia,Seltos,SUV,Petrol,2025,Company,TS,Valid,Not Required,0,1,0
+Mahindra,XUV700,SUV,Petrol,2020,Individual,TS,Expired,Not Required,0,6,0
+Kia,Seltos,SUV,Petrol,2022,Company,KA,Valid,Not Required,0,4,0
+Toyota,Fortuner,SUV,Petrol,2005,Company,AP,Expired,Not Required,0,21,0
+Mahindra,Bolero,SUV,Diesel,2013,Company,TS,Expired,Not Required,0,13,0
+Kia,Seltos,SUV,Diesel,2023,Company,AP,Valid,Not Required,0,3,0
+Ashok Leyland,Lynx,Bus,Diesel,2006,Company,KL,Expired,Valid,0,20,0
+BharatBenz,2823R,Truck,Diesel,2007,Company,KL,Valid,Valid,0,19,0
+Tata,Nexon,SUV,Electric,2009,Company,KL,Valid,Not Required,0,17,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,KL,Expired,Valid,3,19,1
+Maruti Suzuki,Swift,Car,CNG,2020,Company,TN,Valid,Not Required,1,6,1
+Ashok Leyland,Lynx,Bus,Diesel,2015,Individual,TN,Valid,Valid,0,11,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,TN,Valid,Valid,1,1,1
+Hyundai,Creta,SUV,Diesel,2020,Company,KL,Valid,Not Required,1,6,1
+Toyota,Fortuner,SUV,Petrol,2013,Company,AP,Valid,Not Required,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,TN,Expired,Valid,2,15,1
+Toyota,Fortuner,SUV,Diesel,2015,Company,KA,Valid,Not Required,0,11,0
+Tata,Punch,SUV,CNG,2008,Company,KL,Expired,Not Required,1,18,1
+Hyundai,i20,Car,Petrol,2021,Company,KL,Valid,Not Required,5,5,1
+Ashok Leyland,Lynx,Bus,Diesel,2019,Individual,AP,Expired,Expired,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2017,Individual,KA,Valid,Valid,0,9,0
+Maruti Suzuki,Brezza,SUV,CNG,2010,Company,KA,Expired,Not Required,3,16,1
+Kia,Seltos,SUV,Petrol,2017,Individual,KL,Expired,Not Required,3,9,1
+Ashok Leyland,Boss,Truck,Diesel,2016,Company,KL,Expired,Valid,2,10,1
+Ashok Leyland,Lynx,Bus,Diesel,2019,Individual,TN,Valid,Valid,0,7,0
+Hyundai,i20,Car,Petrol,2022,Individual,KA,Valid,Not Required,3,4,1
+Maruti Suzuki,Baleno,Car,Petrol,2017,Individual,TS,Valid,Not Required,2,9,1
+Ashok Leyland,Boss,Truck,Diesel,2018,Individual,TS,Valid,Valid,1,8,1
+Maruti Suzuki,Baleno,Car,Petrol,2014,Company,TN,Expired,Not Required,0,12,0
+Toyota,Fortuner,SUV,Petrol,2012,Company,TS,Expired,Not Required,0,14,0
+Tata,Nexon,SUV,Electric,2018,Individual,KA,Valid,Not Required,0,8,0
+Mahindra,Scorpio N,SUV,Petrol,2014,Individual,AP,Valid,Not Required,1,12,1
+Maruti Suzuki,Swift,Car,Petrol,2006,Company,TN,Expired,Not Required,0,20,0
+Kia,Seltos,SUV,Petrol,2024,Individual,KA,Valid,Not Required,4,2,1
+Maruti Suzuki,Brezza,SUV,Petrol,2012,Individual,TS,Valid,Not Required,5,14,1
+Ashok Leyland,Boss,Truck,Diesel,2018,Company,KA,Expired,Valid,0,8,0
+Kia,Sonet,SUV,Diesel,2020,Company,AP,Valid,Not Required,0,6,0
+Eicher,Pro 2049,LCV,Diesel,2023,Company,KA,Expired,Valid,0,3,0
+Ashok Leyland,Lynx,Bus,Diesel,2008,Company,KA,Expired,Valid,1,18,1
+Hyundai,i20,Car,Petrol,2009,Company,AP,Expired,Not Required,5,17,1
+Kia,Seltos,SUV,Petrol,2010,Company,TN,Valid,Not Required,0,16,0
+Kia,Sonet,SUV,Diesel,2025,Company,AP,Expired,Not Required,0,1,0
+Ashok Leyland,Boss,Truck,Diesel,2010,Company,KA,Valid,Valid,3,16,1
+BharatBenz,2823R,Truck,Diesel,2015,Company,TN,Expired,Expired,0,11,0
+BharatBenz,2823R,Truck,Diesel,2021,Individual,KA,Valid,Valid,0,5,0
+Hyundai,i20,Car,Petrol,2018,Company,KA,Valid,Not Required,4,8,1
+Hyundai,i20,Car,Petrol,2010,Individual,AP,Expired,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2008,Individual,KA,Expired,Expired,0,18,0
+BharatBenz,2823R,Truck,Diesel,2017,Company,KA,Expired,Expired,0,9,0
+Tata,Punch,SUV,Petrol,2024,Individual,AP,Valid,Not Required,0,2,0
+Maruti Suzuki,Ertiga,Van,Petrol,2006,Company,KL,Expired,Not Required,1,20,1
+Maruti Suzuki,Ertiga,Van,Petrol,2009,Company,KA,Expired,Not Required,0,17,0
+Mahindra,XUV700,SUV,Diesel,2019,Individual,TN,Valid,Not Required,0,7,0
+Tata,Nexon,SUV,Electric,2021,Company,KA,Expired,Not Required,3,5,1
+Kia,Sonet,SUV,Diesel,2021,Company,TN,Valid,Not Required,0,5,0
+Maruti Suzuki,Swift,Car,Petrol,2006,Individual,AP,Expired,Not Required,1,20,1
+Tata,Nexon,SUV,Petrol,2011,Individual,TS,Valid,Not Required,1,15,1
+Tata,Harrier,SUV,Diesel,2021,Company,TN,Valid,Not Required,2,5,1
+Tata,Nexon,SUV,Diesel,2017,Individual,AP,Valid,Not Required,0,9,0
+Kia,Sonet,SUV,Diesel,2014,Company,TN,Expired,Not Required,0,12,0
+BharatBenz,2823R,Truck,Diesel,2009,Company,KA,Expired,Valid,0,17,0
+Kia,Sonet,SUV,Petrol,2018,Company,TN,Valid,Not Required,0,8,0
+Hyundai,Venue,SUV,Diesel,2023,Company,AP,Valid,Not Required,0,3,0
+Toyota,Fortuner,SUV,Diesel,2018,Individual,TN,Expired,Not Required,0,8,0
+Tata,Tiago,Car,Electric,2024,Individual,TS,Valid,Not Required,0,2,0
+Kia,Seltos,SUV,Petrol,2014,Individual,KL,Valid,Not Required,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2016,Company,KA,Valid,Valid,0,10,0
+Toyota,Innova Crysta,Van,Petrol,2016,Individual,KA,Valid,Not Required,0,10,0
+Hyundai,Venue,SUV,Petrol,2010,Company,AP,Expired,Not Required,0,16,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,TS,Valid,Valid,3,1,1
+BharatBenz,2823R,Truck,Diesel,2017,Company,KL,Expired,Expired,0,9,0
+BharatBenz,2823R,Truck,Diesel,2022,Individual,KL,Valid,Expired,0,4,0
+Ashok Leyland,Lynx,Bus,Diesel,2005,Individual,AP,Expired,Valid,1,21,1
+Kia,Seltos,SUV,Petrol,2011,Company,KL,Expired,Not Required,0,15,0
+BharatBenz,2823R,Truck,Diesel,2016,Individual,AP,Valid,Valid,1,10,1
+Kia,Seltos,SUV,Diesel,2019,Company,KL,Valid,Not Required,2,7,1
+Ashok Leyland,Boss,Truck,Diesel,2009,Company,TS,Expired,Valid,2,17,1
+Mahindra,Scorpio N,SUV,Diesel,2017,Company,AP,Valid,Not Required,0,9,0
+Tata,Nexon,SUV,Diesel,2024,Individual,AP,Valid,Not Required,2,2,1
+Toyota,Fortuner,SUV,Diesel,2010,Company,AP,Valid,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2019,Company,TN,Valid,Valid,1,7,1
+BharatBenz,2823R,Truck,Diesel,2011,Company,KL,Expired,Valid,0,15,0
+BharatBenz,2823R,Truck,Diesel,2009,Company,KA,Valid,Valid,4,17,1
+Kia,Seltos,SUV,Diesel,2024,Individual,AP,Valid,Not Required,1,2,1
+Hyundai,i20,Car,Petrol,2010,Individual,TS,Expired,Not Required,1,16,1
+Mahindra,Bolero,SUV,Diesel,2015,Company,KL,Valid,Not Required,0,11,0
+Mahindra,Scorpio N,SUV,Diesel,2009,Individual,AP,Expired,Not Required,1,17,1
+Mahindra,Bolero,SUV,Diesel,2021,Company,AP,Valid,Not Required,1,5,1
+BharatBenz,2823R,Truck,Diesel,2019,Individual,AP,Valid,Valid,0,7,0
+Ashok Leyland,Boss,Truck,Diesel,2020,Individual,AP,Valid,Valid,2,6,1
+Hyundai,Venue,SUV,Petrol,2005,Individual,AP,Expired,Not Required,0,21,0
+Tata,Punch,SUV,Electric,2011,Individual,TN,Valid,Not Required,0,15,0
+Mahindra,Bolero,SUV,Diesel,2017,Company,KA,Valid,Not Required,3,9,1
+Mahindra,XUV700,SUV,Petrol,2024,Individual,TN,Valid,Not Required,1,2,1
+Mahindra,Bolero,SUV,Diesel,2024,Individual,AP,Valid,Not Required,1,2,1
+Hyundai,i20,Car,Petrol,2018,Individual,TS,Valid,Not Required,1,8,1
+Maruti Suzuki,Baleno,Car,CNG,2013,Company,KL,Expired,Not Required,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2007,Individual,AP,Valid,Expired,1,19,1
+Hyundai,Venue,SUV,Petrol,2005,Individual,KA,Expired,Not Required,4,21,1
+Eicher,Pro 2049,LCV,Diesel,2009,Company,TN,Expired,Valid,0,17,0
+Mahindra,Bolero,SUV,Diesel,2010,Company,KL,Expired,Not Required,1,16,1
+Tata,Nexon,SUV,Petrol,2022,Individual,AP,Expired,Not Required,1,4,1
+BharatBenz,2823R,Truck,Diesel,2013,Individual,AP,Valid,Valid,3,13,1
+Mahindra,Scorpio N,SUV,Diesel,2023,Company,TS,Valid,Not Required,0,3,0
+Ashok Leyland,Lynx,Bus,Diesel,2010,Individual,TN,Expired,Valid,0,16,0
+Maruti Suzuki,Baleno,Car,Petrol,2013,Company,AP,Valid,Not Required,0,13,0
+Toyota,Fortuner,SUV,Diesel,2011,Individual,KA,Valid,Not Required,0,15,0
+Hyundai,Creta,SUV,Diesel,2011,Company,TS,Expired,Not Required,0,15,0
+Toyota,Fortuner,SUV,Diesel,2015,Company,TN,Valid,Not Required,0,11,0
+Hyundai,Creta,SUV,Petrol,2007,Company,TS,Valid,Not Required,1,19,1
+Maruti Suzuki,Swift,Car,CNG,2007,Company,TS,Expired,Not Required,0,19,0
+Mahindra,Scorpio N,SUV,Diesel,2020,Individual,KL,Valid,Not Required,0,6,0
+BharatBenz,2823R,Truck,Diesel,2008,Company,KL,Valid,Valid,1,18,1
+Toyota,Innova Crysta,Van,Diesel,2024,Company,TS,Valid,Not Required,2,2,1
+Maruti Suzuki,Ertiga,Van,Petrol,2021,Individual,KL,Valid,Not Required,3,5,1
+Ashok Leyland,Boss,Truck,Diesel,2010,Individual,TN,Expired,Valid,0,16,0
+BharatBenz,2823R,Truck,Diesel,2006,Company,TS,Valid,Expired,1,20,1
+Hyundai,Venue,SUV,Diesel,2025,Company,KA,Valid,Not Required,0,1,0
+Hyundai,i20,Car,Petrol,2015,Company,TN,Valid,Not Required,1,11,1
+Hyundai,Creta,SUV,Diesel,2019,Individual,TS,Valid,Not Required,0,7,0
+Mahindra,XUV700,SUV,Petrol,2005,Company,AP,Expired,Not Required,0,21,0
+Hyundai,Creta,SUV,Diesel,2005,Individual,TS,Expired,Not Required,1,21,1
+Mahindra,Bolero,SUV,Diesel,2019,Individual,KL,Valid,Not Required,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2010,Company,KA,Expired,Valid,0,16,0
+Kia,Seltos,SUV,Petrol,2025,Individual,TN,Valid,Not Required,2,1,1
+Maruti Suzuki,Brezza,SUV,CNG,2018,Company,TN,Expired,Not Required,0,8,0
+Eicher,Pro 2049,LCV,Diesel,2022,Individual,AP,Valid,Valid,0,4,0
+Toyota,Fortuner,SUV,Diesel,2015,Individual,AP,Valid,Not Required,0,11,0
+Kia,Seltos,SUV,Petrol,2011,Individual,KA,Expired,Not Required,0,15,0
+Hyundai,i20,Car,Petrol,2019,Individual,TN,Valid,Not Required,2,7,1
+Maruti Suzuki,Brezza,SUV,Petrol,2006,Company,KA,Expired,Not Required,2,20,1
+Toyota,Fortuner,SUV,Diesel,2025,Company,KL,Valid,Not Required,1,1,1
+Toyota,Innova Crysta,Van,Petrol,2007,Company,TS,Expired,Not Required,0,19,0
+Mahindra,Scorpio N,SUV,Diesel,2015,Company,TN,Expired,Not Required,4,11,1
+Toyota,Innova Crysta,Van,Diesel,2025,Individual,TN,Valid,Not Required,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2014,Company,KA,Valid,Valid,1,12,1
+Hyundai,i20,Car,Petrol,2021,Individual,TN,Valid,Not Required,3,5,1
+Mahindra,Bolero,SUV,Diesel,2007,Individual,TS,Expired,Not Required,4,19,1
+Ashok Leyland,Boss,Truck,Diesel,2017,Individual,TN,Valid,Expired,0,9,0
+Kia,Seltos,SUV,Diesel,2009,Individual,TN,Expired,Not Required,2,17,1
+Hyundai,Creta,SUV,Petrol,2019,Individual,TS,Valid,Not Required,0,7,0
+Toyota,Innova Crysta,Van,Diesel,2016,Company,KA,Valid,Not Required,5,10,1
+Ashok Leyland,Boss,Truck,Diesel,2018,Company,TN,Valid,Valid,0,8,0
+Maruti Suzuki,Ertiga,Van,CNG,2017,Individual,AP,Valid,Not Required,0,9,0
+Ashok Leyland,Boss,Truck,Diesel,2016,Company,KL,Expired,Valid,1,10,1
+Tata,Tiago,Car,CNG,2025,Individual,TN,Valid,Not Required,0,1,0
+Hyundai,Creta,SUV,Petrol,2005,Company,KL,Expired,Not Required,0,21,0
+Ashok Leyland,Boss,Truck,Diesel,2023,Individual,KL,Valid,Valid,2,3,1
+Toyota,Fortuner,SUV,Diesel,2023,Individual,TN,Valid,Not Required,1,3,1
+Hyundai,i20,Car,Petrol,2014,Company,TN,Valid,Not Required,0,12,0
+Ashok Leyland,Lynx,Bus,Diesel,2019,Individual,TS,Valid,Valid,3,7,1
+Kia,Sonet,SUV,Diesel,2009,Individual,TS,Expired,Not Required,0,17,0
+Tata,Punch,SUV,Petrol,2017,Individual,KL,Valid,Not Required,0,9,0
+Mahindra,Scorpio N,SUV,Diesel,2020,Company,TN,Valid,Not Required,0,6,0
+Maruti Suzuki,Brezza,SUV,Petrol,2006,Individual,TS,Expired,Not Required,1,20,1
+BharatBenz,2823R,Truck,Diesel,2014,Individual,AP,Valid,Valid,0,12,0
+BharatBenz,2823R,Truck,Diesel,2013,Individual,TN,Expired,Expired,0,13,0
+Toyota,Fortuner,SUV,Petrol,2011,Individual,TS,Expired,Not Required,0,15,0
+Hyundai,Creta,SUV,Petrol,2009,Individual,KL,Valid,Not Required,4,17,1
+Hyundai,i20,Car,Petrol,2013,Individual,TN,Expired,Not Required,2,13,1
+Kia,Seltos,SUV,Diesel,2023,Company,KA,Valid,Not Required,2,3,1
+Mahindra,XUV700,SUV,Petrol,2013,Company,TN,Expired,Not Required,0,13,0
+Maruti Suzuki,Ertiga,Van,CNG,2018,Individual,AP,Valid,Not Required,1,8,1
+Tata,Punch,SUV,Petrol,2011,Company,TN,Expired,Not Required,0,15,0
+Toyota,Fortuner,SUV,Petrol,2012,Company,TS,Expired,Not Required,1,14,1
+Mahindra,XUV700,SUV,Diesel,2015,Company,TN,Valid,Not Required,2,11,1
+Eicher,Pro 2049,LCV,Diesel,2007,Company,AP,Expired,Valid,4,19,1
+Eicher,Pro 2049,LCV,Diesel,2007,Company,KA,Expired,Valid,0,19,0
+Ashok Leyland,Lynx,Bus,Diesel,2013,Company,KA,Valid,Valid,0,13,0
+BharatBenz,2823R,Truck,Diesel,2016,Individual,TN,Valid,Valid,0,10,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,KL,Valid,Valid,0,8,0
+Tata,Tiago,Car,Electric,2017,Individual,TN,Expired,Not Required,0,9,0
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,TN,Valid,Expired,2,6,1
+Toyota,Fortuner,SUV,Petrol,2018,Company,TN,Valid,Not Required,5,8,1
+Mahindra,Bolero,SUV,Diesel,2015,Company,KL,Valid,Not Required,1,11,1
+BharatBenz,2823R,Truck,Diesel,2005,Company,TS,Expired,Valid,1,21,1
+BharatBenz,2823R,Truck,Diesel,2007,Individual,AP,Expired,Valid,1,19,1
+Hyundai,Venue,SUV,Diesel,2006,Individual,TN,Expired,Not Required,0,20,0
+Eicher,Pro 2049,LCV,Diesel,2023,Company,TS,Valid,Expired,0,3,0
+Kia,Seltos,SUV,Petrol,2024,Company,TN,Valid,Not Required,1,2,1
+BharatBenz,2823R,Truck,Diesel,2021,Individual,KA,Valid,Valid,0,5,0
+Ashok Leyland,Boss,Truck,Diesel,2011,Company,AP,Expired,Valid,2,15,1
+Toyota,Innova Crysta,Van,Petrol,2020,Individual,TN,Expired,Not Required,3,6,1
+BharatBenz,2823R,Truck,Diesel,2011,Company,TS,Expired,Valid,1,15,1
+Maruti Suzuki,Swift,Car,CNG,2009,Company,TS,Valid,Not Required,0,17,0
+Mahindra,Scorpio N,SUV,Petrol,2008,Company,KA,Expired,Not Required,0,18,0
+BharatBenz,2823R,Truck,Diesel,2012,Individual,TN,Expired,Valid,3,14,1
+Ashok Leyland,Lynx,Bus,Diesel,2016,Company,TS,Expired,Expired,0,10,0
+Toyota,Innova Crysta,Van,Petrol,2023,Company,TS,Valid,Not Required,1,3,1
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,TN,Valid,Valid,0,5,0
+Kia,Seltos,SUV,Diesel,2022,Company,TS,Valid,Not Required,2,4,1
+Eicher,Pro 2049,LCV,Diesel,2006,Company,TS,Expired,Valid,1,20,1
+BharatBenz,2823R,Truck,Diesel,2021,Individual,TN,Valid,Valid,0,5,0
+Ashok Leyland,Boss,Truck,Diesel,2014,Company,KL,Valid,Valid,2,12,1
+Tata,Nexon,SUV,Electric,2017,Company,AP,Valid,Not Required,0,9,0
+Kia,Sonet,SUV,Diesel,2021,Company,AP,Valid,Not Required,0,5,0
+Ashok Leyland,Boss,Truck,Diesel,2016,Individual,KA,Valid,Valid,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2005,Company,AP,Expired,Valid,2,21,1
+Maruti Suzuki,Ertiga,Van,Petrol,2011,Company,AP,Expired,Not Required,0,15,0
+Toyota,Innova Crysta,Van,Diesel,2022,Individual,TS,Valid,Not Required,0,4,0
+Kia,Seltos,SUV,Diesel,2009,Company,KA,Expired,Not Required,2,17,1
+Eicher,Pro 2049,LCV,Diesel,2024,Individual,TN,Valid,Valid,1,2,1
+Ashok Leyland,Boss,Truck,Diesel,2008,Individual,AP,Valid,Valid,0,18,0
+Eicher,Pro 2049,LCV,Diesel,2014,Individual,KA,Valid,Valid,0,12,0
+BharatBenz,2823R,Truck,Diesel,2024,Individual,TS,Valid,Valid,0,2,0
+Hyundai,Venue,SUV,Petrol,2014,Company,AP,Valid,Not Required,2,12,1
+Hyundai,i20,Car,Petrol,2024,Company,KL,Valid,Not Required,0,2,0
+Hyundai,i20,Car,Petrol,2008,Individual,KL,Expired,Not Required,0,18,0
+Tata,Punch,SUV,Petrol,2018,Company,TS,Valid,Not Required,2,8,1
+Mahindra,XUV700,SUV,Petrol,2011,Company,KA,Expired,Not Required,2,15,1
+Eicher,Pro 2049,LCV,Diesel,2006,Individual,KA,Valid,Valid,0,20,0
+Ashok Leyland,Lynx,Bus,Diesel,2022,Company,TS,Valid,Valid,0,4,0
+Kia,Sonet,SUV,Petrol,2013,Individual,TN,Expired,Not Required,0,13,0
+Toyota,Fortuner,SUV,Petrol,2013,Individual,KL,Valid,Not Required,1,13,1
+Mahindra,Scorpio N,SUV,Diesel,2005,Company,TN,Expired,Not Required,1,21,1
+Hyundai,i20,Car,Petrol,2010,Individual,KA,Expired,Not Required,0,16,0
+Kia,Sonet,SUV,Petrol,2020,Company,KA,Valid,Not Required,2,6,1
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,KA,Valid,Valid,0,15,0
+Tata,Tiago,Car,Petrol,2012,Individual,TN,Valid,Not Required,0,14,0
+Kia,Seltos,SUV,Petrol,2011,Company,KL,Expired,Not Required,0,15,0
+Mahindra,Bolero,SUV,Diesel,2008,Individual,KA,Expired,Not Required,2,18,1
+Hyundai,i20,Car,Petrol,2005,Individual,KA,Expired,Not Required,1,21,1
+Mahindra,Scorpio N,SUV,Diesel,2005,Company,TS,Valid,Not Required,0,21,0
+Toyota,Innova Crysta,Van,Petrol,2011,Individual,KA,Valid,Not Required,0,15,0
+Ashok Leyland,Lynx,Bus,Diesel,2020,Individual,AP,Valid,Valid,0,6,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,KA,Valid,Valid,1,5,1
+Tata,Harrier,SUV,Diesel,2024,Company,AP,Valid,Not Required,2,2,1
+BharatBenz,2823R,Truck,Diesel,2010,Company,AP,Expired,Valid,0,16,0
+Mahindra,Bolero,SUV,Diesel,2021,Company,KL,Valid,Not Required,1,5,1
+Maruti Suzuki,Baleno,Car,Petrol,2014,Individual,TS,Expired,Not Required,0,12,0
+Mahindra,XUV700,SUV,Petrol,2015,Individual,AP,Valid,Not Required,3,11,1
+Tata,Tiago,Car,Electric,2012,Company,TN,Expired,Not Required,2,14,1
+Hyundai,Venue,SUV,Petrol,2006,Individual,AP,Expired,Not Required,1,20,1
+Toyota,Fortuner,SUV,Diesel,2025,Individual,KL,Valid,Not Required,3,1,1
+BharatBenz,2823R,Truck,Diesel,2025,Company,AP,Valid,Valid,0,1,0
+Kia,Seltos,SUV,Petrol,2006,Individual,KL,Expired,Not Required,3,20,1
+Maruti Suzuki,Brezza,SUV,Petrol,2009,Individual,AP,Expired,Not Required,0,17,0
+Tata,Nexon,SUV,Petrol,2016,Individual,TS,Valid,Not Required,1,10,1
+Tata,Punch,SUV,Petrol,2007,Company,TS,Expired,Not Required,2,19,1
+Hyundai,Venue,SUV,Diesel,2010,Company,KA,Expired,Not Required,0,16,0
+Kia,Seltos,SUV,Diesel,2005,Individual,TN,Expired,Not Required,0,21,0
+Eicher,Pro 2049,LCV,Diesel,2012,Company,TN,Expired,Valid,1,14,1
+Mahindra,Bolero,SUV,Diesel,2008,Individual,TN,Expired,Not Required,2,18,1
+Maruti Suzuki,Ertiga,Van,Petrol,2023,Company,KL,Valid,Not Required,0,3,0
+Kia,Seltos,SUV,Diesel,2008,Individual,TS,Valid,Not Required,4,18,1
+Ashok Leyland,Lynx,Bus,Diesel,2024,Company,AP,Valid,Valid,4,2,1
+Hyundai,Venue,SUV,Petrol,2014,Individual,TN,Expired,Not Required,0,12,0
+BharatBenz,2823R,Truck,Diesel,2024,Company,AP,Valid,Valid,0,2,0
+Ashok Leyland,Lynx,Bus,Diesel,2017,Individual,AP,Expired,Valid,0,9,0
+Tata,Harrier,SUV,Diesel,2020,Company,TN,Valid,Not Required,0,6,0
+Maruti Suzuki,Baleno,Car,CNG,2025,Company,TN,Valid,Not Required,0,1,0
+Maruti Suzuki,Ertiga,Van,CNG,2022,Individual,AP,Valid,Not Required,0,4,0
+BharatBenz,2823R,Truck,Diesel,2019,Company,KA,Valid,Expired,5,7,1
+Maruti Suzuki,Ertiga,Van,Petrol,2018,Individual,TN,Valid,Not Required,3,8,1
+Mahindra,Scorpio N,SUV,Diesel,2006,Company,KL,Expired,Not Required,3,20,1
+Tata,Nexon,SUV,Electric,2017,Company,KL,Expired,Not Required,0,9,0
+Tata,Punch,SUV,Petrol,2007,Company,KL,Valid,Not Required,1,19,1
+Tata,Harrier,SUV,Diesel,2006,Company,KL,Expired,Not Required,0,20,0
+Toyota,Fortuner,SUV,Petrol,2008,Individual,KL,Valid,Not Required,4,18,1
+Eicher,Pro 2049,LCV,Diesel,2017,Company,TS,Valid,Expired,0,9,0
+BharatBenz,2823R,Truck,Diesel,2020,Company,AP,Valid,Valid,0,6,0
+Mahindra,Scorpio N,SUV,Diesel,2015,Individual,AP,Expired,Not Required,1,11,1
+Mahindra,Scorpio N,SUV,Petrol,2015,Individual,KA,Valid,Not Required,0,11,0
+Mahindra,Bolero,SUV,Diesel,2006,Company,TS,Expired,Not Required,0,20,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,TN,Expired,Valid,0,19,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,TS,Valid,Valid,0,8,0
+Kia,Seltos,SUV,Petrol,2009,Company,TN,Expired,Not Required,3,17,1
+Kia,Sonet,SUV,Diesel,2019,Company,TN,Valid,Not Required,0,7,0
+Ashok Leyland,Boss,Truck,Diesel,2024,Individual,KL,Valid,Valid,0,2,0
+Eicher,Pro 2049,LCV,Diesel,2008,Company,TS,Valid,Expired,3,18,1
+Mahindra,XUV700,SUV,Petrol,2020,Individual,KL,Valid,Not Required,0,6,0
+Mahindra,Scorpio N,SUV,Petrol,2011,Individual,TN,Expired,Not Required,3,15,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Company,AP,Valid,Valid,1,12,1
+BharatBenz,2823R,Truck,Diesel,2005,Individual,TS,Valid,Valid,1,21,1
+Tata,Harrier,SUV,Diesel,2006,Individual,KA,Expired,Not Required,0,20,0
+Maruti Suzuki,Swift,Car,CNG,2006,Individual,AP,Expired,Not Required,0,20,0
+Eicher,Pro 2049,LCV,Diesel,2005,Individual,TS,Valid,Valid,1,21,1
+BharatBenz,2823R,Truck,Diesel,2015,Company,KA,Expired,Valid,0,11,0
+Maruti Suzuki,Swift,Car,Petrol,2013,Company,TN,Valid,Not Required,5,13,1
+Eicher,Pro 2049,LCV,Diesel,2008,Individual,KL,Expired,Valid,1,18,1
+Ashok Leyland,Lynx,Bus,Diesel,2013,Individual,TN,Expired,Expired,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,AP,Valid,Valid,0,4,0
+Maruti Suzuki,Ertiga,Van,CNG,2017,Individual,TS,Expired,Not Required,1,9,1
+Eicher,Pro 2049,LCV,Diesel,2016,Individual,TN,Valid,Valid,1,10,1
+Eicher,Pro 2049,LCV,Diesel,2017,Individual,TN,Valid,Valid,1,9,1
+Kia,Seltos,SUV,Diesel,2015,Individual,TN,Valid,Not Required,3,11,1
+BharatBenz,2823R,Truck,Diesel,2011,Company,AP,Valid,Valid,2,15,1
+Kia,Seltos,SUV,Diesel,2007,Individual,TN,Expired,Not Required,1,19,1
+Hyundai,Creta,SUV,Diesel,2022,Individual,AP,Valid,Not Required,2,4,1
+Toyota,Fortuner,SUV,Petrol,2020,Individual,TS,Expired,Not Required,2,6,1
+Mahindra,Scorpio N,SUV,Petrol,2024,Company,TS,Expired,Not Required,0,2,0
+Maruti Suzuki,Swift,Car,Petrol,2025,Individual,KL,Valid,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2019,Company,KL,Valid,Expired,0,7,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,AP,Expired,Valid,0,1,0
+Hyundai,i20,Car,Petrol,2009,Company,AP,Expired,Not Required,1,17,1
+Kia,Sonet,SUV,Petrol,2006,Company,KL,Valid,Not Required,2,20,1
+Maruti Suzuki,Ertiga,Van,Petrol,2022,Company,TN,Valid,Not Required,0,4,0
+Maruti Suzuki,Swift,Car,Petrol,2005,Individual,TN,Expired,Not Required,0,21,0
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,AP,Valid,Valid,0,3,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,KL,Valid,Expired,5,1,1
+Toyota,Fortuner,SUV,Diesel,2021,Individual,KL,Valid,Not Required,1,5,1
+Ashok Leyland,Boss,Truck,Diesel,2009,Company,TS,Expired,Valid,2,17,1
+BharatBenz,2823R,Truck,Diesel,2013,Company,KL,Expired,Valid,0,13,0
+Ashok Leyland,Lynx,Bus,Diesel,2020,Individual,KL,Valid,Expired,0,6,0
+Hyundai,i20,Car,Petrol,2016,Company,TS,Valid,Not Required,3,10,1
+Kia,Seltos,SUV,Diesel,2018,Company,AP,Expired,Not Required,0,8,0
+Tata,Tiago,Car,CNG,2005,Company,KL,Expired,Not Required,2,21,1
+BharatBenz,2823R,Truck,Diesel,2005,Individual,TN,Expired,Valid,0,21,0
+Kia,Seltos,SUV,Diesel,2021,Individual,AP,Valid,Not Required,0,5,0
+Tata,Tiago,Car,Petrol,2013,Individual,KL,Expired,Not Required,0,13,0
+Hyundai,Creta,SUV,Diesel,2007,Company,KL,Valid,Not Required,0,19,0
+BharatBenz,2823R,Truck,Diesel,2023,Company,KL,Valid,Valid,0,3,0
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,KL,Expired,Valid,2,6,1
+Eicher,Pro 2049,LCV,Diesel,2005,Company,TN,Valid,Valid,0,21,0
+BharatBenz,2823R,Truck,Diesel,2021,Individual,TS,Valid,Expired,2,5,1
+Ashok Leyland,Boss,Truck,Diesel,2025,Company,TN,Valid,Valid,3,1,1
+BharatBenz,2823R,Truck,Diesel,2013,Individual,TN,Expired,Valid,0,13,0
+Tata,Nexon,SUV,Diesel,2022,Individual,AP,Valid,Not Required,0,4,0
+Mahindra,XUV700,SUV,Petrol,2005,Company,KA,Expired,Not Required,0,21,0
+Maruti Suzuki,Baleno,Car,CNG,2011,Individual,KL,Valid,Not Required,1,15,1
+Kia,Sonet,SUV,Petrol,2007,Company,KL,Expired,Not Required,5,19,1
+Maruti Suzuki,Baleno,Car,CNG,2014,Company,TS,Expired,Not Required,1,12,1
+Maruti Suzuki,Brezza,SUV,CNG,2020,Company,TS,Valid,Not Required,0,6,0
+Tata,Harrier,SUV,Diesel,2007,Company,AP,Expired,Not Required,2,19,1
+Mahindra,Scorpio N,SUV,Diesel,2024,Individual,TS,Valid,Not Required,0,2,0
+Maruti Suzuki,Ertiga,Van,CNG,2025,Individual,KA,Valid,Not Required,0,1,0
+Toyota,Innova Crysta,Van,Petrol,2016,Company,AP,Valid,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2016,Company,TN,Valid,Valid,0,10,0
+Hyundai,Venue,SUV,Diesel,2019,Company,KA,Valid,Not Required,2,7,1
+Kia,Sonet,SUV,Petrol,2009,Company,KA,Expired,Not Required,0,17,0
+Toyota,Innova Crysta,Van,Diesel,2025,Individual,TN,Expired,Not Required,1,1,1
+Mahindra,XUV700,SUV,Diesel,2010,Company,AP,Expired,Not Required,0,16,0
+BharatBenz,2823R,Truck,Diesel,2009,Company,TN,Expired,Valid,2,17,1
+Ashok Leyland,Lynx,Bus,Diesel,2012,Individual,KL,Valid,Valid,0,14,0
+BharatBenz,2823R,Truck,Diesel,2010,Individual,TN,Expired,Expired,0,16,0
+Tata,Tiago,Car,Petrol,2014,Individual,TN,Valid,Not Required,0,12,0
+Hyundai,Venue,SUV,Diesel,2022,Company,KA,Valid,Not Required,0,4,0
+BharatBenz,2823R,Truck,Diesel,2013,Individual,TS,Expired,Valid,1,13,1
+BharatBenz,2823R,Truck,Diesel,2017,Company,KL,Valid,Valid,1,9,1
+BharatBenz,2823R,Truck,Diesel,2007,Individual,TS,Expired,Valid,0,19,0
+Kia,Seltos,SUV,Petrol,2011,Company,KL,Expired,Not Required,3,15,1
+Mahindra,Bolero,SUV,Diesel,2019,Company,KL,Valid,Not Required,0,7,0
+Maruti Suzuki,Baleno,Car,CNG,2009,Company,TN,Expired,Not Required,1,17,1
+BharatBenz,2823R,Truck,Diesel,2025,Company,KL,Valid,Valid,1,1,1
+Maruti Suzuki,Swift,Car,CNG,2018,Company,KL,Valid,Not Required,0,8,0
+Tata,Punch,SUV,CNG,2006,Individual,KA,Expired,Not Required,0,20,0
+Eicher,Pro 2049,LCV,Diesel,2014,Individual,AP,Expired,Valid,0,12,0
+Toyota,Fortuner,SUV,Petrol,2011,Individual,TS,Valid,Not Required,5,15,1
+Kia,Sonet,SUV,Diesel,2005,Company,TS,Expired,Not Required,0,21,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,TN,Valid,Valid,0,4,0
+Mahindra,Scorpio N,SUV,Petrol,2008,Individual,KA,Expired,Not Required,4,18,1
+Mahindra,Bolero,SUV,Diesel,2005,Individual,TS,Expired,Not Required,0,21,0
+Hyundai,Creta,SUV,Petrol,2008,Individual,KL,Expired,Not Required,1,18,1
+Eicher,Pro 2049,LCV,Diesel,2005,Company,AP,Valid,Expired,3,21,1
+Kia,Sonet,SUV,Diesel,2021,Company,KL,Valid,Not Required,2,5,1
+Tata,Punch,SUV,Electric,2024,Company,TN,Valid,Not Required,4,2,1
+BharatBenz,2823R,Truck,Diesel,2020,Individual,TN,Valid,Valid,0,6,0
+Maruti Suzuki,Baleno,Car,CNG,2014,Company,AP,Valid,Not Required,5,12,1
+Mahindra,Bolero,SUV,Diesel,2008,Individual,TN,Valid,Not Required,1,18,1
+Hyundai,Creta,SUV,Diesel,2021,Company,KL,Valid,Not Required,5,5,1
+Maruti Suzuki,Baleno,Car,Petrol,2008,Company,TS,Valid,Not Required,0,18,0
+BharatBenz,2823R,Truck,Diesel,2023,Individual,TN,Expired,Expired,0,3,0
+Kia,Seltos,SUV,Petrol,2019,Company,KL,Valid,Not Required,0,7,0
+Maruti Suzuki,Brezza,SUV,CNG,2019,Individual,TS,Valid,Not Required,3,7,1
+Maruti Suzuki,Swift,Car,CNG,2019,Individual,TN,Valid,Not Required,1,7,1
+Kia,Sonet,SUV,Petrol,2021,Company,KL,Valid,Not Required,0,5,0
+Ashok Leyland,Boss,Truck,Diesel,2023,Company,KL,Valid,Expired,0,3,0
+Toyota,Fortuner,SUV,Diesel,2014,Individual,TN,Expired,Not Required,0,12,0
+Kia,Sonet,SUV,Diesel,2020,Individual,TS,Valid,Not Required,1,6,1
+Maruti Suzuki,Baleno,Car,Petrol,2025,Company,AP,Expired,Not Required,3,1,1
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,TN,Valid,Valid,0,3,0
+Toyota,Innova Crysta,Van,Diesel,2020,Company,KA,Valid,Not Required,0,6,0
+Tata,Punch,SUV,CNG,2007,Company,TS,Valid,Not Required,1,19,1
+Toyota,Fortuner,SUV,Petrol,2022,Company,AP,Valid,Not Required,1,4,1
+Hyundai,Venue,SUV,Petrol,2022,Individual,TS,Valid,Not Required,0,4,0
+Maruti Suzuki,Swift,Car,CNG,2005,Company,TN,Valid,Not Required,3,21,1
+Eicher,Pro 2049,LCV,Diesel,2005,Company,KA,Expired,Valid,1,21,1
+BharatBenz,2823R,Truck,Diesel,2019,Company,KA,Valid,Valid,5,7,1
+Mahindra,XUV700,SUV,Petrol,2024,Company,KA,Expired,Not Required,4,2,1
+BharatBenz,2823R,Truck,Diesel,2024,Individual,KA,Valid,Valid,1,2,1
+Kia,Sonet,SUV,Diesel,2015,Company,AP,Valid,Not Required,2,11,1
+BharatBenz,2823R,Truck,Diesel,2017,Individual,TS,Valid,Valid,0,9,0
+Toyota,Innova Crysta,Van,Petrol,2021,Company,KA,Valid,Not Required,5,5,1
+BharatBenz,2823R,Truck,Diesel,2006,Company,KL,Valid,Valid,4,20,1
+Kia,Sonet,SUV,Diesel,2011,Individual,TS,Expired,Not Required,0,15,0
+Eicher,Pro 2049,LCV,Diesel,2013,Company,KA,Expired,Expired,4,13,1
+Mahindra,XUV700,SUV,Petrol,2020,Individual,TN,Valid,Not Required,2,6,1
+Maruti Suzuki,Baleno,Car,Petrol,2023,Company,KA,Expired,Not Required,0,3,0
+Maruti Suzuki,Ertiga,Van,Petrol,2019,Company,KA,Valid,Not Required,2,7,1
+BharatBenz,2823R,Truck,Diesel,2015,Individual,KA,Valid,Valid,0,11,0
+BharatBenz,2823R,Truck,Diesel,2015,Individual,AP,Valid,Valid,0,11,0
+Tata,Punch,SUV,Petrol,2007,Company,KA,Expired,Not Required,1,19,1
+BharatBenz,2823R,Truck,Diesel,2024,Company,TN,Valid,Valid,1,2,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Company,AP,Expired,Valid,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2007,Company,AP,Valid,Valid,1,19,1
+Tata,Punch,SUV,CNG,2022,Individual,TS,Valid,Not Required,2,4,1
+Ashok Leyland,Lynx,Bus,Diesel,2005,Company,AP,Valid,Valid,1,21,1
+Kia,Seltos,SUV,Diesel,2008,Individual,KL,Expired,Not Required,0,18,0
+Tata,Harrier,SUV,Diesel,2025,Company,TS,Valid,Not Required,0,1,0
+Toyota,Fortuner,SUV,Petrol,2006,Individual,KL,Expired,Not Required,0,20,0
+Tata,Harrier,SUV,Diesel,2013,Company,KA,Valid,Not Required,1,13,1
+Mahindra,Bolero,SUV,Diesel,2016,Company,TS,Expired,Not Required,1,10,1
+Mahindra,Scorpio N,SUV,Diesel,2015,Company,KA,Expired,Not Required,0,11,0
+Maruti Suzuki,Swift,Car,Petrol,2024,Individual,KL,Valid,Not Required,0,2,0
+Tata,Punch,SUV,Petrol,2020,Individual,AP,Valid,Not Required,2,6,1
+BharatBenz,2823R,Truck,Diesel,2021,Company,AP,Valid,Expired,0,5,0
+Tata,Nexon,SUV,Petrol,2020,Company,TS,Valid,Not Required,0,6,0
+Mahindra,Bolero,SUV,Diesel,2016,Company,KL,Valid,Not Required,1,10,1
+Hyundai,Creta,SUV,Diesel,2025,Individual,KL,Valid,Not Required,0,1,0
+Tata,Tiago,Car,Petrol,2008,Individual,KA,Valid,Not Required,0,18,0
+Maruti Suzuki,Ertiga,Van,Petrol,2017,Company,KA,Valid,Not Required,4,9,1
+Kia,Sonet,SUV,Petrol,2013,Company,TS,Valid,Not Required,0,13,0
+Hyundai,i20,Car,Petrol,2021,Company,KA,Valid,Not Required,0,5,0
+Kia,Sonet,SUV,Diesel,2010,Company,KA,Valid,Not Required,4,16,1
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,AP,Valid,Valid,3,6,1
+Mahindra,Scorpio N,SUV,Diesel,2015,Company,TS,Expired,Not Required,0,11,0
+Maruti Suzuki,Brezza,SUV,CNG,2015,Company,KL,Valid,Not Required,0,11,0
+Kia,Sonet,SUV,Diesel,2021,Company,TS,Valid,Not Required,0,5,0
+BharatBenz,2823R,Truck,Diesel,2024,Company,KL,Valid,Valid,0,2,0
+Toyota,Fortuner,SUV,Diesel,2020,Company,KL,Expired,Not Required,0,6,0
+Maruti Suzuki,Brezza,SUV,Petrol,2022,Company,KA,Valid,Not Required,0,4,0
+Maruti Suzuki,Baleno,Car,Petrol,2023,Company,TS,Valid,Not Required,0,3,0
+Toyota,Innova Crysta,Van,Diesel,2025,Company,KL,Valid,Not Required,1,1,1
+Toyota,Fortuner,SUV,Diesel,2017,Individual,AP,Valid,Not Required,0,9,0
+Eicher,Pro 2049,LCV,Diesel,2023,Company,TS,Valid,Valid,0,3,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,KL,Expired,Valid,2,4,1
+Eicher,Pro 2049,LCV,Diesel,2015,Company,KL,Expired,Expired,1,11,1
+Toyota,Innova Crysta,Van,Diesel,2021,Individual,TS,Valid,Not Required,0,5,0
+Mahindra,XUV700,SUV,Petrol,2018,Company,KL,Valid,Not Required,0,8,0
+Toyota,Fortuner,SUV,Diesel,2021,Company,TS,Expired,Not Required,0,5,0
+Kia,Seltos,SUV,Diesel,2005,Company,AP,Expired,Not Required,3,21,1
+Ashok Leyland,Boss,Truck,Diesel,2024,Individual,AP,Valid,Valid,3,2,1
+Maruti Suzuki,Ertiga,Van,Petrol,2024,Company,TN,Expired,Not Required,1,2,1
+Eicher,Pro 2049,LCV,Diesel,2012,Individual,TS,Valid,Valid,3,14,1
+Eicher,Pro 2049,LCV,Diesel,2014,Company,TS,Valid,Expired,0,12,0
+Maruti Suzuki,Baleno,Car,CNG,2012,Company,KL,Valid,Not Required,0,14,0
+Hyundai,Venue,SUV,Diesel,2015,Company,TN,Expired,Not Required,2,11,1
+BharatBenz,2823R,Truck,Diesel,2013,Company,AP,Valid,Valid,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2010,Company,AP,Expired,Valid,1,16,1
+Mahindra,Scorpio N,SUV,Diesel,2020,Company,TN,Valid,Not Required,5,6,1
+Maruti Suzuki,Brezza,SUV,CNG,2008,Company,TN,Expired,Not Required,4,18,1
+Ashok Leyland,Lynx,Bus,Diesel,2013,Company,TS,Expired,Expired,0,13,0
+Mahindra,Scorpio N,SUV,Diesel,2015,Company,KL,Valid,Not Required,4,11,1
+BharatBenz,2823R,Truck,Diesel,2006,Individual,KL,Valid,Valid,0,20,0
+Tata,Tiago,Car,Electric,2012,Individual,TS,Expired,Not Required,2,14,1
+Hyundai,Venue,SUV,Petrol,2025,Individual,KL,Valid,Not Required,3,1,1
+Mahindra,Bolero,SUV,Diesel,2005,Individual,AP,Expired,Not Required,0,21,0
+Ashok Leyland,Lynx,Bus,Diesel,2006,Individual,KA,Expired,Valid,0,20,0
+Tata,Nexon,SUV,Petrol,2012,Company,KA,Expired,Not Required,1,14,1
+Eicher,Pro 2049,LCV,Diesel,2005,Individual,KL,Expired,Valid,0,21,0
+BharatBenz,2823R,Truck,Diesel,2021,Company,TN,Valid,Valid,5,5,1
+Kia,Seltos,SUV,Petrol,2016,Company,KL,Expired,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2022,Individual,KL,Valid,Valid,0,4,0
+Eicher,Pro 2049,LCV,Diesel,2016,Company,KL,Expired,Valid,4,10,1
+Eicher,Pro 2049,LCV,Diesel,2005,Individual,KL,Valid,Valid,0,21,0
+Mahindra,Bolero,SUV,Diesel,2013,Company,KL,Expired,Not Required,4,13,1
+Maruti Suzuki,Brezza,SUV,CNG,2009,Company,KL,Valid,Not Required,2,17,1
+Eicher,Pro 2049,LCV,Diesel,2013,Company,KL,Valid,Valid,0,13,0
+Maruti Suzuki,Brezza,SUV,CNG,2022,Company,KA,Valid,Not Required,0,4,0
+Tata,Punch,SUV,CNG,2018,Company,TS,Valid,Not Required,4,8,1
+Hyundai,Creta,SUV,Petrol,2011,Individual,AP,Expired,Not Required,0,15,0
+Tata,Nexon,SUV,Diesel,2013,Company,KL,Valid,Not Required,3,13,1
+Kia,Seltos,SUV,Petrol,2011,Individual,KA,Valid,Not Required,1,15,1
+Kia,Seltos,SUV,Diesel,2005,Company,TN,Expired,Not Required,0,21,0
+Kia,Sonet,SUV,Diesel,2023,Company,TS,Valid,Not Required,5,3,1
+BharatBenz,2823R,Truck,Diesel,2019,Individual,TN,Valid,Valid,5,7,1
+Hyundai,Venue,SUV,Petrol,2017,Company,TN,Expired,Not Required,1,9,1
+Maruti Suzuki,Ertiga,Van,CNG,2021,Company,AP,Valid,Not Required,3,5,1
+Hyundai,i20,Car,Petrol,2013,Individual,TS,Valid,Not Required,0,13,0
+Toyota,Fortuner,SUV,Petrol,2007,Individual,AP,Valid,Not Required,4,19,1
+Maruti Suzuki,Ertiga,Van,Petrol,2005,Company,KA,Expired,Not Required,1,21,1
+Tata,Tiago,Car,CNG,2023,Company,AP,Valid,Not Required,2,3,1
+Maruti Suzuki,Swift,Car,Petrol,2023,Individual,TN,Valid,Not Required,0,3,0
+Toyota,Innova Crysta,Van,Diesel,2008,Company,AP,Valid,Not Required,0,18,0
+Eicher,Pro 2049,LCV,Diesel,2023,Company,KA,Valid,Valid,2,3,1
+Tata,Tiago,Car,Petrol,2021,Company,TS,Valid,Not Required,0,5,0
+Ashok Leyland,Lynx,Bus,Diesel,2022,Individual,TN,Valid,Expired,2,4,1
+Mahindra,Bolero,SUV,Diesel,2008,Individual,KA,Expired,Not Required,0,18,0
+Ashok Leyland,Lynx,Bus,Diesel,2012,Individual,KA,Valid,Expired,3,14,1
+Toyota,Innova Crysta,Van,Petrol,2016,Individual,KA,Valid,Not Required,0,10,0
+Tata,Nexon,SUV,Diesel,2009,Company,KL,Valid,Not Required,0,17,0
+Mahindra,Scorpio N,SUV,Diesel,2019,Company,TN,Valid,Not Required,3,7,1
+Hyundai,i20,Car,Petrol,2005,Company,AP,Valid,Not Required,0,21,0
+Eicher,Pro 2049,LCV,Diesel,2021,Company,KL,Valid,Valid,0,5,0
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,TS,Expired,Valid,2,11,1
+Eicher,Pro 2049,LCV,Diesel,2025,Company,KA,Expired,Expired,2,1,1
+Mahindra,XUV700,SUV,Petrol,2009,Company,KA,Valid,Not Required,1,17,1
+Hyundai,i20,Car,Petrol,2024,Individual,AP,Valid,Not Required,1,2,1
+Ashok Leyland,Boss,Truck,Diesel,2024,Company,KA,Valid,Expired,2,2,1
+Ashok Leyland,Lynx,Bus,Diesel,2013,Individual,AP,Valid,Valid,0,13,0
+Toyota,Innova Crysta,Van,Diesel,2024,Individual,TN,Valid,Not Required,0,2,0
+Mahindra,Scorpio N,SUV,Petrol,2005,Individual,KA,Expired,Not Required,1,21,1
+Mahindra,Scorpio N,SUV,Petrol,2016,Individual,TN,Valid,Not Required,0,10,0
+BharatBenz,2823R,Truck,Diesel,2006,Individual,KA,Valid,Valid,0,20,0
+Maruti Suzuki,Ertiga,Van,Petrol,2014,Individual,TN,Valid,Not Required,2,12,1
+Hyundai,Creta,SUV,Diesel,2018,Individual,KL,Valid,Not Required,0,8,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,AP,Expired,Valid,0,19,0
+Maruti Suzuki,Ertiga,Van,Petrol,2013,Company,TS,Valid,Not Required,0,13,0
+Hyundai,Venue,SUV,Diesel,2018,Company,TN,Valid,Not Required,3,8,1
+Toyota,Innova Crysta,Van,Petrol,2023,Company,KL,Valid,Not Required,3,3,1
+Hyundai,Creta,SUV,Petrol,2013,Individual,KL,Valid,Not Required,2,13,1
+Ashok Leyland,Boss,Truck,Diesel,2019,Individual,KL,Valid,Expired,1,7,1
+Mahindra,Bolero,SUV,Diesel,2006,Individual,KA,Expired,Not Required,0,20,0
+Mahindra,Scorpio N,SUV,Diesel,2019,Individual,KA,Valid,Not Required,2,7,1
+Tata,Tiago,Car,Electric,2025,Individual,AP,Valid,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2010,Company,AP,Expired,Valid,0,16,0
+Maruti Suzuki,Swift,Car,Petrol,2019,Company,KL,Valid,Not Required,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2019,Individual,KL,Valid,Valid,0,7,0
+Maruti Suzuki,Baleno,Car,CNG,2018,Individual,KA,Expired,Not Required,1,8,1
+Ashok Leyland,Boss,Truck,Diesel,2022,Company,TS,Valid,Expired,0,4,0
+Mahindra,XUV700,SUV,Diesel,2023,Company,KA,Expired,Not Required,1,3,1
+Tata,Punch,SUV,Petrol,2016,Individual,TN,Valid,Not Required,0,10,0
+Mahindra,Bolero,SUV,Diesel,2022,Company,KA,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Diesel,2025,Individual,TN,Valid,Not Required,1,1,1
+Tata,Nexon,SUV,Diesel,2025,Individual,KA,Valid,Not Required,5,1,1
+Maruti Suzuki,Swift,Car,Petrol,2019,Individual,AP,Valid,Not Required,1,7,1
+Kia,Sonet,SUV,Diesel,2012,Individual,KA,Valid,Not Required,0,14,0
+Hyundai,Creta,SUV,Petrol,2017,Company,KL,Valid,Not Required,1,9,1
+Hyundai,i20,Car,Petrol,2022,Individual,TN,Valid,Not Required,1,4,1
+Ashok Leyland,Boss,Truck,Diesel,2012,Individual,AP,Expired,Valid,2,14,1
+Hyundai,Venue,SUV,Diesel,2022,Company,KL,Expired,Not Required,2,4,1
+Maruti Suzuki,Baleno,Car,Petrol,2015,Individual,TN,Expired,Not Required,2,11,1
+Eicher,Pro 2049,LCV,Diesel,2009,Individual,TN,Expired,Valid,0,17,0
+Tata,Tiago,Car,Electric,2007,Individual,KA,Valid,Not Required,0,19,0
+Tata,Nexon,SUV,Electric,2019,Individual,TS,Valid,Not Required,0,7,0
+Maruti Suzuki,Swift,Car,Petrol,2019,Individual,TS,Valid,Not Required,0,7,0
+Hyundai,Creta,SUV,Petrol,2023,Individual,KL,Valid,Not Required,4,3,1
+Toyota,Innova Crysta,Van,Diesel,2019,Individual,AP,Valid,Not Required,4,7,1
+Hyundai,Venue,SUV,Petrol,2017,Individual,AP,Valid,Not Required,1,9,1
+Kia,Sonet,SUV,Diesel,2005,Company,AP,Expired,Not Required,1,21,1
+Mahindra,XUV700,SUV,Petrol,2022,Individual,TS,Valid,Not Required,1,4,1
+Tata,Tiago,Car,Electric,2006,Company,AP,Expired,Not Required,0,20,0
+Toyota,Innova Crysta,Van,Petrol,2020,Company,KA,Valid,Not Required,0,6,0
+Ashok Leyland,Lynx,Bus,Diesel,2015,Individual,TN,Expired,Valid,1,11,1
+Toyota,Fortuner,SUV,Petrol,2011,Individual,KL,Expired,Not Required,1,15,1
+Ashok Leyland,Boss,Truck,Diesel,2009,Company,KL,Valid,Valid,2,17,1
+Mahindra,Bolero,SUV,Diesel,2017,Company,KL,Expired,Not Required,0,9,0
+Ashok Leyland,Lynx,Bus,Diesel,2012,Company,KA,Valid,Valid,2,14,1
+Kia,Seltos,SUV,Petrol,2010,Individual,AP,Expired,Not Required,0,16,0
+Mahindra,Scorpio N,SUV,Diesel,2022,Company,AP,Valid,Not Required,0,4,0
+BharatBenz,2823R,Truck,Diesel,2007,Company,TN,Expired,Valid,0,19,0
+Toyota,Innova Crysta,Van,Diesel,2019,Company,TS,Valid,Not Required,0,7,0
+Maruti Suzuki,Swift,Car,Petrol,2007,Company,TS,Expired,Not Required,2,19,1
+Eicher,Pro 2049,LCV,Diesel,2012,Individual,AP,Expired,Expired,1,14,1
+Hyundai,i20,Car,Petrol,2012,Company,TN,Valid,Not Required,3,14,1
+Hyundai,i20,Car,Petrol,2016,Company,AP,Valid,Not Required,4,10,1
+Mahindra,XUV700,SUV,Petrol,2022,Individual,AP,Valid,Not Required,0,4,0
+Hyundai,Venue,SUV,Diesel,2021,Individual,TN,Valid,Not Required,0,5,0
+Ashok Leyland,Boss,Truck,Diesel,2015,Individual,TS,Valid,Valid,0,11,0
+BharatBenz,2823R,Truck,Diesel,2020,Company,TS,Valid,Valid,0,6,0
+Eicher,Pro 2049,LCV,Diesel,2018,Company,TN,Valid,Valid,0,8,0
+Hyundai,Venue,SUV,Diesel,2012,Individual,TS,Expired,Not Required,0,14,0
+Toyota,Innova Crysta,Van,Diesel,2016,Company,TN,Expired,Not Required,0,10,0
+Kia,Seltos,SUV,Diesel,2010,Company,TS,Expired,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,KA,Valid,Expired,1,3,1
+Kia,Seltos,SUV,Diesel,2015,Individual,KL,Valid,Not Required,2,11,1
+Tata,Tiago,Car,CNG,2012,Company,KA,Expired,Not Required,1,14,1
+BharatBenz,2823R,Truck,Diesel,2023,Individual,KL,Valid,Valid,0,3,0
+Eicher,Pro 2049,LCV,Diesel,2021,Individual,AP,Expired,Valid,4,5,1
+Toyota,Fortuner,SUV,Diesel,2006,Company,AP,Expired,Not Required,2,20,1
+Eicher,Pro 2049,LCV,Diesel,2024,Individual,TS,Valid,Valid,1,2,1
+Toyota,Fortuner,SUV,Petrol,2022,Company,KL,Valid,Not Required,0,4,0
+Tata,Tiago,Car,CNG,2021,Individual,TN,Valid,Not Required,2,5,1
+Eicher,Pro 2049,LCV,Diesel,2007,Individual,TS,Valid,Valid,0,19,0
+Hyundai,Venue,SUV,Petrol,2013,Company,AP,Valid,Not Required,1,13,1
+Kia,Sonet,SUV,Petrol,2012,Company,KA,Valid,Not Required,1,14,1
+Mahindra,XUV700,SUV,Diesel,2005,Company,KA,Expired,Not Required,2,21,1
+Ashok Leyland,Lynx,Bus,Diesel,2018,Company,TN,Valid,Valid,4,8,1
+BharatBenz,2823R,Truck,Diesel,2024,Company,KA,Valid,Valid,0,2,0
+Mahindra,Scorpio N,SUV,Diesel,2020,Company,TS,Expired,Not Required,2,6,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Company,TN,Expired,Valid,0,12,0
+Tata,Harrier,SUV,Diesel,2015,Individual,AP,Expired,Not Required,2,11,1
+BharatBenz,2823R,Truck,Diesel,2009,Individual,TN,Expired,Valid,3,17,1
+Hyundai,i20,Car,Petrol,2012,Individual,TS,Expired,Not Required,1,14,1
+Maruti Suzuki,Ertiga,Van,CNG,2016,Individual,KL,Valid,Not Required,3,10,1
+BharatBenz,2823R,Truck,Diesel,2021,Individual,KL,Valid,Valid,0,5,0
+Tata,Punch,SUV,Petrol,2016,Company,TN,Valid,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2008,Individual,KL,Expired,Expired,0,18,0
+Tata,Punch,SUV,CNG,2025,Individual,KA,Valid,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2009,Individual,KL,Expired,Valid,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2024,Company,KL,Valid,Valid,0,2,0
+Maruti Suzuki,Ertiga,Van,CNG,2005,Individual,KL,Expired,Not Required,0,21,0
+Hyundai,i20,Car,Petrol,2022,Individual,TN,Valid,Not Required,0,4,0
+Maruti Suzuki,Swift,Car,Petrol,2011,Individual,TN,Expired,Not Required,3,15,1
+Kia,Sonet,SUV,Diesel,2023,Individual,KA,Valid,Not Required,0,3,0
+BharatBenz,2823R,Truck,Diesel,2006,Individual,AP,Expired,Expired,0,20,0
+Maruti Suzuki,Ertiga,Van,CNG,2025,Company,KA,Valid,Not Required,4,1,1
+Mahindra,XUV700,SUV,Petrol,2023,Individual,AP,Valid,Not Required,1,3,1
+Ashok Leyland,Lynx,Bus,Diesel,2012,Company,TS,Valid,Valid,2,14,1
+Eicher,Pro 2049,LCV,Diesel,2011,Company,KL,Expired,Valid,1,15,1
+Hyundai,Venue,SUV,Diesel,2018,Company,KA,Valid,Not Required,2,8,1
+Mahindra,XUV700,SUV,Diesel,2021,Individual,AP,Valid,Not Required,3,5,1
+Toyota,Fortuner,SUV,Diesel,2014,Individual,KA,Expired,Not Required,2,12,1
+Mahindra,Bolero,SUV,Diesel,2016,Company,KL,Expired,Not Required,2,10,1
+Eicher,Pro 2049,LCV,Diesel,2015,Company,KL,Valid,Valid,3,11,1
+Eicher,Pro 2049,LCV,Diesel,2019,Individual,KA,Valid,Valid,2,7,1
+BharatBenz,2823R,Truck,Diesel,2013,Company,TN,Valid,Valid,2,13,1
+Kia,Sonet,SUV,Petrol,2018,Individual,KA,Valid,Not Required,0,8,0
+Maruti Suzuki,Swift,Car,Petrol,2021,Company,KA,Valid,Not Required,1,5,1
+BharatBenz,2823R,Truck,Diesel,2022,Individual,TS,Valid,Valid,0,4,0
+Hyundai,i20,Car,Petrol,2013,Individual,KL,Valid,Not Required,0,13,0
+Tata,Tiago,Car,CNG,2018,Company,KL,Expired,Not Required,0,8,0
+Hyundai,Creta,SUV,Petrol,2018,Individual,AP,Expired,Not Required,0,8,0
+Mahindra,Bolero,SUV,Diesel,2019,Company,TN,Valid,Not Required,2,7,1
+Maruti Suzuki,Brezza,SUV,CNG,2007,Individual,KL,Expired,Not Required,0,19,0
+Maruti Suzuki,Brezza,SUV,Petrol,2016,Individual,TS,Expired,Not Required,1,10,1
+Ashok Leyland,Boss,Truck,Diesel,2008,Individual,KL,Expired,Valid,0,18,0
+Mahindra,Bolero,SUV,Diesel,2024,Individual,TN,Expired,Not Required,2,2,1
+BharatBenz,2823R,Truck,Diesel,2010,Individual,TS,Expired,Valid,2,16,1
+Hyundai,Creta,SUV,Diesel,2022,Individual,AP,Valid,Not Required,0,4,0
+Ashok Leyland,Lynx,Bus,Diesel,2008,Company,KL,Valid,Valid,1,18,1
+Maruti Suzuki,Ertiga,Van,CNG,2009,Company,KL,Valid,Not Required,1,17,1
+Tata,Harrier,SUV,Diesel,2006,Individual,KA,Expired,Not Required,0,20,0
+Mahindra,Bolero,SUV,Diesel,2020,Individual,KA,Valid,Not Required,4,6,1
+Kia,Seltos,SUV,Diesel,2018,Company,KL,Valid,Not Required,2,8,1
+Maruti Suzuki,Baleno,Car,CNG,2007,Company,KL,Expired,Not Required,0,19,0
+BharatBenz,2823R,Truck,Diesel,2015,Individual,KL,Expired,Valid,4,11,1
+Mahindra,Scorpio N,SUV,Diesel,2023,Individual,TS,Valid,Not Required,0,3,0
+Kia,Seltos,SUV,Diesel,2020,Company,AP,Valid,Not Required,2,6,1
+Mahindra,Bolero,SUV,Diesel,2009,Company,TN,Valid,Not Required,1,17,1
+Eicher,Pro 2049,LCV,Diesel,2009,Company,TS,Valid,Valid,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2021,Company,TN,Valid,Valid,0,5,0
+BharatBenz,2823R,Truck,Diesel,2010,Company,TN,Expired,Expired,1,16,1
+Ashok Leyland,Lynx,Bus,Diesel,2015,Individual,TS,Valid,Valid,0,11,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,KA,Valid,Valid,4,1,1
+Toyota,Fortuner,SUV,Diesel,2007,Individual,TS,Expired,Not Required,0,19,0
+Eicher,Pro 2049,LCV,Diesel,2013,Individual,TN,Valid,Valid,2,13,1
+Ashok Leyland,Boss,Truck,Diesel,2022,Company,TN,Valid,Valid,2,4,1
+Eicher,Pro 2049,LCV,Diesel,2025,Individual,KL,Valid,Valid,3,1,1
+Hyundai,i20,Car,Petrol,2023,Individual,TN,Valid,Not Required,1,3,1
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,KL,Expired,Valid,1,11,1
+Hyundai,i20,Car,Petrol,2025,Company,AP,Valid,Not Required,1,1,1
+Eicher,Pro 2049,LCV,Diesel,2020,Company,AP,Valid,Valid,1,6,1
+Maruti Suzuki,Swift,Car,Petrol,2010,Individual,TN,Valid,Not Required,0,16,0
+Hyundai,i20,Car,Petrol,2008,Company,KA,Expired,Not Required,0,18,0
+Tata,Tiago,Car,Electric,2018,Individual,KL,Expired,Not Required,1,8,1
+Maruti Suzuki,Swift,Car,Petrol,2016,Individual,TN,Expired,Not Required,2,10,1
+Ashok Leyland,Boss,Truck,Diesel,2009,Individual,AP,Expired,Expired,2,17,1
+Tata,Harrier,SUV,Diesel,2005,Company,KA,Expired,Not Required,4,21,1
+Eicher,Pro 2049,LCV,Diesel,2015,Company,AP,Expired,Valid,4,11,1
+Hyundai,Creta,SUV,Petrol,2006,Individual,AP,Expired,Not Required,0,20,0
+Kia,Seltos,SUV,Petrol,2022,Company,KA,Valid,Not Required,2,4,1
+Tata,Nexon,SUV,Diesel,2011,Company,TN,Expired,Not Required,1,15,1
+Maruti Suzuki,Ertiga,Van,CNG,2008,Company,TS,Expired,Not Required,5,18,1
+Kia,Seltos,SUV,Diesel,2014,Company,TS,Expired,Not Required,1,12,1
+Hyundai,i20,Car,Petrol,2023,Individual,TN,Valid,Not Required,0,3,0
+BharatBenz,2823R,Truck,Diesel,2013,Individual,TN,Expired,Valid,0,13,0
+Hyundai,i20,Car,Petrol,2007,Individual,TS,Expired,Not Required,0,19,0
+Eicher,Pro 2049,LCV,Diesel,2017,Company,TS,Valid,Valid,5,9,1
+Eicher,Pro 2049,LCV,Diesel,2008,Company,AP,Expired,Valid,0,18,0
+Toyota,Innova Crysta,Van,Petrol,2008,Individual,TN,Valid,Not Required,2,18,1
+Hyundai,Creta,SUV,Petrol,2015,Individual,AP,Valid,Not Required,0,11,0
+Mahindra,Scorpio N,SUV,Petrol,2018,Individual,AP,Expired,Not Required,1,8,1
+Toyota,Fortuner,SUV,Petrol,2012,Individual,TN,Valid,Not Required,0,14,0
+Tata,Harrier,SUV,Diesel,2009,Individual,AP,Expired,Not Required,4,17,1
+Maruti Suzuki,Brezza,SUV,CNG,2019,Individual,KA,Valid,Not Required,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2014,Company,KL,Valid,Expired,3,12,1
+Hyundai,Creta,SUV,Petrol,2009,Individual,TS,Expired,Not Required,0,17,0
+Toyota,Fortuner,SUV,Diesel,2007,Individual,KA,Expired,Not Required,0,19,0
+Mahindra,Bolero,SUV,Diesel,2022,Individual,KA,Valid,Not Required,1,4,1
+Ashok Leyland,Boss,Truck,Diesel,2013,Company,KL,Valid,Valid,4,13,1
+Kia,Sonet,SUV,Petrol,2017,Company,TS,Valid,Not Required,0,9,0
+Mahindra,Scorpio N,SUV,Petrol,2018,Company,KL,Expired,Not Required,0,8,0
+Toyota,Innova Crysta,Van,Petrol,2016,Company,KL,Expired,Not Required,1,10,1
+Maruti Suzuki,Ertiga,Van,CNG,2010,Individual,TN,Valid,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,TN,Valid,Expired,0,3,0
+Kia,Sonet,SUV,Diesel,2015,Individual,TS,Valid,Not Required,0,11,0
+Kia,Sonet,SUV,Diesel,2025,Individual,KA,Valid,Not Required,1,1,1
+Mahindra,XUV700,SUV,Petrol,2005,Company,TS,Expired,Not Required,2,21,1
+Ashok Leyland,Boss,Truck,Diesel,2021,Company,KA,Valid,Valid,4,5,1
+Hyundai,Venue,SUV,Diesel,2023,Company,AP,Expired,Not Required,0,3,0
+Toyota,Fortuner,SUV,Diesel,2024,Individual,KA,Valid,Not Required,0,2,0
+Hyundai,Creta,SUV,Petrol,2021,Company,KL,Valid,Not Required,1,5,1
+BharatBenz,2823R,Truck,Diesel,2025,Company,AP,Valid,Valid,0,1,0
+Tata,Harrier,SUV,Diesel,2018,Company,AP,Valid,Not Required,0,8,0
+Toyota,Fortuner,SUV,Diesel,2014,Company,KA,Expired,Not Required,1,12,1
+Maruti Suzuki,Baleno,Car,CNG,2007,Company,TS,Expired,Not Required,2,19,1
+Hyundai,i20,Car,Petrol,2007,Individual,AP,Valid,Not Required,0,19,0
+Hyundai,Venue,SUV,Petrol,2023,Individual,TS,Valid,Not Required,1,3,1
+Toyota,Fortuner,SUV,Diesel,2010,Individual,KA,Expired,Not Required,0,16,0
+BharatBenz,2823R,Truck,Diesel,2012,Company,TS,Valid,Valid,0,14,0
+Toyota,Innova Crysta,Van,Diesel,2006,Company,TN,Valid,Not Required,3,20,1
+Mahindra,XUV700,SUV,Diesel,2019,Company,TN,Valid,Not Required,1,7,1
+BharatBenz,2823R,Truck,Diesel,2017,Individual,TS,Valid,Valid,1,9,1
+BharatBenz,2823R,Truck,Diesel,2005,Company,TS,Expired,Valid,1,21,1
+Ashok Leyland,Boss,Truck,Diesel,2020,Company,KL,Valid,Expired,0,6,0
+Ashok Leyland,Lynx,Bus,Diesel,2009,Individual,KA,Expired,Valid,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2010,Individual,TS,Valid,Valid,0,16,0
+Maruti Suzuki,Ertiga,Van,CNG,2025,Individual,AP,Valid,Not Required,0,1,0
+Ashok Leyland,Lynx,Bus,Diesel,2014,Company,TN,Valid,Expired,0,12,0
+Ashok Leyland,Lynx,Bus,Diesel,2021,Company,TS,Valid,Expired,4,5,1
+Eicher,Pro 2049,LCV,Diesel,2013,Company,KA,Valid,Expired,0,13,0
+BharatBenz,2823R,Truck,Diesel,2020,Individual,KL,Expired,Valid,1,6,1
+Mahindra,XUV700,SUV,Petrol,2025,Individual,TN,Valid,Not Required,5,1,1
+Hyundai,Creta,SUV,Petrol,2016,Company,TS,Valid,Not Required,0,10,0
+Hyundai,i20,Car,Petrol,2014,Company,KA,Valid,Not Required,1,12,1
+Eicher,Pro 2049,LCV,Diesel,2009,Company,AP,Expired,Valid,0,17,0
+Maruti Suzuki,Baleno,Car,Petrol,2012,Company,TS,Valid,Not Required,1,14,1
+Toyota,Fortuner,SUV,Petrol,2019,Company,KL,Valid,Not Required,3,7,1
+Tata,Nexon,SUV,Diesel,2007,Company,KA,Expired,Not Required,1,19,1
+Toyota,Innova Crysta,Van,Petrol,2024,Company,TS,Valid,Not Required,0,2,0
+Tata,Harrier,SUV,Diesel,2019,Company,KL,Valid,Not Required,0,7,0
+Toyota,Fortuner,SUV,Petrol,2024,Individual,AP,Valid,Not Required,0,2,0
+Eicher,Pro 2049,LCV,Diesel,2016,Company,KA,Valid,Valid,4,10,1
+Mahindra,XUV700,SUV,Petrol,2011,Individual,TS,Valid,Not Required,0,15,0
+Toyota,Innova Crysta,Van,Petrol,2012,Individual,TS,Valid,Not Required,0,14,0
+Tata,Tiago,Car,Petrol,2018,Individual,KL,Valid,Not Required,5,8,1
+Toyota,Fortuner,SUV,Diesel,2012,Individual,TS,Valid,Not Required,3,14,1
+Maruti Suzuki,Swift,Car,Petrol,2008,Company,KL,Valid,Not Required,0,18,0
+Toyota,Innova Crysta,Van,Diesel,2006,Company,TS,Expired,Not Required,4,20,1
+Kia,Seltos,SUV,Petrol,2019,Individual,TN,Valid,Not Required,2,7,1
+Hyundai,Venue,SUV,Diesel,2005,Company,KA,Expired,Not Required,1,21,1
+BharatBenz,2823R,Truck,Diesel,2005,Company,KA,Expired,Valid,0,21,0
+Maruti Suzuki,Swift,Car,Petrol,2013,Company,TN,Valid,Not Required,0,13,0
+Mahindra,Scorpio N,SUV,Petrol,2008,Individual,KL,Expired,Not Required,0,18,0
+Tata,Harrier,SUV,Diesel,2006,Company,KA,Expired,Not Required,2,20,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,KL,Expired,Valid,1,12,1
+BharatBenz,2823R,Truck,Diesel,2018,Individual,KA,Expired,Expired,0,8,0
+Ashok Leyland,Lynx,Bus,Diesel,2009,Individual,AP,Expired,Valid,0,17,0
+Mahindra,XUV700,SUV,Petrol,2025,Company,AP,Valid,Not Required,0,1,0
+Mahindra,XUV700,SUV,Petrol,2018,Company,KA,Valid,Not Required,0,8,0
+Eicher,Pro 2049,LCV,Diesel,2025,Individual,TN,Valid,Valid,1,1,1
+Mahindra,Bolero,SUV,Diesel,2006,Company,TS,Expired,Not Required,0,20,0
+Mahindra,XUV700,SUV,Petrol,2020,Company,TS,Valid,Not Required,3,6,1
+Tata,Tiago,Car,CNG,2005,Company,KA,Valid,Not Required,1,21,1
+Hyundai,Creta,SUV,Diesel,2007,Company,KL,Expired,Not Required,0,19,0
+Maruti Suzuki,Baleno,Car,CNG,2021,Individual,AP,Valid,Not Required,1,5,1
+Ashok Leyland,Boss,Truck,Diesel,2025,Individual,AP,Valid,Expired,1,1,1
+Maruti Suzuki,Baleno,Car,Petrol,2010,Company,TN,Expired,Not Required,3,16,1
+Ashok Leyland,Boss,Truck,Diesel,2025,Company,KA,Valid,Valid,2,1,1
+Tata,Harrier,SUV,Diesel,2015,Company,KL,Valid,Not Required,0,11,0
+Kia,Seltos,SUV,Petrol,2019,Company,KL,Valid,Not Required,0,7,0
+BharatBenz,2823R,Truck,Diesel,2005,Company,KL,Valid,Valid,1,21,1
+Toyota,Innova Crysta,Van,Diesel,2010,Company,AP,Expired,Not Required,0,16,0
+Mahindra,Bolero,SUV,Diesel,2005,Individual,AP,Expired,Not Required,0,21,0
+Mahindra,Scorpio N,SUV,Petrol,2022,Company,AP,Valid,Not Required,0,4,0
+Mahindra,XUV700,SUV,Diesel,2023,Individual,TN,Valid,Not Required,1,3,1
+BharatBenz,2823R,Truck,Diesel,2015,Individual,TS,Expired,Valid,1,11,1
+BharatBenz,2823R,Truck,Diesel,2019,Company,KA,Valid,Valid,1,7,1
+Toyota,Fortuner,SUV,Petrol,2007,Company,AP,Valid,Not Required,1,19,1
+Ashok Leyland,Lynx,Bus,Diesel,2011,Individual,TS,Expired,Valid,4,15,1
+Maruti Suzuki,Baleno,Car,Petrol,2022,Individual,TN,Valid,Not Required,0,4,0
+Kia,Seltos,SUV,Diesel,2016,Company,KL,Valid,Not Required,1,10,1
+Kia,Sonet,SUV,Petrol,2017,Company,KL,Valid,Not Required,0,9,0
+Ashok Leyland,Lynx,Bus,Diesel,2021,Individual,TS,Valid,Expired,1,5,1
+Tata,Tiago,Car,Petrol,2010,Individual,TN,Expired,Not Required,3,16,1
+Kia,Sonet,SUV,Petrol,2016,Individual,KL,Expired,Not Required,0,10,0
+Ashok Leyland,Boss,Truck,Diesel,2010,Company,AP,Expired,Valid,0,16,0
+Toyota,Innova Crysta,Van,Petrol,2013,Individual,AP,Expired,Not Required,1,13,1
+Eicher,Pro 2049,LCV,Diesel,2021,Company,TS,Valid,Expired,2,5,1
+Ashok Leyland,Lynx,Bus,Diesel,2025,Company,TS,Valid,Valid,1,1,1
+Kia,Sonet,SUV,Petrol,2012,Individual,KA,Expired,Not Required,0,14,0
+Tata,Harrier,SUV,Diesel,2007,Company,KL,Expired,Not Required,0,19,0
+Kia,Sonet,SUV,Petrol,2022,Company,KA,Valid,Not Required,0,4,0
+Toyota,Fortuner,SUV,Diesel,2010,Company,AP,Valid,Not Required,3,16,1
+Ashok Leyland,Lynx,Bus,Diesel,2022,Individual,TS,Valid,Expired,2,4,1
+Mahindra,Bolero,SUV,Diesel,2006,Company,KL,Expired,Not Required,3,20,1
+Hyundai,Venue,SUV,Petrol,2013,Individual,AP,Expired,Not Required,0,13,0
+Toyota,Innova Crysta,Van,Diesel,2025,Individual,TS,Valid,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2018,Individual,TN,Valid,Valid,0,8,0
+Kia,Seltos,SUV,Diesel,2025,Individual,KA,Expired,Not Required,4,1,1
+Kia,Seltos,SUV,Diesel,2014,Individual,AP,Expired,Not Required,1,12,1
+Ashok Leyland,Boss,Truck,Diesel,2025,Individual,TN,Valid,Valid,0,1,0
+Eicher,Pro 2049,LCV,Diesel,2009,Company,TN,Valid,Expired,1,17,1
+Maruti Suzuki,Brezza,SUV,Petrol,2017,Individual,AP,Expired,Not Required,1,9,1
+Kia,Seltos,SUV,Petrol,2022,Individual,KA,Valid,Not Required,0,4,0
+Maruti Suzuki,Baleno,Car,CNG,2006,Company,TS,Expired,Not Required,0,20,0
+Tata,Nexon,SUV,Petrol,2011,Individual,KA,Expired,Not Required,1,15,1
+BharatBenz,2823R,Truck,Diesel,2025,Company,TS,Valid,Valid,0,1,0
+Kia,Seltos,SUV,Petrol,2021,Company,TS,Valid,Not Required,0,5,0
+Eicher,Pro 2049,LCV,Diesel,2023,Company,TN,Valid,Expired,1,3,1
+Kia,Sonet,SUV,Diesel,2014,Company,AP,Expired,Not Required,0,12,0
+Hyundai,i20,Car,Petrol,2008,Individual,TS,Expired,Not Required,3,18,1
+Hyundai,Creta,SUV,Petrol,2013,Individual,KA,Expired,Not Required,1,13,1
+Toyota,Innova Crysta,Van,Diesel,2011,Company,KL,Valid,Not Required,2,15,1
+Maruti Suzuki,Ertiga,Van,Petrol,2016,Company,KA,Valid,Not Required,0,10,0
+Kia,Seltos,SUV,Petrol,2023,Individual,AP,Valid,Not Required,1,3,1
+Hyundai,Venue,SUV,Diesel,2014,Company,AP,Valid,Not Required,1,12,1
+Toyota,Fortuner,SUV,Petrol,2006,Individual,TS,Expired,Not Required,0,20,0
+Maruti Suzuki,Ertiga,Van,Petrol,2018,Company,AP,Expired,Not Required,1,8,1
+Hyundai,i20,Car,Petrol,2022,Company,KL,Valid,Not Required,1,4,1
+Maruti Suzuki,Brezza,SUV,CNG,2007,Individual,TS,Expired,Not Required,4,19,1
+Toyota,Fortuner,SUV,Petrol,2024,Individual,TN,Valid,Not Required,1,2,1
+Maruti Suzuki,Swift,Car,Petrol,2005,Company,KA,Expired,Not Required,0,21,0
+Hyundai,Creta,SUV,Petrol,2014,Individual,AP,Expired,Not Required,0,12,0
+Hyundai,Venue,SUV,Petrol,2012,Company,TN,Expired,Not Required,0,14,0
+Mahindra,Bolero,SUV,Diesel,2013,Individual,TN,Valid,Not Required,0,13,0
+BharatBenz,2823R,Truck,Diesel,2025,Individual,AP,Valid,Valid,2,1,1
+Ashok Leyland,Lynx,Bus,Diesel,2010,Individual,TN,Expired,Valid,0,16,0
+Tata,Tiago,Car,Electric,2015,Individual,TN,Expired,Not Required,0,11,0
+Tata,Tiago,Car,Electric,2014,Individual,TS,Expired,Not Required,1,12,1
+Eicher,Pro 2049,LCV,Diesel,2009,Company,AP,Expired,Valid,2,17,1
+Ashok Leyland,Lynx,Bus,Diesel,2006,Company,AP,Valid,Valid,2,20,1
+Hyundai,Creta,SUV,Petrol,2020,Company,KA,Valid,Not Required,0,6,0
+Tata,Tiago,Car,Electric,2011,Individual,TN,Expired,Not Required,3,15,1
+Ashok Leyland,Boss,Truck,Diesel,2023,Individual,KL,Valid,Valid,0,3,0
+Hyundai,Creta,SUV,Petrol,2010,Company,KA,Expired,Not Required,2,16,1
+Ashok Leyland,Lynx,Bus,Diesel,2017,Company,TN,Valid,Valid,0,9,0
+Hyundai,i20,Car,Petrol,2022,Company,TN,Valid,Not Required,0,4,0
+Mahindra,Scorpio N,SUV,Diesel,2019,Individual,TS,Valid,Not Required,0,7,0
+Toyota,Fortuner,SUV,Diesel,2009,Company,TS,Expired,Not Required,1,17,1
+Mahindra,Scorpio N,SUV,Petrol,2012,Individual,TN,Expired,Not Required,0,14,0
+Ashok Leyland,Lynx,Bus,Diesel,2015,Company,AP,Valid,Valid,0,11,0
+Ashok Leyland,Lynx,Bus,Diesel,2010,Company,TN,Expired,Valid,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2008,Individual,KL,Expired,Valid,4,18,1
+BharatBenz,2823R,Truck,Diesel,2022,Company,TN,Valid,Valid,2,4,1
+Maruti Suzuki,Baleno,Car,Petrol,2021,Company,KA,Valid,Not Required,4,5,1
+Toyota,Fortuner,SUV,Diesel,2021,Individual,AP,Valid,Not Required,0,5,0
+BharatBenz,2823R,Truck,Diesel,2022,Company,KA,Valid,Valid,4,4,1
+Hyundai,Creta,SUV,Petrol,2017,Company,TS,Valid,Not Required,0,9,0
+BharatBenz,2823R,Truck,Diesel,2005,Individual,AP,Expired,Valid,0,21,0
+Mahindra,Bolero,SUV,Diesel,2005,Individual,KL,Expired,Not Required,1,21,1
+Tata,Nexon,SUV,Diesel,2019,Company,TN,Valid,Not Required,4,7,1
+Hyundai,i20,Car,Petrol,2010,Company,TS,Expired,Not Required,1,16,1
+Tata,Punch,SUV,Petrol,2014,Company,AP,Valid,Not Required,1,12,1
+Tata,Tiago,Car,CNG,2008,Individual,KA,Valid,Not Required,0,18,0
+Ashok Leyland,Boss,Truck,Diesel,2010,Individual,KA,Expired,Valid,0,16,0
+Kia,Seltos,SUV,Diesel,2006,Company,AP,Valid,Not Required,0,20,0
+BharatBenz,2823R,Truck,Diesel,2014,Individual,TS,Valid,Expired,0,12,0
+Hyundai,i20,Car,Petrol,2007,Company,KA,Expired,Not Required,1,19,1
+Hyundai,Creta,SUV,Diesel,2005,Individual,AP,Expired,Not Required,0,21,0
+Mahindra,Scorpio N,SUV,Petrol,2021,Individual,TS,Valid,Not Required,0,5,0
+Maruti Suzuki,Brezza,SUV,CNG,2010,Individual,TS,Expired,Not Required,1,16,1
+BharatBenz,2823R,Truck,Diesel,2018,Company,AP,Valid,Valid,1,8,1
+Kia,Seltos,SUV,Petrol,2015,Company,TS,Expired,Not Required,5,11,1
+Toyota,Fortuner,SUV,Diesel,2017,Company,TS,Valid,Not Required,0,9,0
+Mahindra,Scorpio N,SUV,Petrol,2024,Individual,TN,Valid,Not Required,2,2,1
+Mahindra,XUV700,SUV,Diesel,2009,Company,TS,Expired,Not Required,4,17,1
+Tata,Punch,SUV,CNG,2011,Company,TS,Expired,Not Required,3,15,1
+Mahindra,Bolero,SUV,Diesel,2006,Company,KL,Valid,Not Required,4,20,1
+Maruti Suzuki,Brezza,SUV,Petrol,2021,Company,TN,Valid,Not Required,4,5,1
+Ashok Leyland,Lynx,Bus,Diesel,2015,Company,TN,Valid,Valid,1,11,1
+Maruti Suzuki,Swift,Car,Petrol,2018,Individual,TN,Expired,Not Required,0,8,0
+Eicher,Pro 2049,LCV,Diesel,2013,Company,KL,Valid,Expired,0,13,0
+BharatBenz,2823R,Truck,Diesel,2015,Individual,KA,Valid,Valid,1,11,1
+Eicher,Pro 2049,LCV,Diesel,2025,Company,KL,Expired,Valid,0,1,0
+Kia,Seltos,SUV,Diesel,2014,Individual,AP,Expired,Not Required,0,12,0
+Toyota,Innova Crysta,Van,Diesel,2019,Individual,AP,Valid,Not Required,2,7,1
+BharatBenz,2823R,Truck,Diesel,2019,Individual,KA,Valid,Valid,0,7,0
+Mahindra,Scorpio N,SUV,Diesel,2018,Company,TN,Valid,Not Required,0,8,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,KL,Valid,Valid,0,4,0
+Maruti Suzuki,Brezza,SUV,CNG,2017,Individual,KA,Valid,Not Required,2,9,1
+Kia,Sonet,SUV,Diesel,2018,Company,KA,Valid,Not Required,0,8,0
+Tata,Punch,SUV,Petrol,2022,Individual,TN,Valid,Not Required,2,4,1
+Kia,Sonet,SUV,Diesel,2022,Individual,TS,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Petrol,2021,Company,KA,Valid,Not Required,1,5,1
+Toyota,Fortuner,SUV,Diesel,2013,Company,TN,Expired,Not Required,0,13,0
+Tata,Tiago,Car,Electric,2015,Company,AP,Valid,Not Required,1,11,1
+Hyundai,Venue,SUV,Petrol,2023,Company,TS,Valid,Not Required,4,3,1
+Ashok Leyland,Lynx,Bus,Diesel,2020,Company,AP,Valid,Valid,1,6,1
+Toyota,Innova Crysta,Van,Petrol,2015,Individual,TN,Valid,Not Required,1,11,1
+Tata,Tiago,Car,Electric,2005,Company,KA,Expired,Not Required,0,21,0
+Mahindra,XUV700,SUV,Petrol,2023,Individual,KA,Valid,Not Required,4,3,1
+Toyota,Innova Crysta,Van,Petrol,2008,Company,AP,Expired,Not Required,0,18,0
+BharatBenz,2823R,Truck,Diesel,2008,Individual,KL,Expired,Valid,0,18,0
+Ashok Leyland,Boss,Truck,Diesel,2010,Company,KA,Valid,Valid,0,16,0
+Maruti Suzuki,Brezza,SUV,Petrol,2018,Company,AP,Expired,Not Required,5,8,1
+Eicher,Pro 2049,LCV,Diesel,2012,Company,TN,Expired,Valid,2,14,1
+Mahindra,Scorpio N,SUV,Diesel,2021,Company,TS,Expired,Not Required,0,5,0
+Maruti Suzuki,Swift,Car,CNG,2022,Individual,TS,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Diesel,2018,Individual,KA,Valid,Not Required,2,8,1
+Tata,Nexon,SUV,Petrol,2007,Company,TN,Expired,Not Required,0,19,0
+Mahindra,Scorpio N,SUV,Petrol,2015,Individual,TN,Valid,Not Required,0,11,0
+Tata,Punch,SUV,Petrol,2019,Company,AP,Valid,Not Required,0,7,0
+Hyundai,Creta,SUV,Diesel,2022,Individual,KL,Valid,Not Required,1,4,1
+BharatBenz,2823R,Truck,Diesel,2018,Individual,TS,Expired,Valid,0,8,0
+Mahindra,Bolero,SUV,Diesel,2006,Individual,AP,Valid,Not Required,0,20,0
+Ashok Leyland,Lynx,Bus,Diesel,2019,Individual,TS,Valid,Valid,0,7,0
+Hyundai,Creta,SUV,Diesel,2019,Company,AP,Valid,Not Required,2,7,1
+Maruti Suzuki,Baleno,Car,CNG,2011,Individual,AP,Expired,Not Required,0,15,0
+Maruti Suzuki,Ertiga,Van,CNG,2013,Individual,KA,Valid,Not Required,0,13,0
+Maruti Suzuki,Ertiga,Van,CNG,2013,Individual,TN,Valid,Not Required,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2008,Company,TS,Expired,Valid,2,18,1
+Maruti Suzuki,Ertiga,Van,CNG,2025,Individual,KA,Expired,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2014,Company,TN,Valid,Valid,1,12,1
+Ashok Leyland,Boss,Truck,Diesel,2017,Company,TS,Expired,Valid,2,9,1
+Ashok Leyland,Boss,Truck,Diesel,2014,Individual,KA,Valid,Expired,1,12,1
+BharatBenz,2823R,Truck,Diesel,2013,Company,TS,Valid,Valid,0,13,0
+Mahindra,Scorpio N,SUV,Petrol,2019,Company,TS,Valid,Not Required,0,7,0
+Mahindra,Scorpio N,SUV,Petrol,2020,Individual,AP,Valid,Not Required,4,6,1
+Hyundai,Venue,SUV,Petrol,2011,Individual,KL,Valid,Not Required,3,15,1
+Mahindra,Scorpio N,SUV,Diesel,2014,Company,TS,Valid,Not Required,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2009,Individual,TS,Expired,Valid,0,17,0
+Hyundai,Venue,SUV,Petrol,2009,Company,AP,Valid,Not Required,4,17,1
+Hyundai,i20,Car,Petrol,2022,Individual,TS,Valid,Not Required,0,4,0
+Toyota,Fortuner,SUV,Diesel,2013,Individual,KA,Valid,Not Required,2,13,1
+Eicher,Pro 2049,LCV,Diesel,2012,Company,KA,Valid,Valid,1,14,1
+Tata,Harrier,SUV,Diesel,2017,Individual,KL,Valid,Not Required,0,9,0
+Eicher,Pro 2049,LCV,Diesel,2005,Company,KA,Expired,Expired,4,21,1
+Mahindra,XUV700,SUV,Petrol,2007,Individual,AP,Valid,Not Required,0,19,0
+Tata,Harrier,SUV,Diesel,2006,Individual,TS,Valid,Not Required,0,20,0
+Tata,Harrier,SUV,Diesel,2021,Individual,KA,Valid,Not Required,0,5,0
+Tata,Nexon,SUV,Diesel,2005,Company,KL,Expired,Not Required,0,21,0
+Toyota,Innova Crysta,Van,Petrol,2011,Company,TS,Expired,Not Required,1,15,1
+Ashok Leyland,Boss,Truck,Diesel,2013,Individual,KL,Valid,Valid,1,13,1
+Hyundai,Venue,SUV,Diesel,2013,Individual,AP,Valid,Not Required,0,13,0
+BharatBenz,2823R,Truck,Diesel,2019,Individual,AP,Valid,Valid,0,7,0
+Maruti Suzuki,Ertiga,Van,Petrol,2018,Company,KL,Valid,Not Required,0,8,0
+Maruti Suzuki,Swift,Car,Petrol,2005,Company,KL,Expired,Not Required,0,21,0
+Tata,Harrier,SUV,Diesel,2005,Individual,TS,Valid,Not Required,0,21,0
+Eicher,Pro 2049,LCV,Diesel,2010,Individual,KA,Valid,Valid,1,16,1
+Tata,Harrier,SUV,Diesel,2023,Individual,KA,Valid,Not Required,4,3,1
+BharatBenz,2823R,Truck,Diesel,2017,Company,AP,Valid,Valid,0,9,0
+Kia,Sonet,SUV,Diesel,2015,Individual,KL,Valid,Not Required,0,11,0
+Kia,Sonet,SUV,Petrol,2006,Individual,TN,Expired,Not Required,0,20,0
+Toyota,Innova Crysta,Van,Petrol,2011,Individual,TS,Valid,Not Required,0,15,0
+Mahindra,XUV700,SUV,Petrol,2022,Individual,AP,Valid,Not Required,0,4,0
+Kia,Seltos,SUV,Petrol,2025,Company,KA,Valid,Not Required,0,1,0
+BharatBenz,2823R,Truck,Diesel,2016,Company,AP,Valid,Valid,2,10,1
+Tata,Nexon,SUV,Diesel,2025,Company,TN,Valid,Not Required,0,1,0
+Mahindra,XUV700,SUV,Diesel,2018,Individual,KL,Valid,Not Required,0,8,0
+Maruti Suzuki,Swift,Car,CNG,2010,Individual,TS,Expired,Not Required,0,16,0
+Eicher,Pro 2049,LCV,Diesel,2018,Individual,KL,Valid,Expired,0,8,0
+Maruti Suzuki,Brezza,SUV,Petrol,2022,Company,TS,Expired,Not Required,3,4,1
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,KL,Expired,Valid,0,11,0
+BharatBenz,2823R,Truck,Diesel,2022,Individual,TN,Expired,Valid,3,4,1
+Mahindra,Scorpio N,SUV,Diesel,2024,Company,TS,Valid,Not Required,0,2,0
+Ashok Leyland,Boss,Truck,Diesel,2008,Company,TN,Valid,Expired,0,18,0
+Toyota,Fortuner,SUV,Diesel,2020,Individual,TS,Valid,Not Required,1,6,1
+Mahindra,Bolero,SUV,Diesel,2009,Company,TN,Valid,Not Required,3,17,1
+Ashok Leyland,Lynx,Bus,Diesel,2021,Individual,TS,Valid,Valid,0,5,0
+BharatBenz,2823R,Truck,Diesel,2023,Company,TS,Valid,Valid,1,3,1
+Kia,Sonet,SUV,Petrol,2012,Individual,KA,Valid,Not Required,0,14,0
+Ashok Leyland,Lynx,Bus,Diesel,2012,Company,TN,Valid,Valid,0,14,0
+BharatBenz,2823R,Truck,Diesel,2021,Company,KA,Valid,Valid,0,5,0
+Tata,Harrier,SUV,Diesel,2019,Individual,KA,Expired,Not Required,2,7,1
+Toyota,Fortuner,SUV,Petrol,2025,Individual,KL,Expired,Not Required,0,1,0
+Ashok Leyland,Lynx,Bus,Diesel,2024,Individual,KL,Valid,Valid,0,2,0
+Kia,Seltos,SUV,Petrol,2025,Individual,AP,Valid,Not Required,4,1,1
+Ashok Leyland,Lynx,Bus,Diesel,2021,Company,KL,Valid,Expired,0,5,0
+BharatBenz,2823R,Truck,Diesel,2014,Individual,TS,Valid,Valid,4,12,1
+Ashok Leyland,Lynx,Bus,Diesel,2017,Company,TS,Expired,Expired,2,9,1
+Toyota,Fortuner,SUV,Petrol,2023,Individual,TN,Valid,Not Required,5,3,1
+Hyundai,i20,Car,Petrol,2017,Company,AP,Valid,Not Required,0,9,0
+Toyota,Innova Crysta,Van,Petrol,2014,Individual,KL,Valid,Not Required,2,12,1
+Kia,Sonet,SUV,Diesel,2011,Individual,TN,Expired,Not Required,0,15,0
+Ashok Leyland,Lynx,Bus,Diesel,2024,Individual,KL,Valid,Valid,0,2,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,AP,Valid,Valid,1,1,1
+Kia,Seltos,SUV,Diesel,2007,Individual,KL,Expired,Not Required,0,19,0
+Tata,Harrier,SUV,Diesel,2008,Individual,AP,Valid,Not Required,0,18,0
+Ashok Leyland,Boss,Truck,Diesel,2019,Company,KL,Valid,Valid,1,7,1
+BharatBenz,2823R,Truck,Diesel,2014,Company,KA,Expired,Valid,1,12,1
+Mahindra,Scorpio N,SUV,Petrol,2008,Company,TN,Valid,Not Required,0,18,0
+Toyota,Innova Crysta,Van,Diesel,2016,Company,AP,Expired,Not Required,0,10,0
+Mahindra,XUV700,SUV,Petrol,2014,Company,KL,Valid,Not Required,5,12,1
+Eicher,Pro 2049,LCV,Diesel,2012,Company,KA,Expired,Expired,1,14,1
+Eicher,Pro 2049,LCV,Diesel,2021,Company,KL,Valid,Valid,0,5,0
+Mahindra,Scorpio N,SUV,Petrol,2019,Individual,AP,Valid,Not Required,3,7,1
+Toyota,Fortuner,SUV,Petrol,2010,Company,KL,Expired,Not Required,0,16,0
+Tata,Tiago,Car,Petrol,2013,Individual,KA,Expired,Not Required,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2010,Company,TS,Expired,Valid,0,16,0
+BharatBenz,2823R,Truck,Diesel,2014,Company,AP,Expired,Valid,0,12,0
+Ashok Leyland,Boss,Truck,Diesel,2005,Company,TS,Expired,Expired,5,21,1
+Maruti Suzuki,Ertiga,Van,CNG,2013,Individual,TS,Valid,Not Required,3,13,1
+Maruti Suzuki,Brezza,SUV,Petrol,2005,Company,TS,Valid,Not Required,3,21,1
+Eicher,Pro 2049,LCV,Diesel,2023,Company,KL,Valid,Valid,2,3,1
+Eicher,Pro 2049,LCV,Diesel,2007,Company,AP,Valid,Valid,1,19,1
+Ashok Leyland,Lynx,Bus,Diesel,2005,Company,KL,Expired,Valid,0,21,0
+Kia,Seltos,SUV,Diesel,2015,Company,TN,Valid,Not Required,0,11,0
+BharatBenz,2823R,Truck,Diesel,2022,Company,KA,Valid,Valid,0,4,0
+BharatBenz,2823R,Truck,Diesel,2011,Company,TN,Valid,Valid,1,15,1
+Ashok Leyland,Lynx,Bus,Diesel,2015,Individual,AP,Valid,Valid,1,11,1
+Maruti Suzuki,Brezza,SUV,Petrol,2016,Individual,KA,Expired,Not Required,1,10,1
+Hyundai,i20,Car,Petrol,2011,Company,TN,Expired,Not Required,0,15,0
+Mahindra,Bolero,SUV,Diesel,2013,Company,TS,Expired,Not Required,1,13,1
+Maruti Suzuki,Ertiga,Van,Petrol,2008,Individual,TS,Expired,Not Required,0,18,0
+Hyundai,Venue,SUV,Diesel,2017,Individual,AP,Valid,Not Required,1,9,1
+Ashok Leyland,Lynx,Bus,Diesel,2020,Individual,AP,Valid,Valid,0,6,0
+Eicher,Pro 2049,LCV,Diesel,2005,Company,TN,Valid,Valid,1,21,1
+Maruti Suzuki,Swift,Car,CNG,2020,Company,KA,Valid,Not Required,1,6,1
+Kia,Sonet,SUV,Petrol,2016,Company,KA,Valid,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2022,Company,KA,Valid,Expired,0,4,0
+Ashok Leyland,Boss,Truck,Diesel,2009,Company,TN,Valid,Valid,3,17,1
+Kia,Sonet,SUV,Diesel,2007,Individual,AP,Valid,Not Required,0,19,0
+Maruti Suzuki,Baleno,Car,Petrol,2015,Individual,AP,Expired,Not Required,2,11,1
+Eicher,Pro 2049,LCV,Diesel,2015,Company,TN,Valid,Valid,0,11,0
+Kia,Seltos,SUV,Petrol,2009,Individual,KA,Expired,Not Required,0,17,0
+Hyundai,Creta,SUV,Petrol,2008,Individual,TS,Valid,Not Required,1,18,1
+Maruti Suzuki,Ertiga,Van,Petrol,2015,Individual,AP,Expired,Not Required,1,11,1
+Mahindra,Scorpio N,SUV,Petrol,2005,Individual,TS,Valid,Not Required,1,21,1
+Toyota,Innova Crysta,Van,Petrol,2020,Company,KL,Valid,Not Required,4,6,1
+Ashok Leyland,Boss,Truck,Diesel,2012,Company,KL,Valid,Valid,0,14,0
+Toyota,Fortuner,SUV,Diesel,2021,Individual,TN,Valid,Not Required,2,5,1
+Kia,Seltos,SUV,Petrol,2022,Company,KL,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Diesel,2012,Company,KL,Expired,Not Required,0,14,0
+Tata,Tiago,Car,Electric,2021,Company,KL,Valid,Not Required,1,5,1
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,TS,Valid,Valid,5,15,1
+Toyota,Fortuner,SUV,Petrol,2009,Individual,KL,Expired,Not Required,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2010,Company,TN,Valid,Valid,2,16,1
+Mahindra,Scorpio N,SUV,Petrol,2016,Company,TN,Expired,Not Required,2,10,1
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,AP,Valid,Valid,0,3,0
+Mahindra,Scorpio N,SUV,Petrol,2008,Company,AP,Expired,Not Required,1,18,1
+Toyota,Innova Crysta,Van,Petrol,2018,Company,TN,Valid,Not Required,4,8,1
+BharatBenz,2823R,Truck,Diesel,2018,Company,KA,Expired,Valid,1,8,1
+Hyundai,i20,Car,Petrol,2021,Company,KA,Valid,Not Required,1,5,1
+Eicher,Pro 2049,LCV,Diesel,2008,Company,TN,Expired,Valid,0,18,0
+Hyundai,Venue,SUV,Petrol,2025,Company,AP,Valid,Not Required,2,1,1
+Mahindra,Bolero,SUV,Diesel,2014,Individual,KL,Expired,Not Required,2,12,1
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,TN,Expired,Expired,0,15,0
+Hyundai,Venue,SUV,Diesel,2006,Company,TS,Valid,Not Required,2,20,1
+Tata,Harrier,SUV,Diesel,2023,Individual,KA,Valid,Not Required,4,3,1
+Kia,Seltos,SUV,Diesel,2015,Individual,TN,Valid,Not Required,0,11,0
+Maruti Suzuki,Baleno,Car,CNG,2007,Individual,AP,Expired,Not Required,4,19,1
+Tata,Tiago,Car,Petrol,2011,Individual,TN,Valid,Not Required,3,15,1
+Toyota,Fortuner,SUV,Petrol,2024,Individual,KL,Valid,Not Required,0,2,0
+Ashok Leyland,Lynx,Bus,Diesel,2007,Company,KA,Expired,Valid,3,19,1
+BharatBenz,2823R,Truck,Diesel,2005,Company,TS,Valid,Valid,0,21,0
+Toyota,Innova Crysta,Van,Diesel,2014,Company,AP,Valid,Not Required,2,12,1
+Toyota,Fortuner,SUV,Diesel,2007,Individual,KL,Expired,Not Required,0,19,0
+Ashok Leyland,Lynx,Bus,Diesel,2017,Company,TN,Valid,Expired,0,9,0
+Hyundai,Venue,SUV,Petrol,2019,Company,TS,Valid,Not Required,0,7,0
+Kia,Seltos,SUV,Diesel,2018,Company,TS,Valid,Not Required,0,8,0
+BharatBenz,2823R,Truck,Diesel,2024,Individual,AP,Valid,Expired,2,2,1
+Kia,Seltos,SUV,Petrol,2023,Company,AP,Valid,Not Required,1,3,1
+Toyota,Fortuner,SUV,Petrol,2010,Company,TS,Expired,Not Required,1,16,1
+Ashok Leyland,Boss,Truck,Diesel,2010,Individual,TS,Expired,Valid,3,16,1
+Ashok Leyland,Lynx,Bus,Diesel,2021,Company,AP,Valid,Valid,4,5,1
+Maruti Suzuki,Ertiga,Van,CNG,2007,Company,AP,Expired,Not Required,0,19,0
+Tata,Tiago,Car,Petrol,2006,Company,TN,Expired,Not Required,4,20,1
+Hyundai,Venue,SUV,Diesel,2005,Individual,AP,Valid,Not Required,0,21,0
+Kia,Sonet,SUV,Diesel,2018,Company,TS,Expired,Not Required,0,8,0
+Ashok Leyland,Boss,Truck,Diesel,2019,Individual,KL,Valid,Valid,1,7,1
+Ashok Leyland,Lynx,Bus,Diesel,2025,Company,TN,Valid,Valid,1,1,1
+Hyundai,Venue,SUV,Petrol,2020,Company,KA,Valid,Not Required,0,6,0
+Hyundai,Creta,SUV,Petrol,2009,Company,AP,Expired,Not Required,0,17,0
+Tata,Harrier,SUV,Diesel,2008,Individual,KL,Expired,Not Required,5,18,1
+Toyota,Fortuner,SUV,Diesel,2024,Individual,KL,Valid,Not Required,0,2,0
+Ashok Leyland,Lynx,Bus,Diesel,2007,Individual,TS,Expired,Valid,0,19,0
+Hyundai,Creta,SUV,Petrol,2014,Company,TS,Expired,Not Required,0,12,0
+Maruti Suzuki,Swift,Car,CNG,2008,Company,KA,Expired,Not Required,1,18,1
+BharatBenz,2823R,Truck,Diesel,2009,Company,KL,Valid,Valid,0,17,0
+Maruti Suzuki,Swift,Car,Petrol,2013,Company,TS,Expired,Not Required,0,13,0
+Tata,Harrier,SUV,Diesel,2006,Company,KA,Valid,Not Required,2,20,1
+Maruti Suzuki,Ertiga,Van,Petrol,2011,Individual,TN,Valid,Not Required,1,15,1
+Ashok Leyland,Boss,Truck,Diesel,2022,Individual,TS,Valid,Valid,0,4,0
+Toyota,Fortuner,SUV,Petrol,2011,Individual,TN,Valid,Not Required,0,15,0
+Eicher,Pro 2049,LCV,Diesel,2006,Company,KL,Expired,Valid,0,20,0
+BharatBenz,2823R,Truck,Diesel,2008,Company,TN,Expired,Valid,0,18,0
+Kia,Seltos,SUV,Diesel,2007,Company,TN,Expired,Not Required,0,19,0
+Toyota,Fortuner,SUV,Diesel,2013,Individual,KA,Expired,Not Required,1,13,1
+Tata,Tiago,Car,Petrol,2005,Company,TN,Expired,Not Required,1,21,1
+Kia,Seltos,SUV,Diesel,2010,Company,TN,Valid,Not Required,1,16,1
+Ashok Leyland,Lynx,Bus,Diesel,2013,Company,AP,Expired,Valid,0,13,0
+Mahindra,XUV700,SUV,Petrol,2006,Individual,KL,Expired,Not Required,0,20,0
+Kia,Seltos,SUV,Diesel,2015,Individual,KA,Expired,Not Required,3,11,1
+Toyota,Fortuner,SUV,Petrol,2006,Company,TN,Valid,Not Required,1,20,1
+Maruti Suzuki,Brezza,SUV,CNG,2011,Individual,AP,Expired,Not Required,5,15,1
+Eicher,Pro 2049,LCV,Diesel,2017,Company,KA,Expired,Valid,2,9,1
+Maruti Suzuki,Ertiga,Van,CNG,2014,Company,TS,Expired,Not Required,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,KA,Valid,Valid,1,11,1
+Hyundai,Creta,SUV,Petrol,2016,Individual,AP,Valid,Not Required,1,10,1
+Kia,Sonet,SUV,Petrol,2005,Company,KA,Valid,Not Required,0,21,0
+Maruti Suzuki,Swift,Car,Petrol,2025,Individual,AP,Valid,Not Required,0,1,0
+Hyundai,Creta,SUV,Diesel,2014,Individual,KL,Valid,Not Required,0,12,0
+Hyundai,i20,Car,Petrol,2024,Company,AP,Valid,Not Required,0,2,0
+Toyota,Fortuner,SUV,Petrol,2020,Individual,TS,Valid,Not Required,2,6,1
+Toyota,Innova Crysta,Van,Diesel,2021,Individual,TS,Valid,Not Required,2,5,1
+Kia,Seltos,SUV,Petrol,2015,Company,KL,Valid,Not Required,0,11,0
+Maruti Suzuki,Swift,Car,CNG,2009,Company,KA,Expired,Not Required,0,17,0
+Tata,Nexon,SUV,Petrol,2017,Company,KA,Expired,Not Required,5,9,1
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,TS,Valid,Valid,5,3,1
+Kia,Seltos,SUV,Petrol,2013,Individual,TN,Expired,Not Required,0,13,0
+Kia,Sonet,SUV,Diesel,2017,Individual,AP,Valid,Not Required,1,9,1
+Eicher,Pro 2049,LCV,Diesel,2023,Individual,AP,Valid,Valid,0,3,0
+Tata,Tiago,Car,Petrol,2006,Individual,TS,Valid,Not Required,0,20,0
+BharatBenz,2823R,Truck,Diesel,2008,Individual,AP,Expired,Valid,2,18,1
+Toyota,Fortuner,SUV,Diesel,2014,Individual,TS,Expired,Not Required,0,12,0
+Ashok Leyland,Lynx,Bus,Diesel,2013,Individual,KA,Valid,Expired,3,13,1
+Eicher,Pro 2049,LCV,Diesel,2021,Individual,KA,Valid,Valid,1,5,1
+Ashok Leyland,Boss,Truck,Diesel,2022,Individual,KA,Valid,Valid,0,4,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Company,TS,Valid,Valid,1,5,1
+Mahindra,Bolero,SUV,Diesel,2009,Company,TN,Expired,Not Required,0,17,0
+Toyota,Innova Crysta,Van,Petrol,2022,Company,KL,Expired,Not Required,0,4,0
+Hyundai,i20,Car,Petrol,2013,Individual,KL,Valid,Not Required,0,13,0
+Tata,Harrier,SUV,Diesel,2007,Individual,TS,Valid,Not Required,0,19,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,TS,Valid,Valid,0,19,0
+Eicher,Pro 2049,LCV,Diesel,2015,Individual,TN,Valid,Valid,0,11,0
+Tata,Harrier,SUV,Diesel,2009,Individual,TN,Expired,Not Required,1,17,1
+Toyota,Fortuner,SUV,Petrol,2017,Company,TS,Valid,Not Required,0,9,0
+Toyota,Fortuner,SUV,Petrol,2020,Company,AP,Valid,Not Required,0,6,0
+Ashok Leyland,Boss,Truck,Diesel,2022,Company,KL,Valid,Valid,1,4,1
+Eicher,Pro 2049,LCV,Diesel,2008,Company,TN,Expired,Valid,0,18,0
+BharatBenz,2823R,Truck,Diesel,2025,Company,AP,Valid,Valid,0,1,0
+Ashok Leyland,Lynx,Bus,Diesel,2024,Company,KA,Valid,Valid,0,2,0
+Ashok Leyland,Lynx,Bus,Diesel,2009,Individual,KA,Expired,Valid,1,17,1
+Tata,Punch,SUV,Electric,2016,Individual,KA,Expired,Not Required,1,10,1
+Kia,Seltos,SUV,Diesel,2006,Company,TN,Expired,Not Required,1,20,1
+Mahindra,XUV700,SUV,Petrol,2016,Individual,TN,Expired,Not Required,0,10,0
+Hyundai,Venue,SUV,Diesel,2021,Individual,KA,Valid,Not Required,0,5,0
+Maruti Suzuki,Brezza,SUV,CNG,2009,Individual,AP,Expired,Not Required,2,17,1
+Toyota,Innova Crysta,Van,Petrol,2025,Company,TN,Valid,Not Required,1,1,1
+Maruti Suzuki,Swift,Car,Petrol,2017,Company,TN,Valid,Not Required,3,9,1
+Eicher,Pro 2049,LCV,Diesel,2020,Individual,KL,Valid,Valid,0,6,0
+Toyota,Innova Crysta,Van,Diesel,2014,Individual,AP,Valid,Not Required,1,12,1
+Ashok Leyland,Lynx,Bus,Diesel,2005,Company,KA,Expired,Valid,0,21,0
+Tata,Punch,SUV,CNG,2021,Company,TN,Valid,Not Required,0,5,0
+Maruti Suzuki,Swift,Car,Petrol,2012,Company,TN,Expired,Not Required,0,14,0
+Mahindra,Scorpio N,SUV,Diesel,2025,Individual,KA,Valid,Not Required,0,1,0
+Mahindra,Bolero,SUV,Diesel,2015,Company,TS,Valid,Not Required,4,11,1
+Tata,Tiago,Car,CNG,2010,Company,KA,Expired,Not Required,0,16,0
+Maruti Suzuki,Swift,Car,CNG,2005,Individual,TS,Expired,Not Required,0,21,0
+Maruti Suzuki,Ertiga,Van,Petrol,2016,Company,TS,Valid,Not Required,1,10,1
+BharatBenz,2823R,Truck,Diesel,2012,Individual,TN,Valid,Valid,4,14,1
+Hyundai,i20,Car,Petrol,2021,Company,AP,Valid,Not Required,0,5,0
+BharatBenz,2823R,Truck,Diesel,2007,Individual,TN,Expired,Valid,1,19,1
+Maruti Suzuki,Brezza,SUV,Petrol,2020,Company,AP,Valid,Not Required,5,6,1
+Mahindra,Scorpio N,SUV,Petrol,2010,Company,KL,Expired,Not Required,0,16,0
+Toyota,Innova Crysta,Van,Petrol,2017,Individual,TN,Expired,Not Required,1,9,1
+Hyundai,Venue,SUV,Petrol,2022,Company,KA,Valid,Not Required,0,4,0
+BharatBenz,2823R,Truck,Diesel,2025,Individual,AP,Valid,Valid,1,1,1
+Maruti Suzuki,Ertiga,Van,Petrol,2024,Individual,TS,Valid,Not Required,0,2,0
+Kia,Seltos,SUV,Petrol,2006,Individual,TS,Valid,Not Required,0,20,0
+Kia,Sonet,SUV,Petrol,2019,Company,TN,Expired,Not Required,0,7,0
+Kia,Sonet,SUV,Petrol,2016,Individual,TS,Valid,Not Required,0,10,0
+Eicher,Pro 2049,LCV,Diesel,2013,Individual,AP,Expired,Valid,0,13,0
+Maruti Suzuki,Ertiga,Van,CNG,2017,Company,TN,Valid,Not Required,0,9,0
+Eicher,Pro 2049,LCV,Diesel,2023,Company,TS,Valid,Valid,0,3,0
+BharatBenz,2823R,Truck,Diesel,2020,Company,AP,Valid,Valid,0,6,0
+Toyota,Fortuner,SUV,Petrol,2016,Company,AP,Expired,Not Required,0,10,0
+Maruti Suzuki,Swift,Car,Petrol,2007,Company,TN,Valid,Not Required,1,19,1
+Eicher,Pro 2049,LCV,Diesel,2022,Individual,KA,Valid,Expired,5,4,1
+Kia,Sonet,SUV,Diesel,2008,Individual,TS,Valid,Not Required,0,18,0
+Mahindra,Scorpio N,SUV,Petrol,2019,Individual,AP,Valid,Not Required,0,7,0
+BharatBenz,2823R,Truck,Diesel,2007,Company,KL,Expired,Valid,4,19,1
+Toyota,Fortuner,SUV,Diesel,2007,Individual,KA,Valid,Not Required,0,19,0
+BharatBenz,2823R,Truck,Diesel,2020,Company,KL,Valid,Valid,0,6,0
+Kia,Sonet,SUV,Diesel,2025,Individual,KA,Valid,Not Required,0,1,0
+Mahindra,Scorpio N,SUV,Petrol,2013,Individual,KL,Expired,Not Required,0,13,0
+Maruti Suzuki,Swift,Car,Petrol,2018,Individual,KA,Expired,Not Required,0,8,0
+Toyota,Fortuner,SUV,Diesel,2008,Company,KL,Valid,Not Required,4,18,1
+Maruti Suzuki,Swift,Car,CNG,2023,Individual,AP,Valid,Not Required,4,3,1
+Hyundai,Venue,SUV,Diesel,2007,Company,AP,Expired,Not Required,0,19,0
+Ashok Leyland,Lynx,Bus,Diesel,2005,Company,KL,Expired,Valid,0,21,0
+Kia,Seltos,SUV,Diesel,2005,Company,AP,Valid,Not Required,0,21,0
+Hyundai,Venue,SUV,Petrol,2005,Individual,AP,Expired,Not Required,3,21,1
+Hyundai,i20,Car,Petrol,2012,Individual,TS,Expired,Not Required,0,14,0
+Maruti Suzuki,Swift,Car,Petrol,2010,Company,KL,Expired,Not Required,0,16,0
+Kia,Seltos,SUV,Petrol,2017,Individual,KA,Expired,Not Required,2,9,1
+Kia,Seltos,SUV,Petrol,2012,Company,TN,Valid,Not Required,0,14,0
+Tata,Nexon,SUV,Diesel,2024,Individual,AP,Valid,Not Required,2,2,1
+Hyundai,Creta,SUV,Petrol,2024,Individual,TN,Valid,Not Required,0,2,0
+Ashok Leyland,Lynx,Bus,Diesel,2013,Individual,KA,Valid,Valid,0,13,0
+Toyota,Fortuner,SUV,Petrol,2021,Individual,KL,Valid,Not Required,1,5,1
+Toyota,Innova Crysta,Van,Petrol,2007,Company,KA,Expired,Not Required,0,19,0
+Tata,Harrier,SUV,Diesel,2014,Company,KA,Expired,Not Required,4,12,1
+Maruti Suzuki,Baleno,Car,CNG,2006,Individual,KL,Expired,Not Required,3,20,1
+Toyota,Innova Crysta,Van,Petrol,2024,Company,KL,Valid,Not Required,0,2,0
+Toyota,Innova Crysta,Van,Petrol,2016,Individual,KA,Expired,Not Required,0,10,0
+Mahindra,XUV700,SUV,Petrol,2016,Individual,TS,Expired,Not Required,0,10,0
+Mahindra,Bolero,SUV,Diesel,2011,Individual,TN,Expired,Not Required,0,15,0
+Kia,Sonet,SUV,Petrol,2017,Individual,TN,Expired,Not Required,3,9,1
+Hyundai,Venue,SUV,Petrol,2015,Company,TS,Expired,Not Required,4,11,1
+Ashok Leyland,Lynx,Bus,Diesel,2012,Individual,TS,Expired,Valid,4,14,1
+Kia,Sonet,SUV,Diesel,2008,Company,TS,Expired,Not Required,5,18,1
+Ashok Leyland,Boss,Truck,Diesel,2013,Individual,TS,Valid,Valid,0,13,0
+Eicher,Pro 2049,LCV,Diesel,2018,Company,AP,Expired,Valid,4,8,1
+Maruti Suzuki,Brezza,SUV,Petrol,2023,Company,AP,Valid,Not Required,0,3,0
+Kia,Seltos,SUV,Diesel,2006,Individual,KL,Expired,Not Required,0,20,0
+BharatBenz,2823R,Truck,Diesel,2017,Individual,TS,Expired,Valid,0,9,0
+Toyota,Innova Crysta,Van,Petrol,2014,Company,TS,Valid,Not Required,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2011,Company,KL,Expired,Valid,0,15,0
+Tata,Punch,SUV,Electric,2023,Individual,TN,Valid,Not Required,0,3,0
+Tata,Harrier,SUV,Diesel,2019,Individual,TS,Valid,Not Required,0,7,0
+Toyota,Fortuner,SUV,Petrol,2008,Company,TS,Valid,Not Required,1,18,1
+Kia,Seltos,SUV,Diesel,2020,Company,AP,Valid,Not Required,0,6,0
+Kia,Sonet,SUV,Diesel,2015,Company,KA,Valid,Not Required,1,11,1
+Kia,Sonet,SUV,Petrol,2023,Individual,KA,Valid,Not Required,1,3,1
+Mahindra,XUV700,SUV,Diesel,2021,Company,AP,Valid,Not Required,2,5,1
+Hyundai,Creta,SUV,Petrol,2023,Company,AP,Valid,Not Required,2,3,1
+Kia,Sonet,SUV,Petrol,2007,Company,AP,Expired,Not Required,2,19,1
+Tata,Tiago,Car,Electric,2016,Individual,KL,Valid,Not Required,4,10,1
+Ashok Leyland,Lynx,Bus,Diesel,2025,Company,TS,Valid,Valid,2,1,1
+Maruti Suzuki,Baleno,Car,Petrol,2020,Individual,AP,Valid,Not Required,0,6,0
+Hyundai,Venue,SUV,Diesel,2018,Individual,TN,Valid,Not Required,3,8,1
+Maruti Suzuki,Brezza,SUV,CNG,2024,Individual,KL,Valid,Not Required,2,2,1
+Hyundai,Creta,SUV,Petrol,2024,Individual,TS,Valid,Not Required,1,2,1
+Kia,Sonet,SUV,Diesel,2021,Individual,AP,Valid,Not Required,2,5,1
+Ashok Leyland,Lynx,Bus,Diesel,2014,Company,KL,Valid,Valid,0,12,0
+Eicher,Pro 2049,LCV,Diesel,2013,Individual,TS,Valid,Valid,1,13,1
+Hyundai,i20,Car,Petrol,2019,Company,TN,Valid,Not Required,0,7,0
+Mahindra,Scorpio N,SUV,Petrol,2006,Individual,KL,Expired,Not Required,0,20,0
+Ashok Leyland,Boss,Truck,Diesel,2021,Individual,KL,Valid,Valid,2,5,1
+Maruti Suzuki,Ertiga,Van,CNG,2009,Company,AP,Valid,Not Required,0,17,0
+Hyundai,i20,Car,Petrol,2009,Company,KL,Expired,Not Required,0,17,0
+Tata,Tiago,Car,CNG,2012,Company,TS,Valid,Not Required,0,14,0
+Mahindra,Bolero,SUV,Diesel,2007,Individual,AP,Valid,Not Required,4,19,1
+Toyota,Innova Crysta,Van,Petrol,2024,Individual,KL,Valid,Not Required,0,2,0
+Mahindra,Bolero,SUV,Diesel,2016,Individual,KA,Valid,Not Required,0,10,0
+Kia,Seltos,SUV,Petrol,2007,Company,TS,Expired,Not Required,1,19,1
+BharatBenz,2823R,Truck,Diesel,2020,Company,TN,Valid,Expired,5,6,1
+Ashok Leyland,Boss,Truck,Diesel,2009,Individual,KA,Valid,Valid,0,17,0
+Maruti Suzuki,Ertiga,Van,Petrol,2011,Company,TN,Expired,Not Required,0,15,0
+Tata,Nexon,SUV,Petrol,2008,Company,KL,Expired,Not Required,0,18,0
+Ashok Leyland,Lynx,Bus,Diesel,2007,Individual,TS,Expired,Valid,1,19,1
+Tata,Punch,SUV,Electric,2017,Individual,KL,Valid,Not Required,2,9,1
+Kia,Sonet,SUV,Petrol,2021,Company,KA,Valid,Not Required,0,5,0
+Toyota,Innova Crysta,Van,Diesel,2005,Company,AP,Valid,Not Required,0,21,0
+Toyota,Innova Crysta,Van,Diesel,2016,Company,TN,Valid,Not Required,0,10,0
+Mahindra,Bolero,SUV,Diesel,2010,Company,TN,Expired,Not Required,0,16,0
+Kia,Sonet,SUV,Diesel,2010,Individual,KL,Expired,Not Required,1,16,1
+Toyota,Innova Crysta,Van,Diesel,2024,Company,TN,Valid,Not Required,4,2,1
+Maruti Suzuki,Baleno,Car,CNG,2010,Individual,TS,Valid,Not Required,0,16,0
+Hyundai,Venue,SUV,Diesel,2008,Company,KA,Expired,Not Required,0,18,0
+BharatBenz,2823R,Truck,Diesel,2025,Individual,AP,Valid,Valid,1,1,1
+Kia,Sonet,SUV,Diesel,2011,Individual,TS,Expired,Not Required,0,15,0
+Maruti Suzuki,Ertiga,Van,CNG,2019,Individual,TS,Expired,Not Required,2,7,1
+Hyundai,i20,Car,Petrol,2018,Individual,KL,Valid,Not Required,0,8,0
+Toyota,Fortuner,SUV,Diesel,2009,Company,KA,Expired,Not Required,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2017,Company,TS,Valid,Valid,0,9,0
+Kia,Sonet,SUV,Diesel,2007,Individual,TS,Expired,Not Required,3,19,1
+BharatBenz,2823R,Truck,Diesel,2008,Company,AP,Expired,Expired,0,18,0
+Tata,Harrier,SUV,Diesel,2020,Individual,AP,Valid,Not Required,1,6,1
+Tata,Tiago,Car,Electric,2023,Individual,KA,Valid,Not Required,1,3,1
+BharatBenz,2823R,Truck,Diesel,2020,Individual,TN,Valid,Expired,3,6,1
+Ashok Leyland,Lynx,Bus,Diesel,2011,Company,TN,Expired,Valid,5,15,1
+Toyota,Innova Crysta,Van,Diesel,2005,Individual,KL,Expired,Not Required,0,21,0
+Ashok Leyland,Lynx,Bus,Diesel,2023,Company,KA,Valid,Valid,0,3,0
+Eicher,Pro 2049,LCV,Diesel,2022,Individual,KA,Valid,Valid,0,4,0
+Toyota,Innova Crysta,Van,Petrol,2015,Individual,TS,Expired,Not Required,0,11,0
+Kia,Seltos,SUV,Petrol,2009,Individual,KA,Expired,Not Required,0,17,0
+BharatBenz,2823R,Truck,Diesel,2024,Individual,TS,Expired,Valid,1,2,1
+Hyundai,Venue,SUV,Diesel,2022,Individual,KL,Valid,Not Required,0,4,0
+Kia,Sonet,SUV,Diesel,2023,Individual,TN,Valid,Not Required,2,3,1
+Toyota,Fortuner,SUV,Petrol,2021,Company,TN,Valid,Not Required,2,5,1
+Toyota,Fortuner,SUV,Diesel,2014,Individual,AP,Expired,Not Required,0,12,0
+Mahindra,Bolero,SUV,Diesel,2019,Company,KL,Valid,Not Required,0,7,0
+Eicher,Pro 2049,LCV,Diesel,2011,Individual,AP,Expired,Valid,0,15,0
+Maruti Suzuki,Ertiga,Van,Petrol,2025,Company,TS,Valid,Not Required,0,1,0
+Mahindra,Scorpio N,SUV,Petrol,2010,Company,KL,Expired,Not Required,0,16,0
+Toyota,Fortuner,SUV,Petrol,2009,Company,KL,Valid,Not Required,0,17,0
+Kia,Seltos,SUV,Petrol,2009,Individual,TS,Expired,Not Required,0,17,0
+Kia,Seltos,SUV,Diesel,2018,Company,AP,Valid,Not Required,1,8,1
+Ashok Leyland,Lynx,Bus,Diesel,2009,Company,TS,Expired,Valid,0,17,0
+Eicher,Pro 2049,LCV,Diesel,2024,Individual,KL,Valid,Valid,4,2,1
